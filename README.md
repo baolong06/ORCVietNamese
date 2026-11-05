@@ -40,7 +40,17 @@ Pipeline hiện tại chuẩn hóa nhãn Unicode NFC, kiểm tra ảnh/nhãn và
 
 Kiểm tra cấu trúc và hash không có nghĩa toàn bộ nhãn đã được đối chiếu thủ công. Một số nhãn khó cần tiếp tục rà bằng ảnh. Các tham số và checkpoint được chọn bằng validation; tập test không được dùng cho optimizer hoặc dò cấu hình.
 
-Đặt dữ liệu tải riêng vào các thư mục sau trước khi huấn luyện:
+Dữ liệu đầy đủ được cung cấp trong branch này qua **Git LFS**, dưới dạng ba ZIP
+word, line và paragraph. Sau khi clone repo, tải và giải nén từ thư mục gốc:
+
+```powershell
+git lfs install
+git lfs pull --include="dataset/archives/*.zip"
+python training/dataset_archives.py extract
+```
+
+Xem [hướng dẫn dataset](dataset/README.md) và [kiểm kê snapshot](dataset/manifest.json)
+để biết checksum, số lượng file và cách kiểm tra. Cấu trúc sau giải nén:
 
 ```text
 dataset/
@@ -49,7 +59,9 @@ dataset/
 └── UIT_HWDB_paragraph/UIT_HWDB_paragraph/{train_data,test_data}/
 ```
 
-Trong mỗi thư mục tài liệu cần có ảnh và `label.json`. Ảnh đoạn văn chưa được đưa vào model nhận dạng một dòng. Dataset, checkpoint và môi trường Python được lưu riêng, không đi kèm mã nguồn trên Git.
+Trong mỗi thư mục tài liệu có ảnh và `label.json`. Ảnh đoạn văn chưa được đưa vào
+model nhận dạng một dòng. Archive dataset được quản lý bằng Git LFS; thư mục
+giải nén, checkpoint và môi trường Python được Git bỏ qua.
 
 ### Trạng thái các thực nghiệm
 
@@ -185,7 +197,7 @@ Mở [http://127.0.0.1:7860/#demo](http://127.0.0.1:7860/#demo), tải ảnh **m
 
 ## Huấn luyện kiến trúc cải tiến trên GPU
 
-Chuẩn bị dataset trong `dataset/` theo cấu trúc đã nêu. Các lệnh dưới đây tạo một thư mục run mới trong `runs/`, không dùng API LLM:
+Tải archive bằng `git lfs pull` và giải nén dataset như hướng dẫn ở trên. Các lệnh dưới đây tạo một thư mục run mới trong `runs/`, không dùng API LLM:
 
 ```powershell
 python training/prepare_manifests.py `

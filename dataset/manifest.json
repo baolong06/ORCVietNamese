@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "snapshot_date": "2026-11-05",
+  "parts": [
+    {
+      "name": "UIT_HWDB_line",
+      "archive": "archives/UIT_HWDB_line.zip",
+      "archive_bytes": 876131891,
+      "archive_sha256": "db52ed820cefad557fad21a6b77dee3b96792b2acc4af37bb08eaf94241c37b2",
+      "file_count": 7545,
+      "image_count": 7273,
+      "label_json_count": 255,
+      "uncompressed_bytes": 881651357,
+      "extension_counts": {
+        ".json": 262,
+        ".original": 9,
+        ".md": 1,
+        ".jpg": 7273
+      }
+    },
+    {
+      "name": "UIT_HWDB_paragraph",
+      "archive": "archives/UIT_HWDB_paragraph.zip",
+      "archive_bytes": 533153950,
+      "archive_sha256": "d2e8d21c32f0b06dcdc946e8059b4954fe6995f2d8a3a14e74b0472396443d57",
+      "file_count": 1407,
+      "image_count": 1144,
+      "label_json_count": 255,
+      "uncompressed_bytes": 536687076,
+      "extension_counts": {
+        ".json": 260,
+        ".original": 2,
+        ".md": 1,
+        ".jpg": 1144
+      }
+    },
+    {
+      "name": "UIT_HWDB_word",
+      "archive": "archives/UIT_HWDB_word.zip",
+      "archive_bytes": 577384246,
+      "archive_sha256": "7feb937971861c99f2d7dafb2269c09cb5ab8dc98b95c22baed287ad40894ccf",
+      "file_count": 111049,
+      "image_count": 110745,
+      "label_json_count": 255,
+      "uncompressed_bytes": 573722553,
+      "extension_counts": {
+        ".review": 30,
+        ".json": 264,
+        ".csv": 3,
+        ".original": 6,
+        ".md": 1,
+        ".jpg": 110745
+      }
+    }
+  ],
+  "source": "https://github.com/hieunghia-pat/UIT-HWDB-dataset",
+  "scope": "Complete local dataset folders, including images, current labels, original-label backups and audit artifacts.",
+  "quality_note": "A byte-verified snapshot, not an exhaustive visual transcription audit. Known label issues remain documented.",
+  "totals": {
+    "file_count": 120001,
+    "image_count": 119162,
+    "label_json_count": 765,
+    "archive_bytes": 1986670087,
+    "uncompressed_bytes": 1992060986
+  }
+}

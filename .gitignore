@@ -26,7 +26,12 @@ update_ngrok.py
 temp_infer/
 
 # Local corpora, cloned OCR engine and training artifacts
-/dataset/
+/dataset/*
+!/dataset/README.md
+!/dataset/manifest.json
+!/dataset/archives/
+/dataset/archives/*
+!/dataset/archives/*.zip
 /runs/
 /PaddleOCR/
 *.pdparams.pending

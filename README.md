@@ -75,25 +75,85 @@ Chi tiết phương pháp và thực nghiệm nằm trong [training/README.md](t
 
 ## Cấu trúc dự án
 
+Các thành phần chính trên branch `BaoLong` được tổ chức theo dữ liệu, huấn luyện,
+nghiên cứu và demo:
+
 ```text
-├── README.md
-├── training/                       # Chuẩn bị dữ liệu, train, evaluate, inference
-│   ├── prepare_manifests.py         # Chia dòng theo nhóm nguồn
-│   ├── prepare_htr.py               # Ảnh từ cùng ranh giới nguồn và alphabet
-│   ├── context_htr.py               # Residual CNN–BiLSTM–attention–CTC
-│   ├── train_context_scratch.py     # Huấn luyện toàn mạng từ đầu
-│   ├── eval_htr.py                  # Đánh giá checkpoint bằng greedy CTC
-│   └── infer_htr.py                 # Nhận dạng ảnh không cần nhãn
-├── docs/                           # Chẩn đoán, nghiên cứu và thiết kế thực nghiệm
-├── rec_svtr_stage2.yml              # Cấu hình inference checkpoint SVTR cũ
-├── rec_crnn_stage2.yml              # Cấu hình inference checkpoint CRNN cũ
-├── vietnamses_dict.txt              # Dictionary tương thích checkpoint demo
-├── crnn-uit-handwritten.ipynb       # Notebook tham chiếu CRNN
-├── svtr-uit-handwitten.ipynb         # Notebook tham chiếu SVTR
-└── viz/
-    ├── backend/                    # FastAPI + Gradio, OCR và LLM hậu xử lý
-    └── frontend/                   # React + Vite + TypeScript + Tailwind CSS
+ORCVietNamese/
+├── README.md                            # Tổng quan, cài đặt và cách sử dụng
+├── .gitattributes                       # Quy tắc Git LFS cho archive dataset
+├── .gitignore                           # Bỏ qua key, dữ liệu giải nén và checkpoint
+│
+├── dataset/                             # Snapshot UIT-HWDB trên Git LFS
+│   ├── README.md                        # Hướng dẫn tải, kiểm tra và giải nén
+│   ├── manifest.json                    # Số lượng file, dung lượng và SHA-256
+│   └── archives/
+│       ├── UIT_HWDB_word.zip            # 110.745 ảnh từ cùng nhãn và audit
+│       ├── UIT_HWDB_line.zip            # 7.273 ảnh dòng cùng nhãn và audit
+│       └── UIT_HWDB_paragraph.zip       # 1.144 ảnh đoạn cùng nhãn và audit
+│
+├── training/                            # Pipeline OCR; không gọi API LLM
+│   ├── README.md                        # Phương pháp và các thực nghiệm
+│   ├── requirements.txt                 # Thư viện cho chuẩn bị dữ liệu và train
+│   ├── dataset_archives.py              # Đóng gói, kiểm tra, giải nén dataset
+│   ├── prepare_manifests.py             # Chia ảnh dòng theo nhóm tài liệu nguồn
+│   ├── prepare_htr.py                   # Chia ảnh từ cùng ranh giới và tạo alphabet
+│   ├── train_htr.py                     # CNN–BiLSTM–CTC và tiện ích train chung
+│   ├── context_htr.py                   # Residual CNN–BiLSTM–attention–CTC
+│   ├── htr_augmentation.py              # Tăng cường ảnh trong quá trình train
+│   ├── train_context_scratch.py         # Train toàn bộ kiến trúc cải tiến từ đầu
+│   ├── eval_htr.py                      # Đánh giá checkpoint bằng greedy CTC
+│   ├── infer_htr.py                     # Nhận dạng ảnh không cần nhãn tham chiếu
+│   ├── analyze_htr_errors.py            # Phân tích lỗi và so sánh dự đoán
+│   ├── report_scratch_training.py       # Tổng hợp tiến độ và chỉ số từng epoch
+│   └── watch_scratch_training.py        # Theo dõi run và cập nhật báo cáo local
+│
+├── docs/                                # Bài báo, chẩn đoán và thiết kế thí nghiệm
+│   ├── ocr_training_diagnosis_2026-11-04.md
+│   ├── uit_hwdb_paper_followup_2026-11-05.md
+│   ├── context_ocr_experiment_2026-11-05.md
+│   └── context_from_scratch_2026-11-05.md
+│
+├── viz/                                 # Web demo nhận dạng chữ viết tay
+│   ├── backend/
+│   │   ├── server.py                    # FastAPI + Gradio, phục vụ API và giao diện
+│   │   ├── inference.py                 # Tiền xử lý và gọi checkpoint CRNN/SVTR
+│   │   ├── beam_infer.py                # Suy luận SVTR với decoder beam
+│   │   ├── ctc_beam.py                  # Thuật toán giải mã CTC beam
+│   │   ├── decoder_lm.json              # Thống kê ngôn ngữ cho decoder demo
+│   │   ├── llm_correction.py            # LLM đối chiếu ảnh sau OCR khi chạy demo
+│   │   ├── .env.example                 # Mẫu đường dẫn model và cấu hình API LLM
+│   │   └── requirements.txt             # Thư viện backend
+│   └── frontend/
+│       ├── package.json                 # Thư viện và lệnh build giao diện
+│       └── src/
+│           ├── App.tsx                  # Trang demo chính
+│           ├── components/              # Upload ảnh, chọn model và hiện kết quả
+│           ├── hooks/                   # Trạng thái gọi API nhận dạng
+│           └── lib/                     # Gradio client và tiện ích giao diện
+│
+├── rec_svtr_stage2.yml                   # Cấu hình checkpoint SVTR của demo
+├── rec_crnn_stage2.yml                   # Cấu hình checkpoint CRNN của demo
+├── vietnamses_dict.txt                   # Dictionary tương thích checkpoint demo
+├── CRNN/                                # Cấu hình, log và hình phân tích CRNN cũ
+├── SVTR/                                # Cấu hình, log và hình phân tích SVTR cũ
+├── crnn-uit-handwritten.ipynb            # Notebook huấn luyện CRNN tham chiếu
+├── svtr-uit-handwitten.ipynb              # Notebook huấn luyện SVTR tham chiếu
+├── demo-viz-ui.ipynb                     # Notebook demo web tham chiếu
+├── demo-streamlit-ui.ipynb               # Notebook demo Streamlit tham chiếu
+└── app.py                               # Ứng dụng Streamlit tham chiếu
 ```
+
+Sau khi giải nén, ba thư mục `dataset/UIT_HWDB_word/`, `dataset/UIT_HWDB_line/`
+và `dataset/UIT_HWDB_paragraph/` xuất hiện tại máy local. File `viz/backend/.env`
+được tạo từ `.env.example` để chứa cấu hình và API key riêng. Khi làm theo lệnh
+train bên dưới, `runs/` chứa manifest, alphabet, checkpoint, dự đoán và báo cáo.
+Các thư mục sinh ra này cùng môi trường `.venv/` được Git bỏ qua.
+
+Các bài kiểm tra nằm trong những file `test_*.py` ở `training/` và
+`viz/backend/`. `training/` cũng giữ các script train/fine-tune và báo cáo của
+những thực nghiệm trước để đối chiếu; sơ đồ trên ưu tiên pipeline cải tiến
+hiện tại. LLM và decoder ngôn ngữ của web demo không tham gia pipeline train này.
 
 ## Chạy demo trên máy cá nhân
 

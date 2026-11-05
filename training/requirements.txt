@@ -1,0 +1,8 @@
+# Install a CUDA-compatible paddlepaddle-gpu separately for your platform.
+# The training runtime used during development has Paddle GPU 3.2.2.
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10
+PyYAML>=6
+rapidfuzz>=3
+psutil>=5.9

@@ -31,6 +31,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).with_name(".env"))
 
 from inference import (
     MODEL_MAP,
@@ -39,6 +42,7 @@ from inference import (
     run_inference,
     safe_crop_text_band,
 )
+from llm_correction import correct_ocr, llm_status
 
 # ── Paths & config ──────────────────────────────────────────────────────────
 HERE = Path(__file__).resolve().parent
@@ -79,14 +83,16 @@ def infer(
     image: Image.Image | None,
     model_choice: str,
     use_preprocess: bool,
+    use_llm: bool = False,
 ) -> dict[str, Any]:
     """Run OCR on one image. Returned dict is what the JS client consumes.
 
     Shape:
         {
           "ok": bool,
-          "results": [{"text": str, "conf": float}, ...],
-          "elapsed": float,           # seconds
+          "results": [{"text": str, "conf": float | None}, ...],
+          "elapsed": float,           # OCR seconds only
+          "llm": dict,                # separate suggestion/status/latency
           "raw": str,                 # raw stdout+stderr from infer_rec.py
           "model": str,               # algo name (SVTR / CRNN)
           "preprocessed": bool,
@@ -143,10 +149,12 @@ def infer(
     finally:
         Path(tmp_path).unlink(missing_ok=True)
 
+    correction = correct_ocr(img_rgb, results, bool(use_llm))
     return {
         "ok": True,
         "results": results,
         "elapsed": float(elapsed),
+        "llm": correction,
         "raw": raw_out,
         "model": MODEL_MAP[model_choice]["algo"],
         "preprocessed": bool(use_preprocess),
@@ -170,11 +178,12 @@ def build_demo() -> gr.Blocks:
             label="Model",
         )
         prep_in = gr.Checkbox(value=False, label="Adaptive preprocess")
+        llm_in = gr.Checkbox(value=False, label="LLM: send image and OCR to configured API")
         out = gr.JSON(label="Result")
         btn = gr.Button("Infer")
         btn.click(
             fn=infer,
-            inputs=[image_in, model_in, prep_in],
+            inputs=[image_in, model_in, prep_in, llm_in],
             outputs=out,
             api_name="infer",
         )
@@ -199,6 +208,7 @@ def build_app() -> FastAPI:
             "ok": True,
             "models": list(MODEL_MAP.keys()),
             "spa_mounted": FRONTEND_DIST.is_dir(),
+            "llm": llm_status(),
         }
 
     @app.get("/api/models")

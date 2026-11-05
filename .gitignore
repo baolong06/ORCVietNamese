@@ -16,8 +16,18 @@ __pycache__/
 venv/
 env/
 .env
+.env.*
+!.env.example
+.venv/
 
 # Temporary generation scripts
 update_ipynb.py
 update_ngrok.py
 temp_infer/
+
+# Local corpora, cloned OCR engine and training artifacts
+/dataset/
+/runs/
+/PaddleOCR/
+*.pdparams.pending
+*.pdopt.pending

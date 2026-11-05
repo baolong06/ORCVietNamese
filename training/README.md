@@ -1,5 +1,42 @@
 # Reproducible SVTR continuation experiment
 
+## New OCR-only run from the project dataset
+
+The 2026-11-04 retraining request is implemented separately in
+`prepare_htr.py`, `train_htr.py`, `eval_htr.py` and `infer_htr.py`. See
+[`docs/retraining_ocr_only_2026-11-04.md`](../docs/retraining_ocr_only_2026-11-04.md)
+for papers, the word-to-line curriculum, split boundaries and evaluation rules.
+The compact CNN–BiLSTM–CTC starts from random weights and uses greedy decoding;
+it imports no web LLM code. Artifacts and progress are under
+`E:/AI_thucchien/Baitaplon/ocr-training-20261104-v2`.
+
+The sections below describe the earlier SVTR continuation experiment and must
+not be used as metrics for this new model.
+
+The 2026-11-05 follow-up repairs padding-sensitive GroupNorm and reference-based
+batch grouping. New runs default to `--padding-mode masked`; old checkpoint
+provenance without that field loads legacy normalization and evaluates at batch
+1 by default. `refine_htr.py` makes a separate validation-only fine-tuning run
+from the previous fresh checkpoint. See
+[`docs/uit_hwdb_paper_followup_2026-11-05.md`](../docs/uit_hwdb_paper_followup_2026-11-05.md)
+for the paper review, actual repairs, and limits of comparison with Table IV.
+
+The next architectural experiment is `context_htr.py` + `train_context_htr.py`:
+two residual visual blocks and two masked self-attention blocks warm-started
+from the validated masked HTR checkpoint, with greedy CTC. New branches begin
+as identity mappings. See
+[`docs/context_ocr_experiment_2026-11-05.md`](../docs/context_ocr_experiment_2026-11-05.md).
+The active artifact directory is `E:/AI_thucchien/Baitaplon/ocr-context-20261105/context-v1`.
+
+The user's subsequent request for full training of that architecture from
+random weights is implemented in `train_context_scratch.py`. Its complete
+word/line schedule, atomic optimizer/AMP checkpoints, and evaluation contract
+are documented in
+[`docs/context_from_scratch_2026-11-05.md`](../docs/context_from_scratch_2026-11-05.md).
+The new run is `E:/AI_thucchien/Baitaplon/ocr-context-from-scratch-20261105/run-01`;
+it loads no preceding model on its initial launch. Prior `context-v1` and
+`augmentation-v1` artifacts describe warm-start experiments, not this run.
+
 This experiment measures whether the existing SVTR Stage2 model benefits from the corrected current UIT-HWDB line labels. It uses PaddleOCR release/2.7 source and a separate Paddle GPU environment. It does not change the web environment.
 
 The current data snapshot is `E:/AI_thucchien/Baitaplon/ocr-retrain-20261103`. Headerless UTF-8 TSV rows are `absolute_image_path<TAB>NFC_text`. The coordinator regenerated them from the current audited images/JSON labels, preserved official test, grouped document transcripts with similarity >=90, removed training documents connected to test, and reserved about 10% of remaining groups for development using seed 2026. Exact image SHA256 and document groups are disjoint. Counts: train 5,475; development 574; official test 201; excluded historical training rows 1,023. The directory also contains portable CSVs and `summary.json` with provenance. No test rows participate in optimizer updates or checkpoint selection.
@@ -35,3 +72,17 @@ Use `--eval-only` with an explicit manifest for evaluation. The CLI reads no tes
 Primary references: [SVTR paper](https://ijcai.org/proceedings/2022/124), [UIT-HWDB paper](https://arxiv.org/abs/2211.05407), [PaddleOCR recognition training](https://paddlepaddle.github.io/PaddleOCR/v2.10.0/en/ppocr/model_train/recognition.html). These motivate visual local/global mixing and explicit CTC sequence training; improvement on this corpus is established by measurement, not inferred from architecture.
 
 The 2026-11-04 line-only diagnostic run uses `--freeze-backbone --safe-crop-band --lr 0.000005 --amp`. The backbone stays in evaluation mode while its parameters are frozen. The safe crop removes broad vertical margins only when it retains at least 98% of detected ink. The original checkpoint scored CER 0.0332573 and WER 0.1140446 on the 574-line development set with that preprocessing; any new checkpoint must beat this matched baseline.
+
+## SVTR web decoder
+
+The web demo now uses a CTC prefix beam decoder with character trigram and word bigram scores built **only from `train.tsv`**. Build its portable counts with:
+
+```powershell
+python training/build_decoder_lm.py --train E:/AI_thucchien/Baitaplon/ocr-retrain-20261103/train.tsv --output viz/backend/decoder_lm.json
+```
+
+The artifact records the training manifest SHA-256 and has no image paths or validation/test labels. The decoder parameters were selected on a 120-line development subset (seed 2026) and then checked on the remaining 454 lines. On all 574 development lines, the deployed SVTR checkpoint with the same safe crop went from 1,327 to 1,047 character errors, 1,054 to 739 word errors, and 174 to 243 exact lines. That is CER 3.3257% to 2.6240% and WER 11.4045% to 7.9961%. These are development comparisons, not an independent held-out generalization result because the historical checkpoint may have seen the new validation documents. The web decoder keeps the original SVTR weights. It does not report the greedy path's confidence as the beam text's confidence.
+
+Character errors decreased for 20 of the 21 validation documents and increased by five characters for one document. The two viewed test examples `test_data/251/12.jpg` and `13.jpg` were checked after selecting the decoder parameters; both match their references with the default preprocessing off. They were not used to choose the decoder parameters or weights.
+
+Set `PADDLEOCR_PYTHON` to the Python interpreter containing PaddleOCR/Paddle when the web server runs in a separate environment. Set `SVTR_DECODER=greedy` to compare with the former decoder without changing weights. Both image preprocessing and decoder settings must match when comparing results.

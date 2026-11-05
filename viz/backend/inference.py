@@ -1,12 +1,6 @@
-"""Inference primitives for the Vietnamese Handwriting OCR pipeline.
+"""Inference and preprocessing for the Vietnamese Handwriting OCR web demo."""
 
-The five core functions below — MODEL_MAP, adaptive_crop_text_region,
-adaptive_preprocess_for_ocr, parse_infer_output, run_inference — are copied
-verbatim from ../../app.py to guarantee byte-for-byte reproducibility against
-the existing Streamlit demo. Do not refactor them here; fix in app.py first.
-"""
-
-import subprocess, sys, os, re, time
+import subprocess, sys, os, re, time, json
 import cv2
 import numpy as np
 from pathlib import Path
@@ -15,6 +9,7 @@ from PIL import Image
 # Configuration Constants
 PADDLEOCR_DIR = os.environ.get('PADDLEOCR_DIR', '/kaggle/working/PaddleOCR')
 PADDLEOCR_PYTHON = os.environ.get('PADDLEOCR_PYTHON', sys.executable)
+SVTR_LM = os.environ.get('SVTR_LM', str(Path(__file__).with_name('decoder_lm.json')))
 WORK_DIR      = os.environ.get('WORK_DIR', '/kaggle/working')
 DICT_PATH     = os.environ.get('DICT_PATH', '/kaggle/working/vietnamese_dict.txt')
 SVTR_CKPT     = os.environ.get('SVTR_CKPT', '/kaggle/input/models/thoandanh/svtr-vietnamese-handwriten/pytorch/default/1/SVTR/Stage2/best_accuracy/best_accuracy')
@@ -28,7 +23,7 @@ MODEL_MAP = {
         "ckpt": SVTR_CKPT, "cfg": SVTR_CFG, "shape": "3,48,800", "algo": "SVTR",
     },
     "CRNN (High Speed)": {
-        "ckpt": CRNN_CKPT, "cfg": CRNN_CFG, "shape": "3,32,640", "algo": "CRNN",
+        "ckpt": CRNN_CKPT, "cfg": CRNN_CFG, "shape": "3,32,960", "algo": "CRNN",
     },
 }
 
@@ -142,25 +137,43 @@ def parse_infer_output(raw: str) -> list[dict]:
 # Inference Process Wrapper
 def run_inference(img_path: str, model_key: str) -> tuple[list, float, str]:
     model = MODEL_MAP[model_key]
-    cmd = [
-        PADDLEOCR_PYTHON,
-        "tools/infer_rec.py",
-        "-c", model["cfg"],
-        "-o",
-        f"Global.pretrained_model={model['ckpt']}",
-        f"Global.infer_img={img_path}",
-        f"Global.character_dict_path={DICT_PATH}",
-        f"Global.use_space_char=True",
-        f"Global.rec_image_shape={model['shape']}",
-    ]
+    use_beam = model["algo"] == "SVTR" and os.environ.get("SVTR_DECODER", "beam") == "beam"
+    if use_beam:
+        cmd = [
+            PADDLEOCR_PYTHON, str(Path(__file__).with_name("beam_infer.py")),
+            "--paddleocr", PADDLEOCR_DIR, "--config", model["cfg"],
+            "--dictionary", DICT_PATH, "--checkpoint", model["ckpt"],
+            "--image", img_path, "--lm", SVTR_LM,
+        ]
+    else:
+        cmd = [
+            PADDLEOCR_PYTHON,
+            "tools/infer_rec.py",
+            "-c", model["cfg"],
+            "-o",
+            f"Global.pretrained_model={model['ckpt']}",
+            f"Global.infer_img={img_path}",
+            f"Global.character_dict_path={DICT_PATH}",
+            f"Global.use_space_char=True",
+            f"Global.rec_image_shape={model['shape']}",
+        ]
     t0 = time.time()
     proc = subprocess.run(
         cmd, capture_output=True, text=True,
-        cwd=PADDLEOCR_DIR, timeout=60
+        encoding="utf-8", errors="replace",
+        env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+        cwd=PADDLEOCR_DIR, timeout=120
     )
     elapsed = time.time() - t0
     raw = proc.stdout + proc.stderr
     if proc.returncode != 0:
         raise RuntimeError(f"PaddleOCR inference failed (exit {proc.returncode}): {raw[-3000:]}")
-    results = parse_infer_output(raw)
+    if use_beam:
+        payloads = [line.removeprefix("OCR_RESULT_JSON=") for line in proc.stdout.splitlines()
+                    if line.startswith("OCR_RESULT_JSON=")]
+        if len(payloads) != 1:
+            raise RuntimeError(f"Missing SVTR decoder result: {raw[-3000:]}")
+        results = [json.loads(payloads[0])]
+    else:
+        results = parse_infer_output(raw)
     return results, elapsed, raw

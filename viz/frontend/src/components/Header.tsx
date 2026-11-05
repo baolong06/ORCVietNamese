@@ -1,7 +1,6 @@
 import { PenLine } from "lucide-react";
 
 const NAV_LINKS = [
-  { href: "#team", label: "Nhóm" },
   { href: "#demo", label: "Demo" },
   { href: "#architecture", label: "Phương pháp" },
   { href: "#training", label: "Huấn luyện" },

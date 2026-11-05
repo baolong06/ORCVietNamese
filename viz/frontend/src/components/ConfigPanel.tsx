@@ -1,4 +1,4 @@
-import { Wand2, Gauge, Terminal } from "lucide-react";
+import { Wand2, Gauge } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { RadioGroup, RadioCard } from "@/components/ui/radio-group";
 import { Switch } from "@/components/ui/switch";
@@ -6,7 +6,6 @@ import { Switch } from "@/components/ui/switch";
 export type ConfigValues = {
   model: string;
   usePreprocess: boolean;
-  showRaw: boolean;
 };
 
 type Props = {
@@ -18,7 +17,6 @@ type Props = {
 export function ConfigPanel({ models, value, onChange }: Props) {
   const setModel = (model: string) => onChange({ ...value, model });
   const setPrep = (usePreprocess: boolean) => onChange({ ...value, usePreprocess });
-  const setRaw = (showRaw: boolean) => onChange({ ...value, showRaw });
 
   return (
     <Card>
@@ -49,13 +47,6 @@ export function ConfigPanel({ models, value, onChange }: Props) {
           subtitle="Cleans uneven lighting and shadows before OCR."
           checked={value.usePreprocess}
           onChange={setPrep}
-        />
-        <ToggleRow
-          icon={<Terminal className="h-4 w-4 text-lavender-500" />}
-          title="Show raw logs"
-          subtitle="Display the last 3 KB of infer_rec.py output."
-          checked={value.showRaw}
-          onChange={setRaw}
         />
       </div>
     </Card>

@@ -15,10 +15,10 @@ export function useGradioInfer() {
   const [state, setState] = useState<State>(initial);
 
   const run = useCallback(
-    async (file: File | Blob, model: string, usePreprocess: boolean) => {
+    async (file: File | Blob, model: string, usePreprocess: boolean, useLLM: boolean) => {
       setState({ status: "loading", response: null, error: null });
       try {
-        const response = await infer(file, model, usePreprocess);
+        const response = await infer(file, model, usePreprocess, useLLM);
         if (!response.ok) {
           setState({
             status: "error",

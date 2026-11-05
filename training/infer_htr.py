@@ -1,0 +1,38 @@
+"""Recognize an unlabeled line image with the trained visual model; no LLM."""
+import argparse
+import json
+from pathlib import Path
+import sys
+import time
+
+from train_htr import HTR, Images, greedy, np, paddle
+from context_htr import model_from_provenance
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", type=Path, required=True)
+    parser.add_argument("--image", type=Path, required=True)
+    args = parser.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    provenance = json.loads((args.run / "provenance.json").read_text(encoding="utf-8"))
+    characters = provenance["alphabet"]
+    paddle.set_device("gpu:0")
+    model = model_from_provenance(provenance)
+    model.set_state_dict(paddle.load(str(args.run / "best.pdparams")))
+    model.eval()
+    # No transcript is available or used to determine this image's geometry.
+    dataset = Images([(str(args.image.resolve()), "")], {},
+        provenance["arguments"]["line_width"], provenance["arguments"]["height"])
+    pixels = dataset.get(0)
+    data = paddle.to_tensor((1. - pixels.astype(np.float32) / 127.5)[None, None])
+    lengths = paddle.to_tensor([pixels.shape[1] // 4], dtype="int64")
+    start = time.perf_counter()
+    with paddle.no_grad():
+        text = greedy(model(data, lengths), lengths, characters)[0]
+    print(json.dumps({"text":text,"seconds":time.perf_counter()-start,
+                      "decoder":"greedy CTC","llm":False},ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

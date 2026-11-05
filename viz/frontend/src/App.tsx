@@ -2,7 +2,6 @@ import { useMemo, useState } from "react";
 import { MonitorPlay } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { TeamSection } from "@/components/TeamSection";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ConfigPanel, type ConfigValues } from "@/components/ConfigPanel";
 import { UploadCard, type UploadedImage } from "@/components/UploadCard";
@@ -31,7 +30,6 @@ export default function App() {
   const [config, setConfig] = useState<ConfigValues>({
     model: MODELS[0]!.key,
     usePreprocess: false,
-    showRaw: false,
   });
   const [image, setImage] = useState<UploadedImage | null>(null);
   const { status, response, error, run } = useGradioInfer();
@@ -40,7 +38,7 @@ export default function App() {
 
   const onRun = async () => {
     if (!image) return;
-    await run(image.file, config.model, config.usePreprocess);
+    await run(image.file, config.model, config.usePreprocess, true);
   };
 
   return (
@@ -49,8 +47,6 @@ export default function App() {
       <Hero />
 
       <div className="mx-auto w-full max-w-6xl px-4 pb-20 sm:px-6">
-        <TeamSection />
-
         <section id="demo" className="mt-16 scroll-mt-20 sm:mt-20">
           <SectionHeading
             eyebrow="Demo trực quan"
@@ -74,7 +70,6 @@ export default function App() {
                 status={status}
                 response={response}
                 error={error}
-                showRaw={config.showRaw}
               />
             </div>
           </div>

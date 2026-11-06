@@ -16,12 +16,12 @@ Improve line-level Vietnamese handwriting recognition over the deployed SVTR Sta
 
 The local manifests are in `E:\AI_thucchien\Baitaplon\ocr-retrain-20261103`. They were generated from the current audited line `label.json` files and JPEGs, not from the older deleted V2 CSVs. The official test partition was preserved. Document transcripts were normalized for grouping by case folding and removing non-alphanumeric characters. Exact and near-matching document transcripts (RapidFuzz ratio >= 90 with length-ratio >= 0.8) were grouped; image SHA-256 collisions were also grouped. Training documents sharing a group with test were excluded. Ten percent of the remaining groups were assigned to validation using seed 2026. Image labels were NFC-normalized and left otherwise intact.
 
-| Partition | Line images | Word images from corresponding source groups |
-| --- | ---: | ---: |
-| Train | 5,475 | 83,612 |
-| Validation | 574 | 9,111 |
-| Original test | 201 | 2,881 |
-| Excluded for test-document overlap | 1,023 | 15,139 |
+| Partition                          | Line images | Word images from corresponding source groups |
+| ---------------------------------- | ----------: | -------------------------------------------: |
+| Train                              |       5,475 |                                       83,612 |
+| Validation                         |         574 |                                        9,111 |
+| Original test                      |         201 |                                        2,881 |
+| Excluded for test-document overlap |       1,023 |                                       15,139 |
 
 All 7,273 current line images have labels and exist on disk. No clean-split group or exact image SHA-256 crosses partitions. The dictionary covers every character in the line labels. At input height 48, 672 train and 70 validation lines have a natural proportional width above 800 pixels, so the current 48 x 800 resize compresses them. The maximum label length is 125; 49 labels exceed the old `max_text_length: 100`. At 200 CTC steps, none of the 7,273 line labels fails the simple minimum-step condition. These counts establish data structure, not transcription accuracy.
 

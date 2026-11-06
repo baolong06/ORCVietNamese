@@ -160,8 +160,7 @@ export function UploadCard({ value, onChange, onRun, isLoading, canRun }: Props)
               Drop an image, or click to browse
             </span>
             <span className="max-w-xs text-xs text-ink-muted">
-              Tip: enable <em>Adaptive thresholding</em> for photos with shadows
-              or uneven lighting.
+              Chọn ảnh một dòng chữ rõ nét, đủ dấu và không bị cắt mất chữ.
             </span>
           </motion.button>
         )}

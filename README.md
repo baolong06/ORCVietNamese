@@ -68,8 +68,8 @@ giải nén, checkpoint và môi trường Python được Git bỏ qua.
 - Đã sửa cấu hình ảnh CRNN để khớp checkpoint demo và lỗi mã hóa tiếng Việt ở tiến trình OCR trên Windows.
 - Đã sửa lỗi dự đoán thay đổi theo padding/batch trong pipeline HTR mới.
 - Lượt fine-tune thêm residual và attention vào checkpoint cũ chưa vượt baseline; lượt tăng cường ảnh giảm lỗi trung bình nhưng không cải thiện mọi chỉ số.
-- Kiến trúc cải tiến đang được huấn luyện **từ trọng số ngẫu nhiên**, theo lịch 5 epoch ảnh từ và tối đa 60 epoch ảnh dòng, có dừng sớm. Chưa coi đây là model tốt hơn trước khi có kết quả đánh giá đầy đủ.
-- Checkpoint mới không tự động thay vào web. Demo hiện dùng các checkpoint CRNN/SVTR đã cấu hình ở backend.
+- Kiến trúc cải tiến đã hoàn tất **5 epoch ảnh từ và 60 epoch ảnh dòng từ trọng số ngẫu nhiên**. Checkpoint epoch dòng 58 đạt validation CER 4,77%, WER 15,53%; trên 201 ảnh test gốc đạt CER 7,65%, WER 22,16%, đều không dùng LLM. Đây không phải một tập đánh giá độc lập mới.
+- **Web demo dùng model HTR cải tiến epoch 58.** Trọng số và provenance được cung cấp ở [models/context-htr-epoch58](models/context-htr-epoch58/README.md). CRNN/SVTR được giữ làm tài liệu và công cụ tham chiếu.
 
 Chi tiết phương pháp và thực nghiệm nằm trong [training/README.md](training/README.md), [đánh giá bài báo UIT-HWDB](docs/uit_hwdb_paper_followup_2026-11-05.md) và [thiết kế train kiến trúc cải tiến từ đầu](docs/context_from_scratch_2026-11-05.md).
 
@@ -144,11 +144,14 @@ ORCVietNamese/
 └── app.py                               # Ứng dụng Streamlit tham chiếu
 ```
 
-Sau khi giải nén, ba thư mục `dataset/UIT_HWDB_word/`, `dataset/UIT_HWDB_line/`
+Checkpoint demo mới nằm trong `models/context-htr-epoch58/`: `best.pdparams`
+được tải qua Git LFS và `provenance.json` chứa kiến trúc, alphabet cùng cấu hình
+ảnh. Sau khi giải nén, ba thư mục `dataset/UIT_HWDB_word/`, `dataset/UIT_HWDB_line/`
 và `dataset/UIT_HWDB_paragraph/` xuất hiện tại máy local. File `viz/backend/.env`
 được tạo từ `.env.example` để chứa cấu hình và API key riêng. Khi làm theo lệnh
 train bên dưới, `runs/` chứa manifest, alphabet, checkpoint, dự đoán và báo cáo.
-Các thư mục sinh ra này cùng môi trường `.venv/` được Git bỏ qua.
+Các thư mục sinh ra này cùng môi trường `.venv/` được Git bỏ qua; chỉ checkpoint
+đã chọn trong `models/context-htr-epoch58/` được đưa lên Git LFS.
 
 Các bài kiểm tra nằm trong những file `test_*.py` ở `training/` và
 `viz/backend/`. `training/` cũng giữ các script train/fine-tune và báo cáo của
@@ -157,7 +160,7 @@ hiện tại. LLM và decoder ngôn ngữ của web demo không tham gia pipelin
 
 ## Chạy demo trên máy cá nhân
 
-Các lệnh dưới đây dùng **PowerShell trên Windows**, chạy từ thư mục gốc của repo. Môi trường đã kiểm tra trong quá trình phát triển là Python 3.11, PaddlePaddle GPU 3.2.2, mã nguồn PaddleOCR `release/2.7` và RTX 2070 Super 8 GB. Cần Node.js để build giao diện và driver/CUDA phù hợp với wheel Paddle GPU.
+Các lệnh dưới đây dùng **PowerShell trên Windows**, chạy từ thư mục gốc của repo. Model demo mới dùng Python 3.11, PaddlePaddle GPU 3.2.2 và RTX 2070 Super 8 GB; không cần clone PaddleOCR để chạy HTR mới. Cần Node.js để build giao diện và driver/CUDA phù hợp với wheel Paddle GPU.
 
 ### 1. Tải mã nguồn và tạo môi trường
 
@@ -169,28 +172,29 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 
-git clone --branch release/2.7 --depth 1 https://github.com/PaddlePaddle/PaddleOCR.git ..\PaddleOCR
 ```
 
 Cài **PaddlePaddle GPU tương thích driver/CUDA và hệ điều hành** theo [hướng dẫn chính thức](https://www.paddlepaddle.org.cn/install/quick). Phiên bản GPU 3.2.2 đã được dùng để kiểm tra pipeline train của dự án. Sau khi cài Paddle:
 
 ```powershell
-python -m pip install -r ..\PaddleOCR\requirements.txt
 python -m pip install -r viz/backend/requirements.txt
 python -m pip install -r training/requirements.txt
 python -c "import paddle; print(paddle.__version__); print('CUDA:', paddle.is_compiled_with_cuda())"
 ```
 
-Huấn luyện và decoder SVTR beam hiện tại cần bản Paddle hỗ trợ GPU. Nếu dùng CPU cho demo, phải chọn decoder greedy và chỉnh `Global.use_gpu` trong cấu hình inference; CPU không phải cấu hình train của hướng dẫn này.
+OCR của demo mới cần interpreter có Paddle GPU. Có thể đặt `HTR_PYTHON` trỏ
+đến môi trường GPU riêng nếu FastAPI/Gradio chạy trong một môi trường khác.
 
-### 2. Tải checkpoint tham chiếu cho demo
+### 2. Tải checkpoint HTR mới cho demo
 
-- [SVTR Stage 2 trên Kaggle Models](https://www.kaggle.com/models/thoandanh/svtr-vietnamese-handwriten).
-- [CRNN Stage 2 trên Kaggle Models](https://www.kaggle.com/models/thoandanh/crnn-vietnamese-handwriten).
+```powershell
+git lfs install
+git lfs pull --include="models/context-htr-epoch58/best.pdparams"
+```
 
-Tải và giải nén model; các đường dẫn `SVTR_CKPT` và `CRNN_CKPT` trỏ tới prefix checkpoint **không có đuôi `.pdparams`**. Ví dụ SVTR kết thúc bằng `SVTR/Stage2/best_accuracy/best_accuracy`, CRNN kết thúc bằng `CRNN/Stage2/best_accuracy`.
-
-Dictionary của checkpoint demo có 161 dòng; sau khi Paddle thêm space và blank, head có 163 đầu ra. Giữ nguyên mapping này khi dùng trọng số cũ. Model train từ đầu dùng alphabet riêng được lưu trong provenance của run.
+Thư mục `models/context-htr-epoch58/` phải có `best.pdparams` và `provenance.json`.
+Model nạp alphabet và kích thước ảnh từ provenance; backend kiểm tra SHA-256 để
+tránh dùng nhầm trọng số. Không thay dictionary CRNN/SVTR cũ vào checkpoint này.
 
 ### 3. Cấu hình đường dẫn và API key LLM
 
@@ -203,16 +207,10 @@ Copy-Item viz/backend/.env.example viz/backend/.env
 Mở `viz/backend/.env`, thay các đường dẫn ví dụ bằng đường dẫn thật trên máy. Có thể dùng dấu `/` cho đường dẫn Windows:
 
 ```dotenv
-PADDLEOCR_DIR=C:/OCR/PaddleOCR
-PADDLEOCR_PYTHON=C:/OCR/ORCVietNamese/.venv/Scripts/python.exe
-WORK_DIR=C:/OCR/ORCVietNamese
-DICT_PATH=C:/OCR/ORCVietNamese/vietnamses_dict.txt
-SVTR_CFG=C:/OCR/ORCVietNamese/rec_svtr_stage2.yml
-CRNN_CFG=C:/OCR/ORCVietNamese/rec_crnn_stage2.yml
-SVTR_CKPT=C:/OCR/models/SVTR/Stage2/best_accuracy/best_accuracy
-CRNN_CKPT=C:/OCR/models/CRNN/Stage2/best_accuracy
+HTR_RUN_DIR=C:/OCR/ORCVietNamese/models/context-htr-epoch58
+HTR_PYTHON=C:/OCR/ORCVietNamese/.venv/Scripts/python.exe
+HTR_CHECKPOINT_SHA256=8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b
 TEMP_DIR=C:/OCR/ORCVietNamese/temp_infer
-SVTR_DECODER=beam
 VIZ_HOST=127.0.0.1
 VIZ_PORT=7860
 GRADIO_SHARE=0
@@ -251,9 +249,13 @@ Pop-Location
 python viz/backend/server.py
 ```
 
-Mở [http://127.0.0.1:7860/#demo](http://127.0.0.1:7860/#demo), tải ảnh **một dòng chữ** và chọn SVTR hoặc CRNN. `/healthz` trả trạng thái server và việc cấu hình LLM mà không trả API key; `/api/models` liệt kê model demo.
+Mở [http://127.0.0.1:7860/#demo](http://127.0.0.1:7860/#demo), tải ảnh **một dòng chữ**
+và bấm nhận dạng bằng **HTR cải tiến**. `/healthz` trả phiên bản checkpoint và
+trạng thái cấu hình LLM mà không trả API key; `/api/models` liệt kê model demo.
 
-Để phát triển frontend riêng, chạy `npm run dev` trong `viz/frontend` và giữ backend chạy ở cổng 7860. Với ảnh cắt dòng UIT-HWDB, nên giữ `Adaptive thresholding` tắt: đối chứng đã cho thấy bước này có thể làm hỏng nét ở một số ảnh.
+Để phát triển frontend riêng, chạy `npm run dev` trong `viz/frontend` và giữ
+backend chạy ở cổng 7860. Backend đưa ảnh gốc vào pipeline grayscale/crop/resize
+của model mới; không áp bước khử nền adaptive của demo cũ.
 
 ## Huấn luyện kiến trúc cải tiến trên GPU
 

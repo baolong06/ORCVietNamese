@@ -76,8 +76,8 @@ export function TrainingSection() {
       <SectionHeading
         eyebrow="Chương 3-4 · Huấn luyện"
         eyebrowIcon={<Settings2 className="h-3.5 w-3.5" />}
-        title="Chiến lược huấn luyện & Siêu tham số"
-        description="Do dữ liệu chữ viết tay tiếng Việt hạn chế, nhóm áp dụng chiến lược 2-Stage Fine-Tuning để chuyển giao tri thức từ trọng số pretrained một cách êm ái, tránh hiện tượng phá hủy đặc trưng (knowledge destruction)."
+        title="Huấn luyện các mô hình tham chiếu"
+        description="Cấu hình CRNN/SVTR trong báo cáo trước. Model HTR đang chạy trên demo được train riêng từ trọng số ngẫu nhiên: 5 epoch ảnh từ, 60 epoch ảnh dòng, chọn checkpoint epoch 58."
       />
 
       {/* 2-stage cards */}

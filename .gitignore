@@ -33,6 +33,13 @@ temp_infer/
 /dataset/archives/*
 !/dataset/archives/*.zip
 /runs/
+/models/*
+!/models/context-htr-epoch58/
+/models/context-htr-epoch58/*
+!/models/context-htr-epoch58/best.pdparams
+!/models/context-htr-epoch58/provenance.json
+!/models/context-htr-epoch58/deployment.json
+!/models/context-htr-epoch58/README.md
 /PaddleOCR/
 *.pdparams.pending
 *.pdopt.pending

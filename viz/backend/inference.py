@@ -6,6 +6,11 @@ import numpy as np
 from pathlib import Path
 from PIL import Image
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+HTR_RUN_DIR = os.environ.get("HTR_RUN_DIR", str(REPO_ROOT / "models/context-htr-epoch58"))
+HTR_PYTHON = os.environ.get("HTR_PYTHON", os.environ.get("PADDLEOCR_PYTHON", sys.executable))
+HTR_CHECKPOINT_SHA256 = os.environ.get("HTR_CHECKPOINT_SHA256", "8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b")
+
 # Configuration Constants
 PADDLEOCR_DIR = os.environ.get('PADDLEOCR_DIR', '/kaggle/working/PaddleOCR')
 PADDLEOCR_PYTHON = os.environ.get('PADDLEOCR_PYTHON', sys.executable)
@@ -18,7 +23,7 @@ SVTR_CFG      = os.environ.get('SVTR_CFG', '/kaggle/working/rec_svtr_stage2.yml'
 CRNN_CFG      = os.environ.get('CRNN_CFG', '/kaggle/working/rec_crnn_stage2.yml')
 TEMP_DIR      = os.environ.get('TEMP_DIR', '/kaggle/working/temp_infer')
 
-MODEL_MAP = {
+LEGACY_MODEL_MAP = {
     "SVTR (High Accuracy)": {
         "ckpt": SVTR_CKPT, "cfg": SVTR_CFG, "shape": "3,48,800", "algo": "SVTR",
     },
@@ -26,6 +31,44 @@ MODEL_MAP = {
         "ckpt": CRNN_CKPT, "cfg": CRNN_CFG, "shape": "3,32,960", "algo": "CRNN",
     },
 }
+
+MODEL_MAP = {
+    "HTR cải tiến": {"algo": "HTR cải tiến", "type": "context_htr_v1",
+                    "shape": "1,80,1536", "epoch": 58},
+}
+
+
+def htr_status() -> dict:
+    root = Path(HTR_RUN_DIR)
+    return {"model": "HTR cải tiến", "epoch": 58,
+            "configured": (root / "best.pdparams").is_file() and (root / "provenance.json").is_file(),
+            "checkpoint_sha256": HTR_CHECKPOINT_SHA256}
+
+
+def run_htr(img_path: str) -> tuple[list, float, str]:
+    root = Path(HTR_RUN_DIR)
+    if not (root / "best.pdparams").is_file() or not (root / "provenance.json").is_file():
+        raise RuntimeError("Thiếu checkpoint HTR mới. Cấu hình HTR_RUN_DIR chứa best.pdparams và provenance.json.")
+    cmd = [HTR_PYTHON, str(REPO_ROOT / "training/infer_htr.py"),
+           "--run", str(root), "--image", str(Path(img_path).resolve()),
+           "--json-marker", "--include-preview", "--expected-checkpoint-sha256", HTR_CHECKPOINT_SHA256]
+    started = time.perf_counter()
+    proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+        env={**os.environ, "PYTHONIOENCODING": "utf-8"}, cwd=str(REPO_ROOT), timeout=120)
+    elapsed = time.perf_counter() - started
+    raw = proc.stdout + proc.stderr
+    if proc.returncode:
+        raise RuntimeError(f"HTR inference failed (exit {proc.returncode}): {raw[-3000:]}")
+    payloads = [line[len("OCR_RESULT_JSON="):] for line in proc.stdout.splitlines()
+                if line.startswith("OCR_RESULT_JSON=")]
+    if len(payloads) != 1:
+        raise RuntimeError("Missing or duplicated HTR result")
+    result = json.loads(payloads[0])
+    if not isinstance(result.get("text"), str) or result.get("checkpoint_sha256") != HTR_CHECKPOINT_SHA256:
+        raise RuntimeError("Invalid HTR result or checkpoint identity")
+    result["conf"] = None
+    logs = "\n".join(line for line in proc.stdout.splitlines() if not line.startswith("OCR_RESULT_JSON=")) + proc.stderr
+    return [result], elapsed, logs
 
 
 def safe_crop_text_band(image: Image.Image) -> Image.Image:
@@ -136,7 +179,10 @@ def parse_infer_output(raw: str) -> list[dict]:
 
 # Inference Process Wrapper
 def run_inference(img_path: str, model_key: str) -> tuple[list, float, str]:
-    model = MODEL_MAP[model_key]
+    if model_key in MODEL_MAP:
+        return run_htr(img_path)
+    # Retained for offline comparisons; the web API exposes only MODEL_MAP.
+    model = LEGACY_MODEL_MAP[model_key]
     use_beam = model["algo"] == "SVTR" and os.environ.get("SVTR_DECODER", "beam") == "beam"
     if use_beam:
         cmd = [

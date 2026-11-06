@@ -15,21 +15,15 @@ import { resolveGradioUrl } from "@/lib/gradio";
 
 const MODELS = [
   {
-    key: "SVTR (High Accuracy)",
-    label: "SVTR · High accuracy",
-    description: "Transformer-based, best characters/word, slower.",
-  },
-  {
-    key: "CRNN (High Speed)",
-    label: "CRNN · High speed",
-    description: "CNN + RNN, faster inference, slightly lower accuracy.",
+    key: "HTR cải tiến",
+    label: "HTR cải tiến · Model mới",
+    description: "Huấn luyện trực tiếp trên ảnh chữ viết tay tiếng Việt.",
   },
 ];
 
 export default function App() {
   const [config, setConfig] = useState<ConfigValues>({
     model: MODELS[0]!.key,
-    usePreprocess: false,
   });
   const [image, setImage] = useState<UploadedImage | null>(null);
   const { status, response, error, run } = useGradioInfer();
@@ -38,7 +32,7 @@ export default function App() {
 
   const onRun = async () => {
     if (!image) return;
-    await run(image.file, config.model, config.usePreprocess, true);
+    await run(image.file, config.model, false, true);
   };
 
   return (
@@ -52,7 +46,7 @@ export default function App() {
             eyebrow="Demo trực quan"
             eyebrowIcon={<MonitorPlay className="h-3.5 w-3.5" />}
             title="Dùng thử nhận dạng trực tiếp"
-            description="Tải lên ảnh dòng chữ viết tay tiếng Việt, chọn mô hình CRNN hoặc SVTR và xem kết quả nhận dạng theo thời gian thực."
+            description="Tải lên ảnh một dòng chữ viết tay tiếng Việt để nhận dạng bằng mô hình cải tiến mới."
           />
           <div className="grid gap-6 lg:grid-cols-[1fr_1.05fr]">
             <div className="flex flex-col gap-6">

@@ -42,28 +42,28 @@ const PIPELINE_STEPS: {
     step: "01",
     title: "Tiền xử lý",
     subtitle: "Preprocessing",
-    desc: "Ảnh dòng văn bản được chuẩn hóa về độ phân giải cố định (32×640 cho CRNN, 48×800 cho SVTR), giải mã sang định dạng BGR ba kênh và chuẩn hóa cường độ pixel.",
+    desc: "Ảnh được chuyển sang thang xám, cắt khoảng trắng có kiểm soát và chuẩn hóa cao 80 pixel. Chiều rộng theo tỷ lệ ảnh, tối đa 1536 pixel.",
     icon: <ScanLine className="h-5 w-5" strokeWidth={2} />,
   },
   {
     step: "02",
     title: "Trích xuất đặc trưng",
     subtitle: "Backbone",
-    desc: "CRNN dùng ResNet-34 với các khối tích chập có kết nối tắt; SVTR dùng SVTRNet với các khối Mixing kết hợp Local và Global Attention. Đầu ra là một feature sequence theo trục ngang.",
+    desc: "Residual CNN gồm 9 lớp tích chập học nét chữ và dấu tiếng Việt. Vùng padding được loại khỏi thống kê chuẩn hóa để kết quả nhất quán giữa các batch.",
     icon: <Boxes className="h-5 w-5" strokeWidth={2} />,
   },
   {
     step: "03",
     title: "Mô hình hóa chuỗi",
     subtitle: "Neck",
-    desc: "CRNN dùng cụm BiLSTM hai chiều (hidden 256) khai thác ngữ cảnh hai hướng; SVTR dùng SequenceEncoder dạng Reshape vì backbone đã tự mô hình hóa ngữ cảnh.",
+    desc: "Hai lớp BiLSTM kết hợp hai khối self-attention khai thác quan hệ giữa các vị trí trong dòng ảnh, không nhận bản chép tham chiếu làm đầu vào.",
     icon: <Workflow className="h-5 w-5" strokeWidth={2} />,
   },
   {
     step: "04",
     title: "Giải mã",
     subtitle: "Head — CTC",
-    desc: "Cả hai mô hình dùng CTC Head, huấn luyện bằng CTCLoss và hậu xử lý CTCLabelDecode, ánh xạ mỗi bước thời gian sang phân phối xác suất ký tự cộng blank.",
+    desc: "CTC Head ánh xạ đặc trưng ảnh thành chuỗi ký tự bằng greedy CTC. Web có thêm bước LLM đối chiếu ảnh; điểm đánh giá model được đo trước bước này.",
     icon: <Type className="h-5 w-5" strokeWidth={2} />,
   },
 ];
@@ -182,7 +182,7 @@ export function ArchitectureSection() {
         eyebrow="Chương 3 · Phương pháp đề xuất"
         eyebrowIcon={<Layers className="h-3.5 w-3.5" />}
         title="Phương pháp & Kiến trúc mô hình"
-        description="Hệ thống được xây dựng trên hai kiến trúc tiêu biểu — CRNN và SVTR — cùng dùng chung một pipeline xử lý thống nhất và hàm mất mát CTC để đảm bảo so sánh khách quan."
+        description="Demo hiện dùng residual CNN–BiLSTM–attention–CTC được train từ đầu. Các sơ đồ CRNN và SVTR phía dưới là kiến trúc tham chiếu trong báo cáo trước."
       />
 
       {/* 3.1 — Pipeline overview */}
@@ -192,11 +192,9 @@ export function ArchitectureSection() {
           hệ thống
         </h3>
         <p className="mb-5 mt-2 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          Luồng xử lý dữ liệu được thiết kế thống nhất cho cả hai kiến trúc, đi
-          từ khâu tiếp nhận ảnh đầu vào đến khi xuất ra chuỗi văn bản cuối cùng,
-          gồm bốn thành phần chính. Việc thống nhất CTC làm hàm mất mát giúp mọi
-          khác biệt về hiệu năng phản ánh đúng năng lực của bản thân kiến trúc
-          trích xuất đặc trưng và mô hình hóa chuỗi.
+          Model mới học trực tiếp từ ảnh–nhãn trên UIT-HWDB. Luồng nhận dạng
+          gồm chuẩn hóa ảnh, trích xuất nét chữ, học quan hệ chuỗi và giải mã CTC.
+          Checkpoint đang triển khai được chọn ở epoch dòng 58 bằng CER validation.
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {PIPELINE_STEPS.map((s) => (

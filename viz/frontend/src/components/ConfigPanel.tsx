@@ -1,11 +1,9 @@
-import { Wand2, Gauge } from "lucide-react";
+import { Gauge } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { RadioGroup, RadioCard } from "@/components/ui/radio-group";
-import { Switch } from "@/components/ui/switch";
 
 export type ConfigValues = {
   model: string;
-  usePreprocess: boolean;
 };
 
 type Props = {
@@ -16,7 +14,6 @@ type Props = {
 
 export function ConfigPanel({ models, value, onChange }: Props) {
   const setModel = (model: string) => onChange({ ...value, model });
-  const setPrep = (usePreprocess: boolean) => onChange({ ...value, usePreprocess });
 
   return (
     <Card>
@@ -25,7 +22,7 @@ export function ConfigPanel({ models, value, onChange }: Props) {
           <CardTitle className="flex items-center gap-2">
             <Gauge className="h-4 w-4 text-lavender-500" /> Model & processing
           </CardTitle>
-          <CardDescription>Pick an architecture and tune the input pipeline.</CardDescription>
+          <CardDescription>Mô hình đã huấn luyện mới, ảnh được chuẩn hóa tự động.</CardDescription>
         </div>
       </CardHeader>
 
@@ -40,42 +37,6 @@ export function ConfigPanel({ models, value, onChange }: Props) {
         ))}
       </RadioGroup>
 
-      <div className="mt-5 space-y-3">
-        <ToggleRow
-          icon={<Wand2 className="h-4 w-4 text-lavender-500" />}
-          title="Adaptive thresholding"
-          subtitle="Cleans uneven lighting and shadows before OCR."
-          checked={value.usePreprocess}
-          onChange={setPrep}
-        />
-      </div>
     </Card>
-  );
-}
-
-function ToggleRow({
-  icon,
-  title,
-  subtitle,
-  checked,
-  onChange,
-}: {
-  icon: React.ReactNode;
-  title: string;
-  subtitle: string;
-  checked: boolean;
-  onChange: (next: boolean) => void;
-}) {
-  return (
-    <label className="flex cursor-pointer items-start justify-between gap-4 rounded-2xl border border-lavender-100 bg-white/60 p-3 transition-colors hover:bg-lavender-50/60">
-      <span className="flex items-start gap-3">
-        <span className="mt-0.5">{icon}</span>
-        <span className="flex flex-col">
-          <span className="text-sm font-medium text-ink">{title}</span>
-          <span className="text-xs text-ink-muted">{subtitle}</span>
-        </span>
-      </span>
-      <Switch checked={checked} onCheckedChange={onChange} />
-    </label>
   );
 }

@@ -41,6 +41,7 @@ from inference import (
     adaptive_preprocess_for_ocr,
     run_inference,
     safe_crop_text_band,
+    htr_status,
 )
 from llm_correction import correct_ocr, llm_status
 
@@ -80,7 +81,7 @@ def _encode_preview(img: Image.Image, max_w: int = 1000) -> str:
 
 
 def infer(
-    image: Image.Image | None,
+    image: Image.Image | str | None,
     model_choice: str,
     use_preprocess: bool,
     use_llm: bool = False,
@@ -123,18 +124,30 @@ def infer(
             "error": f"Unknown model: {model_choice!r}",
         }
 
-    img_rgb = image.convert("RGB")
-    img_to_save = safe_crop_text_band(
-        adaptive_preprocess_for_ocr(img_rgb) if use_preprocess else img_rgb
-    )
+    source_path = Path(image) if isinstance(image, str) else None
+    if source_path:
+        with Image.open(source_path) as original:
+            img_rgb = original.convert("RGB")
+    else:
+        img_rgb = image.convert("RGB")
+    is_htr = MODEL_MAP[model_choice].get("type") == "context_htr_v1"
+    img_to_save = img_rgb if is_htr else safe_crop_text_band(
+        adaptive_preprocess_for_ocr(img_rgb) if use_preprocess else img_rgb)
     processed_preview = _encode_preview(img_to_save)
 
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    with tempfile.NamedTemporaryFile(suffix=".png", dir=TEMP_DIR, delete=False) as tmp:
-        tmp_path = tmp.name
+    tmp_path = None
     try:
-        img_to_save.save(tmp_path, format="PNG")
-        results, elapsed, raw_out = run_inference(tmp_path, model_choice)
+        if is_htr and source_path:
+            inference_path = str(source_path)
+        else:
+            os.makedirs(TEMP_DIR, exist_ok=True)
+            with tempfile.NamedTemporaryFile(suffix=".png", dir=TEMP_DIR, delete=False) as tmp:
+                tmp_path = tmp.name
+            img_to_save.save(tmp_path, format="PNG")
+            inference_path = tmp_path
+        results, elapsed, raw_out = run_inference(inference_path, model_choice)
+        if is_htr and results:
+            processed_preview = results[0].pop("input_preview", processed_preview)
     except Exception as e:
         return {
             "ok": False,
@@ -147,7 +160,8 @@ def infer(
             "error": str(e),
         }
     finally:
-        Path(tmp_path).unlink(missing_ok=True)
+        if tmp_path:
+            Path(tmp_path).unlink(missing_ok=True)
 
     correction = correct_ocr(img_rgb, results, bool(use_llm))
     return {
@@ -157,7 +171,7 @@ def infer(
         "llm": correction,
         "raw": raw_out,
         "model": MODEL_MAP[model_choice]["algo"],
-        "preprocessed": bool(use_preprocess),
+        "preprocessed": bool(is_htr or use_preprocess),
         "processed_image": processed_preview,
         "error": None,
     }
@@ -171,13 +185,13 @@ def build_demo() -> gr.Blocks:
             "This Gradio surface exists so the React frontend can call `/gradio` via "
             "`@gradio/client`. The actual UI lives in the React SPA."
         )
-        image_in = gr.Image(type="pil", label="Image")
+        image_in = gr.Image(type="filepath", image_mode=None, label="Image")
         model_in = gr.Radio(
             choices=list(MODEL_MAP.keys()),
             value=list(MODEL_MAP.keys())[0],
             label="Model",
         )
-        prep_in = gr.Checkbox(value=False, label="Adaptive preprocess")
+        prep_in = gr.Checkbox(value=False, label="Adaptive preprocess", visible=False)
         llm_in = gr.Checkbox(value=False, label="LLM: send image and OCR to configured API")
         out = gr.JSON(label="Result")
         btn = gr.Button("Infer")
@@ -209,6 +223,7 @@ def build_app() -> FastAPI:
             "models": list(MODEL_MAP.keys()),
             "spa_mounted": FRONTEND_DIST.is_dir(),
             "llm": llm_status(),
+            "ocr": htr_status(),
         }
 
     @app.get("/api/models")

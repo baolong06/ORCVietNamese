@@ -1,1 +1,2 @@
 dataset/archives/*.zip filter=lfs diff=lfs merge=lfs -text
+models/context-htr-epoch58/best.pdparams filter=lfs diff=lfs merge=lfs -text

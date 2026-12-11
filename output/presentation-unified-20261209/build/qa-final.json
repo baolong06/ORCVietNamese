@@ -1,0 +1,27 @@
+{
+  "slides": 14,
+  "same_body_layout_for_13_content_pages": true,
+  "native_sequential_folios": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "numeric_tables_preserved": 5,
+  "source_images_preserved": true,
+  "speaker_notes_with_sources": 14,
+  "native_text_overflow": false,
+  "all_final_pages_visually_reviewed": true,
+  "source_sha256": "ef3578e16346b730524d4740573faf9f615d860de385370fe4cbbab58362aa3b",
+  "final_sha256": "4665848574e2d6f4efd724d574b644d525bd1be0b1a96d290a3114f4edc5b770",
+  "delivered_path": "C:\\Users\\LuongBaoLong\\Desktop\\Slide_Hamilton_va_OCR_20261209\\Bao_cao_Tri_tue_nhan_tao_Hamilton_va_OCR_dong_bo.pptx"
+}

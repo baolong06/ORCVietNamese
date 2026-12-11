@@ -1,0 +1,16 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/25k2pv","index":7,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/0na9wni9","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"CƠ SỞ LÝ THUYẾT","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/fm183iho","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Khi nào tồn tại tour kín?","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/e1srud03","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Định lý Schwenk áp dụng cho bàn chữ nhật đầy đủ, với m ≤ n","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/ps3q9szq","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: Schwenk (1991), định lý trang 326","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/oru90ni5","kind":"textbox","name":"Panel heading","position":{"left":76,"top":220,"width":1110,"height":38},"text":"Không có tour kín nếu gặp một trong các điều kiện","style":{"fontSize":28,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/nql87ihk","kind":"shape","name":"Graph vertex 24","position":{"left":91,"top":289,"width":8,"height":8},"geometry":"ellipse","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/2pcryx0z","kind":"textbox","name":"Text","position":{"left":114,"top":281,"width":511,"height":68},"text":"m và n đều lẻ","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/5wzqx8jm","kind":"shape","name":"Graph vertex 25","position":{"left":91,"top":369,"width":8,"height":8},"geometry":"ellipse","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/4vqpo3i1","kind":"textbox","name":"Text","position":{"left":114,"top":361,"width":511,"height":68},"text":"m bằng 1, 2 hoặc 4","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/qxgb6pwb","kind":"shape","name":"Graph vertex 26","position":{"left":91,"top":449,"width":8,"height":8},"geometry":"ellipse","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/by9szaxw","kind":"textbox","name":"Text","position":{"left":114,"top":441,"width":511,"height":68},"text":"m = 3 và n thuộc {4, 6, 8}","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"tb/zetcripw","kind":"table","position":{"left":710,"top":270,"width":450,"height":329},"text":"Bàn cờ\tTour kín\n5×5\tKhông\n6×6\tCó\n8×8\tCó\n4×8\tKhông\n3×10\tCó","rows":6,"cols":2},
+{"id":"sh/dkra1kv2","kind":"textbox","name":"Text","position":{"left":90,"top":552,"width":550,"height":70},"text":"Điều kiện tồn tại giúp loại sớm trường hợp bất khả thi","style":{"fontSize":26.67,"color":"#526782"},"geometry":"rect","lineWidth":0}
+]}

@@ -10,6 +10,9 @@ export type LLMCorrection = {
   message: string;
   changes: { before: string; after: string }[];
   uncertain_spans: string[];
+  input_mode: "text_only";
+  images_sent: false;
+  selections?: { line_id: string; candidate_id: string }[];
 };
 
 export type InferResponse = {
@@ -83,13 +86,15 @@ export async function infer(
   modelChoice: string,
   usePreprocess: boolean,
   useLLM = false,
+  inputUnit: "word" | "line" | "paragraph" = "line",
 ): Promise<InferResponse> {
   const client = await getClient();
-  const result = await client.predict("/infer", [
+  const result = await client.predict("/infer_unit", [
     imageFile,
     modelChoice,
     usePreprocess,
     useLLM,
+    inputUnit,
   ]);
   // Gradio wraps the function's return in `result.data` (array of outputs).
   const payload = Array.isArray(result.data) ? result.data[0] : result.data;

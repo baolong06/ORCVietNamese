@@ -6,3 +6,4 @@ Pillow>=10
 PyYAML>=6
 rapidfuzz>=3
 psutil>=5.9
+scipy>=1.10

@@ -105,6 +105,12 @@ def model_from_provenance(provenance):
     architecture = provenance.get("model_type", "htr")
     if architecture == "context_htr_v1":
         return ContextHTR(classes)
+    if architecture == 'htr_convtext_v1':
+        from convtext_htr import HTRConvText
+        return HTRConvText(classes)
+    from baseline_models import BASELINES, make_baseline
+    if architecture in BASELINES:
+        return make_baseline(classes, architecture)
     if architecture != "htr":
         raise ValueError(f"Unknown model type: {architecture}")
     return HTR(classes, provenance.get("padding_mode", "legacy"))

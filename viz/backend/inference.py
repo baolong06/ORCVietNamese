@@ -5,6 +5,7 @@ import cv2
 import numpy as np
 from pathlib import Path
 from PIL import Image
+from ocr_comparison import available_models
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 HTR_RUN_DIR = os.environ.get("HTR_RUN_DIR", str(REPO_ROOT / "models/context-htr-epoch58"))
@@ -39,19 +40,40 @@ MODEL_MAP = {
 
 
 def htr_status() -> dict:
+    refresh_model_map()
+    current = next((bundle for bundle in MODEL_MAP.values() if bundle.get('visual_only')),None)
+    if current:
+        return {'model':current['algo'],'model_type':current['type'],'epoch':current['epoch'],
+                'configured':True,'full_corpus':True,'checkpoint_sha256':current['checkpoint_sha256']}
     root = Path(HTR_RUN_DIR)
     return {"model": "HTR cải tiến", "epoch": 58,
             "configured": (root / "best.pdparams").is_file() and (root / "provenance.json").is_file(),
             "checkpoint_sha256": HTR_CHECKPOINT_SHA256}
 
 
-def run_htr(img_path: str) -> tuple[list, float, str]:
-    root = Path(HTR_RUN_DIR)
+def refresh_model_map():
+    current = available_models()
+    if current:
+        MODEL_MAP.clear()
+        MODEL_MAP.update(current)
+        return
+    MODEL_MAP.update(current)
+    for key in list(MODEL_MAP):
+        if MODEL_MAP[key].get('visual_only') and key not in current:
+            del MODEL_MAP[key]
+
+
+def run_htr(img_path: str, bundle=None, input_unit='line') -> tuple[list, float, str]:
+    root = Path(bundle['run_dir'] if bundle else HTR_RUN_DIR)
+    expected_sha256 = bundle['checkpoint_sha256'] if bundle else HTR_CHECKPOINT_SHA256
     if not (root / "best.pdparams").is_file() or not (root / "provenance.json").is_file():
         raise RuntimeError("Thiếu checkpoint HTR mới. Cấu hình HTR_RUN_DIR chứa best.pdparams và provenance.json.")
     cmd = [HTR_PYTHON, str(REPO_ROOT / "training/infer_htr.py"),
            "--run", str(root), "--image", str(Path(img_path).resolve()),
-           "--json-marker", "--include-preview", "--expected-checkpoint-sha256", HTR_CHECKPOINT_SHA256]
+           "--json-marker", "--include-preview", "--expected-checkpoint-sha256", expected_sha256]
+    cmd+=['--unit',input_unit]
+    if not bundle or (bundle.get('supports_llm') and input_unit!='paragraph'):
+        cmd.append('--visual-candidates')
     started = time.perf_counter()
     proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
         env={**os.environ, "PYTHONIOENCODING": "utf-8"}, cwd=str(REPO_ROOT), timeout=120)
@@ -64,7 +86,7 @@ def run_htr(img_path: str) -> tuple[list, float, str]:
     if len(payloads) != 1:
         raise RuntimeError("Missing or duplicated HTR result")
     result = json.loads(payloads[0])
-    if not isinstance(result.get("text"), str) or result.get("checkpoint_sha256") != HTR_CHECKPOINT_SHA256:
+    if not isinstance(result.get("text"), str) or result.get("checkpoint_sha256") != expected_sha256:
         raise RuntimeError("Invalid HTR result or checkpoint identity")
     result["conf"] = None
     logs = "\n".join(line for line in proc.stdout.splitlines() if not line.startswith("OCR_RESULT_JSON=")) + proc.stderr
@@ -178,9 +200,9 @@ def parse_infer_output(raw: str) -> list[dict]:
     return results
 
 # Inference Process Wrapper
-def run_inference(img_path: str, model_key: str) -> tuple[list, float, str]:
+def run_inference(img_path: str, model_key: str, input_unit='line') -> tuple[list, float, str]:
     if model_key in MODEL_MAP:
-        return run_htr(img_path)
+        return run_htr(img_path, MODEL_MAP[model_key] if MODEL_MAP[model_key].get('visual_only') else None,input_unit)
     # Retained for offline comparisons; the web API exposes only MODEL_MAP.
     model = LEGACY_MODEL_MAP[model_key]
     use_beam = model["algo"] == "SVTR" and os.environ.get("SVTR_DECODER", "beam") == "beam"

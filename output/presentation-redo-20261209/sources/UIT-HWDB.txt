@@ -1,0 +1,506 @@
+UIT-HWDB: Using Transferring Method to
+Construct A Novel Benchmark for Evaluating
+Unconstrained Handwriting Image Recognition in
+Vietnamese
+Nghia Hieu Nguyen1,2
+, Duong T.D. Vo1,2
+, Kiet Van Nguyen1,2
+1University of Information Technology, Ho Chi Minh City, Vietnam
+2Vietnam National University, Ho Chi Minh City, Vietnam
+Email: 19520178@gm.uit.edu.vn, 19520483@gm.uit.edu.vn, kietnv@uit.edu.vn
+Abstract—Recognizing handwriting images is challenging due
+to the vast variation in writing style across many people and
+distinct linguistic aspects of writing languages. In Vietnamese,
+besides the modern Latin characters, there are accent and
+letter marks together with characters that draw confusion to
+state-of-the-art handwriting recognition methods. Moreover, as
+a low-resource language, there are not many datasets for re￾searching handwriting recognition in Vietnamese, which makes
+handwriting recognition in this language have a barrier for
+researchers to approach. Recent works evaluated offline hand￾writing recognition methods in Vietnamese using images from
+an online handwriting dataset constructed by connecting pen
+stroke coordinates without further processing. This approach
+obviously can not measure the ability of recognition methods
+effectively, as it is trivial and may be lack of features that are
+essential in offline handwriting images. Therefore, in this paper,
+we propose the Transferring method to construct a handwriting
+image dataset that associates crucial natural attributes required
+for offline handwriting images. Using our method, we provide a
+first high-quality synthetic dataset which is complex and natural
+for efficiently evaluating handwriting recognition methods. In
+addition, we conduct experiments with various state-of-the-art
+methods to figure out the challenge to reach the solution for
+handwriting recognition in Vietnamese.
+Index Terms—Vietnamese handwriting recognition, uncon￾strained handwriting recognition, Vietnamese handwriting image
+dataset, synthetic dataset
+I. INTRODUCTION
+H
+ANDWRITING Recognition has been a challenging task
+in image processing and computational linguistics. This
+task is traditionally divided into two main categories: online
+handwriting recognition and offline handwriting recognition.
+Because of the linguistic aspect and low-resource status of
+Vietnamese, recognizing Vietnamese handwriting images is
+still an arduous task. As collecting handwriting images is
+problematic, there are not many large-scale and high-standard
+dataset for researching handwriting recognition in Vietnamese.
+Previous works [1], [2] attempted to synthetically conduct
+offline handwriting datasets by using handwriting fonts to ren￾der images. However, datasets constructed by these approaches
+is not guaranteed to be natural as (1) for the approach proposed
+in [2], the stable form of computer fonts opposes to the various
+handwriting styles of human, which obviously makes font￾rendered handwriting images have different distribution to re￾alistic handwriting images; and (2) for the approach proposed
+in [1], the colors of strokes and background are not considered
+carefully, and re-arranging segmented characters to a defined
+line does not clearly express the unconstrained properties of
+realistic handwriting images. To this end, we analysed and
+conducted experiments and then propose a simple but effective
+method, called Transferring method, to construct an offline
+handwriting dataset from an online handwriting dataset. Using
+this method, we introduce the first offline handwriting dataset
+in Vietnamese in order to motivate research community to
+explore and conduct more experiments to ultimately create an
+effective framework to tackle offline handwriting recognition
+task in Vietnamese.
+II. RELATED WORKS
+Marti et al. [3] constructed the IAM dataset by creating
+forms containing computer-printed texts for volunteers to write
+down these texts in their own writing style. After collecting
+these filled forms, line segmentation algorithms and word
+segmentation algorithms were used to extract lines from hand￾written texts and words from extracted handwritten lines. On
+the other hand, the RIMES dataset [4] was constructed based
+on the content of mails. In both cases, a large number of
+annotators were called in to annotate the datasets, and the
+annotation processes were re-corrected many times for the
+quality assurance.
+Motivated by previous works and the shortage of Viet￾namese offline handwriting dataset, we propose a novel
+method, called Transferring method, to construct an offline
+handwriting dataset in Vietnamese by synthesizing funda￾mental attributes from different handwriting datasets. Our
+conducted experiments ensure the resulting dataset totally keep
+mainly essential properties of an offline handwriting image
+dataset, which bridge the gap between handwriting images
+captured in the real world and images constructed synthetically.
+Consequently, we introduce a novel offline handwriting im￾arXiv:2211.05407v1 [cs.CV] 10 Nov 2022
+
+age dataset in Vietnamese constructed using the Transferring
+method, named UIT-HWDB.
+III. CHALLENGE FROM WRITING CHARACTERISTICS OF
+VIETNAMESE LANGUAGE
+Like other Western languages, Vietnamese uses the mod￾ern Latin script for its writing system. However, there is a
+clear difference that Vietnamese relies heavily on diacritics,
+which makes Vietnamese handwriting more complicated in
+a distinct way. In the Vietnamese alphabet, there are seven
+letters that always have their attached diacritics: ă (breve), â,
+ê, ô (circumflex), ơ, ư (horn) and đ (bar); and five additional
+diacritics used to designate tone: grave (as in à), acute (as in
+á), hook above (as in ả), tilde (as in ã), and dot below (as in ạ)
+[5]. When being scrawled, some diacritics may be mistakenly
+read or seen as others, especially for computer vision systems.
+Specifically, a hook above glyph may look like a horn glyph (ủ
+versus ư), an acute glyph may be carelessly written to be like a
+grave glyph (á versus à), and a dot below under a letter i may
+make the character ị look like an exclamation mark (ị versus
+!). The examples above, and many more mistakes caused by
+carelessly written diacritics, frequently happen in real life and
+be an obstacle for optical character recognition for Vietnamese
+handwriting. Those flaws are also what we have encountered
+in our research, and we will analyze how the models stumble
+through them in Section 5.
+IV. UIT-HWDB DATASET
+A. Transferring method
+We present in this section the Transferring method to syn￾thetically construct a Vietnamese handwriting image dataset.
+The novel constructed dataset must have the fully essential
+properties of a realistic handwriting image dataset. To achieve
+this requirement, the Transferring method first constructs
+the handwritten characters into an image, then applies the
+color variation to make the image more natural. The way of
+considering these real-world factors is detailed as follows:
+1) Human handwriting style:
+The handwriting style is one of the specific properties that
+distinguish handwritten text from computer-printed text. More￾over, the variation of handwriting style is the most important
+characteristic required for a handwriting dataset, both online
+and offline.
+Previous works [2] automatically used handwriting fonts to
+construct offline handwriting images, which causes the gap
+between natural handwriting images and synthetic handwriting
+images. To bridge this gap, we inherit handwritten characters
+from an online handwriting dataset, the VNOnDB [6]. This
+approach guarantees the vast variation in natural writing style
+of human.
+2) Color:
+Recent works [7]–[9] constructed handwriting images in
+Vietnamese by connecting coordinates of pen stroke in the
+VNOnDB dataset [6]. They kept the ink color as black (0 for
+pixel value) and the background color as white (255 for pixel
+value). This approach is intuitively not natural. Ignoring the
+Algorithm 1 Pseudocode for the Transferring method (U(a, b)
+is the discrete uniform distribution in range [a, b], Beta(α, β)
+is the beta distribution).
+Require:
+• coords = (xn, yn)n∈N: the sequence of coordinates of
+a pen stroke.
+• all_strokes: the sequence of coordinates sequences of
+all strokes in the image.
+• bg_dis = (αm, βm)m∈N: the sequence of m pairs
+of parameters for approximated beta distributions of
+background color.
+• stroke_dis = (αm, βm)m∈N: the sequence of m pairs
+of parameters for approximated beta distributions of
+stroke color.
+Ensure: a handwriting image containing characters drawed by
+the input coordinates.
+procedure RENDER_IMAGE(all_strokes)
+image ← 255 for all pixels
+for coords in all_strokes do
+for ith in [1 : length(coords)] do
+image[coordsith−1 : coordsith] ← 0
+end for
+end for
+return image
+end procedure
+procedure RENDER_COLOR(image)
+stroke_ps ← [] . Sequence of stroke color variables
+bg_ps ← [] . Sequence of background color variables
+for ith in [1:m] do
+α, β ← stroke_dis[ith]
+stroke_ps.append(X ∼ Beta(α, β))
+end for
+for ith in [1:m] do
+α, β ← bg_dis[ith]
+bg_ps.append(X ∼ Beta(α, β))
+end for
+ith ∼ U(1, m) . Randomly use ith random variable,
+regarding both stroke and background color
+for each pixel p in image do
+if p is 0 then . Is stroke pixel
+p ← stroke_ps[ith] × 255.0
+else . Is background pixel
+p ← bg_ps[ith] × 255.0
+end if
+end for
+end procedure
+image ← RENDER_IMAGE(all_strokes)
+image ← RENDER_COLOR(image)
+
+color factors also means that we unintentionally reduce the
+complexity of the image compared with an image captured
+in reality, which causes the gap between research and realistic
+applications. To address these downsides, we take into account
+the complexity of the color.
+For more details, we analyze the colors from the IAM
+dataset [3]. The IAM dataset was collected manually, con￾taining the real-world variation of both stroke colors and
+background colors. Therefore, the distributions of color in this
+dataset are natural enough to bridge the gap between synthetic
+images and real-world captured images. In the IAM dataset,
+for each image subset we intend to sample the stroke color
+values and background color values to get the corresponding
+color sampling distributions. We find that the color distribu￾tions have a finite range from 0 to 255 and have variously
+flexible shapes and skewnesses. After visualizing the color
+sampling distributions and taking into account the aforemen￾tioned statement, we finally come up with approximating the
+beta distribution for stroke colors and background colors of
+each subset. We then calculate and have a list of α and β shape
+parameters for the beta distribution of the stroke colors and
+background colors. We apply to the strokes and background of
+handwriting images with random colors that follow the stroke
+and background color beta distribution which were generated
+from randomly picked pairs of α and β parameters from the
+list. In this way, we ensure the nature of colors for handwriting
+images created synthetically.
+3) Stroke-width:
+Although most synthetic handwriting datasets are constructed
+in various ways that resemble images captured in the real
+world, they still miss the stroke-width variation. But in our
+work, experiments show that this factor is not essential and
+can be slightly ignored to keep the Transferring method
+simple without reducing the complexity of the dataset. We
+will carefully analyze this statement in Section 5.
+4) Annotation:
+Ground truth texts for the dataset are inherited from the
+ground truth texts of the VNOnDB dataset [6]. However, from
+VNOnDB, there are some incorrect labels for handwriting
+images. Therefore, we also re-correct their mislabeled ground
+truth texts during the image constructing process.
+B. UIT-HWDB dataset
+Using the Transferring method with the VNOnDB as
+the online handwriting dataset and the IAM as the source
+for extracting colors, we construct the first novel offline
+handwriting dataset, the UIT-HWDB dataset. In more detail,
+our dataset has two parts: UIT-HWDB-word (110,745 un￾constrained handwritten-word images) and UIT-HWDB-line
+(7,273 unconstrained handwritten-line images).
+We additionally reconstruct the test sets for the UIT-HWDB
+dataset as the original test sets of the VNOnDB generally
+contain easy-to-read images, which can lead to over-confidence
+in the ability of handwriting recognition methods. Specifi￾cally, we manually select both easy-to-read and hard-to-read
+handwriting images for our test set to evaluate the ability of
+TABLE I
+STATISTICAL COMPARISON BETWEEN HANDWRITING IMAGE DATASETS
+(PARA. STANDS FOR PARAGRAPH, * INDICATES DATASET IN ENGLISH, **
+INDICATES DATASET IN FRENCH,
++ INDICATES DATASET IN GERMAN, −
+INDICATES DATASET IN LATIN,
+++ INDICATES DATASET IN VIETNAMESE).
+Dataset Words Lines Para.
+RIMES** 83,493 11,365 1,500
+IAM* 115,320 13,353 -
+Washinton Database* 4,894 656 -
+Parzival Database+ 23,487 4,477 -
+Saint Gall Database− 11,597 1,410 -
+UIT-HWDB (ours)++ 110,745 7,273 -
+recognition methods on many levels. The dataset is avail￾able at https://github.com/hieunghia-pat/UIT-HWDB-dataset
+for research purposes.
+1) Human evaluation:
+Our Transferring method is a semi-automatic method, which
+is undoubtedly prone to potential errors while constructing
+images. To carefully evaluate the errors of our Transferring
+method, we randomly collect 1,200 images from the UIT￾HWDB-word train set and 600 images from the UIT-HWDB￾line train set, then invite four people to manually evaluate the
+images (300 word-level images and 150 line-level images for
+each person). For the evaluation metric, we use the Cohen’s
+kappa. As our method keeps the handwriting style, background
+color and stroke color consistent, the main factor that can cause
+the rendered characters to be abnormal is the choice of stroke
+width (detailed in section 5). Therefore the guideline for the
+four people to evaluate the images is to observe whether the
+rendered characters are deformed because of the improperly
+applied stroke width (stroke-width error) or the handwriting
+process of the annotators (non-stroke-width error). Results
+show the annotators’ agreement for non-stroke-width error
+with Cohen’s kappa coefficient κ = 1 and 0 for stroke-width
+error on the three collected sets. Our Transferring method
+totally keeps the original shape of characters.
+V. EXPERIMENTS
+A. Baseline methods
+The early approach for offline handwriting recognition is the
+combination of Convolutional Neural Network (CNN) [10],
+Recurrent Neural Network (RNN) [11], and Connectionist
+Temporal Classification (CTC) loss [12], which we call CTC￾based methods. [13] proposed another combination using at￾tention module [14] in their RNN layers. To enhance the ability
+of attention mechanisms in handwriting recognition meth￾ods, [15] proposed transformer-based methods, which have
+inherited the recent success of the transformer architecture in
+Natural Language Processing (NLP). In this experiment, we
+use TransformerOCR [16] and NRTR [17] as the transformer￾based methods. For attention-based methods, we implement
+Attention-based Encoder Decoder (AED) [8] and finally we
+use CRNN [18] and a method proposed in [19] (BiCRNN for
+short) as the CTC-based methods.
+
+B. Evaluation metric
+For the Optical Character Recognition task, Dam￾erau–Levenshtein Distance is the widely-used metric for mea￾suring the performance of recognition methods. In this work,
+we use both two instances of this distance: Character Error
+Rate (CER) and Word Error Rate (WER).
+C. Experiments on the stroke-width factor
+In this experiment, we implemented the baseline methods
+on the word-level and line-level images.
+To carefully analyze the effect of stroke-width factor on
+the ability of current handwriting image recognition methods,
+we created two versions for the UIT-HWDB-line dataset and
+UIT-HWDB-word dataset, named line-v1 and line-v2 (word￾v1 and word-v2, respectively). The first version of these two
+datasets contains handwriting images without any variation
+in stroke width, while those in the second version contain
+the variation in the width of handwritten strokes. line-v1
+and line-v2 are used to investigate the ability of Transforme￾rOCR (transformer-based method) and BiCRNN (CTC-based
+method), while word-v1 and word-v2 are used to analyze
+the ability of NRTR (transformer-based method) and CRNN
+(CTC-based method). Note that we padded blank pixels to
+images in all training schemes in order to let all images have
+the same size and keep their original scale.
+To mimic the variation of stroke-width factor, we approxi￾mate the width of pen stroke following the assumption: stroke￾width is thinner when the writers draw up than when they draw
+down. Therefore, based on the ratio between the difference
+of two horizontal coordinates |∆x| and the difference of
+two vertical coordinates |∆y| of two adjacent points, we
+construct a function w which approximates the stroke width
+of handwritten characters:
+w(θ) = m · d(θ) (1)
+d(θ) = 1
+1 + e
+αθ+β
+(2)
+In this experiment, we set α = −0.1, β = 1.13, θ =
+arctan
+∆y
+∆x
+and m is the maximum thickness value a stroke
+can have.
+To construct images with constant stroke width, we set for
+θ a constant value which makes the function d(θ) close to 1.
+In practice, we observed the proper range for getting m is
+[2, 5]. For the UIT-HWDB dataset, we randomly selected a
+value for m ∼ U(2, 5) where U(a, b) is the discrete uniform
+distribution in range [a, b] for every image.
+The experimental results are shown in Table II. According to
+Table II, when we trained TransformerOCR and BiCRNN on
+line-v1 and then evaluated these two models on both line-v1
+and line-v2 test sets, we recognized they had approximately the
+same results. However, when we trained these models on line￾v2 and then evaluated them on the line-v1 test set and line-v2
+test set, they performed well on the line-v2 but yielded a few
+drawbacks on the line-v1. In conclusion, these results showed
+that with their strong CNN structures, TransformerOCR and
+TABLE II
+RESULTS OF TRANSFORMEROCR AND BICRNN ON TWO VERSIONS OF
+UIT-HWDB-LINE DATASET (THE FIRST TWO ROWS WERE TRAINED ON
+LINE-V1 AND LAST TWO ROWS WERE TRAINED ON LINE-V2).
+line-v1 line-v2
+CER WER CER WER
+TransformerOCR 11.59 21.38 11.42 21.67
+BiCRNN 12.06 31.84 12.28 31.49
+TransformerOCR 16.88 30.61 12.18 22.33
+BiCRNN 11.50 29.78 10.77 27.54
+BiCRNN, when being trained on version 1, can generalize
+well the pattern of handwritten text in images, hence they
+concurrently yielded the same results when predicting on the
+test set of version 2.
+TABLE III
+RESULTS OF NRTR AND CRNN ON THE TWO VERSIONS OF THE
+UIT-HWDB-WORD DATASET (THE FIRST TWO ROWS WERE TRAINED ON
+WORD-V1 AND LAST TWO ROWS WERE TRAINED ON WORD-V2).
+word-v1 word-v2
+CER WER CER WER
+NRTR 8.28 22.00 10.10 25.48
+CRNN 9.64 20.27 10.74 23.26
+NRTR 18.01 37.73 8.32 21.21
+CRNN 16.66 31.93 9.77 20.62
+Nevertheless, coming from NRTR and CRNN, we obtained
+another behavior. As Table III indicates, these two models only
+performed well on the version of the dataset that they had
+been trained. These results show that CRNN and NRTR can
+catch the specific attributes of each version of the dataset; thus,
+they are quite sensitive when making a prediction on another
+version of the images.
+Finishing these experiments, we conclude that with current
+deep learning methods, stroke-width does not participate in
+forming the complexity of offline handwriting recognition
+task. Therefore we can ignore this factor to keep our Transfer￾ring method simple without lacking the nature of a handwriting
+image dataset.
+D. Experiments on baseline methods
+TABLE IV
+RESULTS OF BASELINE METHODS ON UIT-HWDB-WORD AND
+UIT-HWDB-LINE TEST SET.
+UIT-HWDB-word UIT-HWDB-line
+Model CER WER CER WER
+CRNN 9.93 20.76 31.23 100.00
+BiCRNN 8.07 18.08 11.76 30.94
+NRTR 8.25 21.31 49.72 91.70
+TransformerOCR 5.29 10.37 11.42 21.67
+AED 6.70 14.68 12.53 35.31
+We evaluated the baseline methods on UIT-HWDB-word
+and UIT-HWDB-line containing word-level and line-level
+
+handwriting images, respectively. Our results are shown in
+Table IV.
+As shown in Table IV, both NRTR and CRNN obtained bad
+results on the UIT-HWDB-line dataset. This is because CRNN
+and NRTR were originally proposed to predict cropped-word
+scene text images, hence their backbone (CNN structure) were
+designed to be simple in order to enhance their performance
+[17], [18]. In contrast, Puigcerver et al. [19] and Feng et al.
+[16] designed the BiCRNN and the TransformerOCR with
+every deep CNN structures. Therefore, these two models
+outperform NRTR and CRNN on recognizing both line-level
+and word-level handwriting images.
+E. Results analysis of the baseline methods
+As the results in our experiments, TransformerOCR
+achieved the best results among other methods on both the
+word-level and line-level dataset. Therefore, we focus on ana￾lyzing the common mistakes that TransformerOCR suffered.
+After observing the images in the test set and the respective
+prediction of the TransformerOCR, we conducted the two
+types of error of the TransformerOCR which are (1) the wrong
+prediction of number characters and (2) the misunderstanding
+of scrawled handwritten characters.
+For the first mistake (Figure 1), as the domain of the
+UIT-HWDB dataset is daily newspaper, the occurrence of
+numerical characters is lower than of alphabet characters,
+which causes the model to not learn enough to make the
+correct decision when facing these numerical characters. Sta￾tistically, the frequency of numerical characters (including
+Roman numerical characters) in the UIT-HWDB-word train
+set is approximately 0.065 and in the UIT-HWDB-word test
+set is approximately 0.0066 (we calculated these frequencies
+on the word-level dataset because the line-level is the line￾segmented version of paragraph-level, and the word-level is
+the word-segmented version of the line-level, which indicates
+the frequency of number characters in the word-level dataset
+is the frequency of them in the line-level and paragraph-level
+dataset). But as the low occurrence of number characters on
+the train set as well as the test set, this type of mistake is
+typically not the main factor to reduce the performance of the
+TransformerOCR method.
+The last type of error is the misunderstanding of scribbled
+characters which is the main challenge of recognizing hand￾writing images as well as the main challenge of our dataset. As
+depicted in Figure 2, TransformerOCR totally failed to achieve
+the acceptable prediction for images containing scrawled hand￾written characters. For humans, we find these images are
+hard-to-read, but this does not mean reading these images
+is infeasible. The only way to read these words is to infer
+them together with meaning of the lines. Therefore we suggest
+the insight to improve the TransformerOCR or deep learning
+methods in general for this challenge is finding a way to
+exploit the meaning of the sentence to make models have better
+inference.
+VI. CONCLUSION AND FUTURE WORKS
+We have introduced the Transferring method that syntheti￾cally forms a novel handwriting image dataset, which is useful
+for low-resource languages including Vietnamese. In addition,
+we presented a new benchmark for evaluating handwriting
+image recognition methods in Vietnamese constructed using
+this Transferring method. Finally, we have analyzed the con￾fusion of state-of-the-art methods when performing on our
+dataset. We have identified that the appearance of number
+characters and badly scrawled text in the already linguistically
+complicated dataset are the causes behind the shortcomings
+in the predictions of the models. In the future, we continue
+to conduct experiments with various augmentation methods
+to tackle the shortage of number characters in our dataset.
+Moreover, we will analyze and research the way to effectively
+combine the handwriting recognition methods with pre-trained
+language models (like BERTology [20]) to make them infer
+better when making predictions for scribbled handwriting
+images.
+REFERENCES
+[1] X. Shen and R. Messina, “A method of synthesizing handwritten chinese
+images for data augmentation.” in International Conference on Frontiers
+in Handwriting Recognition (ICFHR), 2016.
+[2] P. Krishnan and C. Jawahar, “Generating synthetic data for text recog￾nition,” arXiv preprint arXiv:1608.04224, 2016.
+[3] U.-V. Marti and H. Bunke, “The iam-database: an english sentence
+database for offline handwriting recognition,” International Journal on
+Document Analysis and Recognition, vol. 5, pp. 39–46, 2002.
+[4] E. Grosicki and H. El-Abed, “Icdar 2011 - french handwriting recog￾nition competition,” in 2011 International Conference on Document
+Analysis and Recognition, 2011, pp. 1459–1463.
+[5] D. Truong, Vietnamese Typography. Blurb, Incorporated, 2015. [On￾line]. Available: https://books.google.com.vn/books?id=8I4tjwEACAAJ
+[6] H. T. Nguyen, C. T. Nguyen, P. T. Bao, and M. Nakagawa, “A database
+of unconstrained vietnamese online handwriting and recognition exper￾iments by recurrent neural networks,” Pattern Recognition, vol. 78, pp.
+291–306, 2018.
+[7] A. D. Le, H. T. Nguyen, and M. Nakagawa, “End to end recognition
+system for recognizing offline unconstrained vietnamese handwriting,”
+arXiv preprint arXiv:1905.05381, 2019.
+[8] A. D. Le, H. T. Nguyen, and M. Nakagawa, “Recognizing unconstrained
+vietnamese handwriting by attention based encoder decoder model,” in
+2018 international conference on advanced computing and applications
+(ACOMP). IEEE, 2018, pp. 83–87.
+[9] V.-L. Ly, T. Doan, and N. Q. Ly, “Transformer-based model for viet￾namese handwritten word image recognition,” in 2020 7th NAFOSTED
+Conference on Information and Computer Science (NICS), 2020, pp.
+163–168.
+[10] K. O’Shea and R. Nash, “An introduction to convolutional neural
+networks,” arXiv preprint arXiv:1511.08458, 2015.
+[11] A. Sherstinsky, “Fundamentals of recurrent neural network (rnn) and
+long short-term memory (lstm) network,” Physica D: Nonlinear Phe￾nomena, vol. 404, p. 132306, 2020.
+[12] A. Graves, S. Fernández, F. Gomez, and J. Schmidhuber, “Connection￾ist temporal classification: labelling unsegmented sequence data with
+recurrent neural networks,” in Proceedings of the 23rd international
+conference on Machine learning, 2006, pp. 369–376.
+[13] J. Michael, R. Labahn, T. Gruning, and J. Z ¨ ollner, “Evaluating sequence- ¨
+to-sequence models for handwritten text recognition,” in 2019 Inter￾national Conference on Document Analysis and Recognition (ICDAR).
+IEEE, 2019, pp. 1286–1293.
+[14] K. Cho, B. Van Merrienboer, C. Gulcehre, D. Bahdanau, F. Bougares, ¨
+H. Schwenk, and Y. Bengio, “Learning phrase representations using
+rnn encoder-decoder for statistical machine translation,” arXiv preprint
+arXiv:1406.1078, 2014.
+
+Fig. 1. Wrong-number prediction because of the low frequency of numbers in training dataset.
+Fig. 2. Examples for failed cases that the Transformer can not read scribbled characters.
+[15] L. Kang, P. Riba, M. Rusinol, A. Fornés, and M. Villegas, “Pay attention ˜
+to what you read: Non-recurrent handwritten text-line recognition,” arXiv
+preprint arXiv:2005.13044, 2020.
+[16] X. Feng, H. Yao, Y. Yi, J. Zhang, and S. Zhang, “Scene text recognition
+via transformer,” arXiv preprint arXiv:2003.08077, 2020.
+[17] F. Sheng, Z. Chen, and B. Xu, “Nrtr: A no-recurrence sequence￾to-sequence model for scene text recognition,” in 2019 International
+Conference on Document Analysis and Recognition (ICDAR), 2019, pp.
+781–786.
+[18] B. Shi, X. Bai, and C. Yao, “An end-to-end trainable neural network
+for image-based sequence recognition and its application to scene
+text recognition,” IEEE transactions on pattern analysis and machine
+intelligence, vol. 39, no. 11, pp. 2298–2304, 2016.
+[19] J. Puigcerver, “Are multidimensional recurrent layers really necessary
+for handwritten text recognition?” in 2017 14th IAPR International
+Conference on Document Analysis and Recognition (ICDAR), vol. 01,
+2017, pp. 67–72.
+[20] A. Rogers, O. Kovaleva, and A. Rumshisky, “A primer in bertology:
+What we know about how bert works,” TACL, vol. 8, 2020.

@@ -1,0 +1,25 @@
+{
+  "outputs": {
+    "Thuyet_trinh_Hamilton_va_OCR_14_slide.pptx": {
+      "path": "C:\\Users\\LuongBaoLong\\Desktop\\Slide_Hamilton_va_OCR_20261209\\Thuyet_trinh_Hamilton_va_OCR_14_slide.pptx",
+      "sha256": "ef3578e16346b730524d4740573faf9f615d860de385370fe4cbbab58362aa3b",
+      "bytes": 1864886
+    },
+    "Phan_2_Hoc_may_OCR_7_slide.pptx": {
+      "path": "C:\\Users\\LuongBaoLong\\Desktop\\Slide_Hamilton_va_OCR_20261209\\Phan_2_Hoc_may_OCR_7_slide.pptx",
+      "sha256": "5a2914a8675bfc58c20ac215211ea106cfd1a8b5c1ea0c0803843409cd211bfa",
+      "bytes": 544527
+    }
+  },
+  "combined_slides": 14,
+  "part2_slides": 7,
+  "first7_Hamilton_pages_pixel_identical": true,
+  "standalone_OCR_content_pixel_identical_above_folio": true,
+  "dataset_counts_match_protocol": true,
+  "model_scores_match_verified_test": true,
+  "native_PowerPoint_rendered_both_files": true,
+  "text_height_overflows": 0,
+  "all_seven_OCR_slides_visually_reviewed": true,
+  "source_diagram_rebuilt_as_editable_shapes": true,
+  "dataset_generation_attributed_to_original_paper": true
+}

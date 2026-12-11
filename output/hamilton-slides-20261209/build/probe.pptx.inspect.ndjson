@@ -1,0 +1,11 @@
+{"kind":"deck","id":"pr/6pwmmn","name":"Deck"}
+{"kind":"layout","id":"ly/5kz65kvy","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/sn2pw7e9","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/retsvmhs","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/of21cvm9","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/6t8vqt0r","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/43uts7i9","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/zqdw76ts","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/x8bbcg","slideIndex":0,"layout":{"id":"ly/zqdw76ts","name":"Blank"},"title":"Đồ thị Hamilton và mã đi tuần","textShapes":1,"backgroundColor":"rgba(238,246,255,1)"}
+{"kind":"textbox","id":"sh/cvu5cbyl","slideIndex":0,"position":{"left":80,"top":80,"width":1100,"height":120},"name":"Title","text":"Đồ thị Hamilton và mã đi tuần","geometry":"rect","lineWidth":0,"style":{"fontSize":42.67,"typeface":"Arial","color":"#1364DB","bold":true,"alignment":"left"}}
+{"kind":"notes","id":"nt/x8bbcg","slideIndex":0,"text":""}

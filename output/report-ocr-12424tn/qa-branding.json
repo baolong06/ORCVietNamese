@@ -1,0 +1,18 @@
+{
+  "final_docx": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh.docx",
+  "final_sha256": "00ec04256e4449cff9c364ca3bbdc66561ab2661de54f004e4c863f335a1eaff",
+  "pages": 34,
+  "school": "Trường Đại Học Công Nghệ Kỹ Thuật Hưng Yên",
+  "logo_sha256": "62a1027da48f62072eb1e674dec30386243d648bf23254807cffb90aabb684fe",
+  "tables": 11,
+  "tables_unchanged": true,
+  "only_expected_school_text_changes": true,
+  "model_count": 5,
+  "removed_setup_section_still_absent": true,
+  "visually_reviewed_changed_pages": [
+    1,
+    4
+  ],
+  "other_pages_pixel_identical_to_reviewed_previous_report": 32,
+  "source_template_unchanged": true
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-07",
+  "purpose": "One smoke check after switching to gpt-5.6-luna; not a quality benchmark",
+  "original_ocr": [
+    "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+  ],
+  "previous_gpt_6_1_sol_text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+  "outbound_requests": [
+    {
+      "model": "gpt-5.6-luna",
+      "input_mode": "text_only",
+      "image_blocks": 0,
+      "attachments": 0
+    }
+  ],
+  "llm": {
+    "status": "applied",
+    "text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+    "model": "gpt-5.6-luna",
+    "elapsed": 4.735,
+    "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+    "changes": [
+      {
+        "before": "trình",
+        "after": "tình"
+      }
+    ],
+    "uncertain_spans": [],
+    "input_mode": "text_only",
+    "images_sent": false,
+    "semantic_retrieval": [
+      {
+        "line_id": "line-1",
+        "status": "no_match",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dimensions": 384,
+        "context_count": 0,
+        "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+      }
+    ],
+    "visual_candidate_count": 4,
+    "semantic_candidate_count": 5,
+    "selections": [
+      {
+        "line_id": "line-1",
+        "candidate_id": "line-1-c1"
+      }
+    ]
+  }
+}

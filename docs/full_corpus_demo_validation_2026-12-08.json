@@ -1,0 +1,51 @@
+{
+  "deployed_suite": "models/full-corpus-20261208",
+  "source_archive": "session-output-031/state.zip",
+  "default_model": "crnn_lstm_v1",
+  "models": [
+    {
+      "key": "CNN–BiLSTM–CTC",
+      "model_type": "crnn_lstm_v1",
+      "selected_epoch": 28,
+      "test_macro_cer": 0.12823369168408424
+    },
+    {
+      "key": "CNN–BiGRU–CTC",
+      "model_type": "crnn_gru_v1",
+      "selected_epoch": 55,
+      "test_macro_cer": 0.128898340834161
+    },
+    {
+      "key": "ContextHTR",
+      "model_type": "context_htr_v1",
+      "selected_epoch": 9,
+      "test_macro_cer": 0.13444855701327862
+    },
+    {
+      "key": "CNN–TCN–CTC",
+      "model_type": "cnn_tcn_v1",
+      "selected_epoch": 55,
+      "test_macro_cer": 0.1481656760620408
+    },
+    {
+      "key": "HTR–ConvText",
+      "model_type": "htr_convtext_v1",
+      "selected_epoch": 52,
+      "test_macro_cer": 0.1484045726453721
+    },
+    {
+      "key": "CNN–Transformer–CTC",
+      "model_type": "cnn_transformer_v1",
+      "selected_epoch": 25,
+      "test_macro_cer": 0.1558663899109238
+    }
+  ],
+  "api_smoke_cases": 18,
+  "all_saved_test_predictions_reproduced": true,
+  "backend_tests_passed": 13,
+  "frontend_typecheck_and_build_passed": true,
+  "live_url": "http://127.0.0.1:7860/#demo",
+  "llm_api_called_during_validation": false,
+  "llm_input_mode": "text_only",
+  "browser_line_prediction_verified": true
+}

@@ -92,7 +92,7 @@ export function BenchmarkSection() {
         eyebrow="Chương 6 · Kết quả & Thảo luận"
         eyebrowIcon={<BarChart3 className="h-3.5 w-3.5" />}
         title="Kết quả tham chiếu CRNN và SVTR"
-        description="Số liệu của các mô hình tham chiếu trong báo cáo trước. Demo phía trên đang dùng mô hình HTR cải tiến mới."
+        description="Số liệu lịch sử của báo cáo trước, dùng cách chia dữ liệu khác. Điểm test của sáu mô hình mới nằm trong bảng so sánh ở phần demo phía trên."
       />
 
       {/* Comparison table */}
@@ -191,7 +191,7 @@ export function BenchmarkSection() {
           cậy đạt 92.7% so với 61.3%. Về quá trình huấn luyện, SVTR hội tụ Loss
           xuống mức 15–20 trong khi CRNN dừng ở khoảng 90. Việc kết hợp kiến
           trúc Transformer thuần thị giác với chiến lược 2-Stage Fine-Tuning
-          được dùng làm mốc so sánh cho mô hình HTR cải tiến trên demo hiện tại.
+          thuộc thực nghiệm lịch sử, không phải kết quả của sáu checkpoint mới trên demo.
         </p>
       </div>
     </section>

@@ -1,0 +1,240 @@
+{
+  "pages": 36,
+  "forbidden_terms_found": [],
+  "secrets_found": 0,
+  "model_count": 5,
+  "architecture_table_data_rows": 5,
+  "page_bounds": [
+    {
+      "page": 1,
+      "chars": 326,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 2,
+      "chars": 1688,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 3,
+      "chars": 985,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 4,
+      "chars": 1010,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 5,
+      "chars": 1394,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 6,
+      "chars": 2341,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 7,
+      "chars": 888,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 8,
+      "chars": 1252,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 9,
+      "chars": 815,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 10,
+      "chars": 1930,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 11,
+      "chars": 1824,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 12,
+      "chars": 1982,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 13,
+      "chars": 1959,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 14,
+      "chars": 1545,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 15,
+      "chars": 1362,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 16,
+      "chars": 1752,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 17,
+      "chars": 1977,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 18,
+      "chars": 1126,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 19,
+      "chars": 1801,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 20,
+      "chars": 1720,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 21,
+      "chars": 1482,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 22,
+      "chars": 1674,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 23,
+      "chars": 1055,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 24,
+      "chars": 743,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 25,
+      "chars": 1175,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 26,
+      "chars": 1221,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 27,
+      "chars": 985,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 28,
+      "chars": 1593,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 29,
+      "chars": 1360,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 30,
+      "chars": 1310,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 31,
+      "chars": 1909,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 32,
+      "chars": 1528,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 33,
+      "chars": 2038,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 34,
+      "chars": 1739,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 35,
+      "chars": 659,
+      "outside_20pt_safe_bounds": 0
+    },
+    {
+      "page": 36,
+      "chars": 1890,
+      "outside_20pt_safe_bounds": 0
+    }
+  ],
+  "final_docx": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh.docx",
+  "final_bytes": 739819,
+  "final_sha256": "82686c7fa4a0db17e228a5daf8a29866a36f126559ff73cb9fcf45f0818d4432",
+  "template_hash": "6f7873ee674a653b4cb40581f2d91f1cad59b9915895eecdde0022fa3afb42ee",
+  "tables": 12,
+  "figures": 9,
+  "native_fields_refreshed": true,
+  "pixel_identical_to_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "changed_final_pages": [
+    7,
+    8,
+    9,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "all_final_pages_visually_reviewed": true,
+  "scope": "Exactly five completed models; incomplete CNN-Transformer excluded from body, tables, curves and screenshot",
+  "student_names_and_ids_verified": true,
+  "template_not_modified": true
+}

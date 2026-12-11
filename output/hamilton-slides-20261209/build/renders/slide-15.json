@@ -1,0 +1,21 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/c447s1","index":14,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/ojudg32t","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"THUẬT TOÁN","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/nilwny18","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Kết hợp Warnsdorff với quay lui","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/2hcvetkn","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Thử ô ít lối thoát trước, vẫn giữ các nhánh còn lại để phục hồi","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/x8net8ja","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: cài đặt tham khảo knight_tour.py","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/c7exk32p","kind":"shape","name":"Code backdrop","position":{"left":74,"top":217,"width":724,"height":401},"geometry":"roundRect","fillColor":"#EEF5FF","lineWidth":0},
+{"id":"sh/b65wry1k","kind":"textbox","name":"Text","position":{"left":94,"top":239,"width":694,"height":35},"text":"SEARCH(u):","style":{"fontSize":22,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/alwvidkz","kind":"textbox","name":"Text","position":{"left":94,"top":277,"width":694,"height":35},"text":"  nếu đủ số ô: kiểm tra điều kiện đích","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/dcjehoj6","kind":"textbox","name":"Text","position":{"left":94,"top":315,"width":694,"height":35},"text":"  C = các ô kề u chưa thăm","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/sbad8j2l","kind":"textbox","name":"Text","position":{"left":94,"top":353,"width":694,"height":35},"text":"  sắp C tăng theo bậc còn lại","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/6x8fq9c3","kind":"textbox","name":"Text","position":{"left":94,"top":391,"width":694,"height":35},"text":"  với từng v trong C:","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ryhgjuto","kind":"textbox","name":"Text","position":{"left":94,"top":429,"width":694,"height":35},"text":"    đánh dấu v, thêm v vào path","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/szqxszu9","kind":"textbox","name":"Text","position":{"left":94,"top":467,"width":694,"height":35},"text":"    nếu SEARCH(v) thành công: trả về ĐÚNG","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/t0zyl4bu","kind":"textbox","name":"Text","position":{"left":94,"top":505,"width":694,"height":35},"text":"    bỏ v khỏi path, bỏ đánh dấu v","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/e18fu9cf","kind":"textbox","name":"Text","position":{"left":94,"top":543,"width":694,"height":35},"text":"  trả về SAI","style":{"fontSize":22,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/f21gnet0","kind":"textbox","name":"Panel heading","position":{"left":849,"top":240,"width":348,"height":36},"text":"Bất biến","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/g3axwju5","kind":"textbox","name":"Text","position":{"left":849,"top":286,"width":348,"height":105},"text":"path không lặp ô. Mọi cặp ô liên tiếp là nước mã hợp lệ.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/14jypobq","kind":"textbox","name":"Panel heading","position":{"left":849,"top":421,"width":348,"height":36},"text":"Giới hạn thực nghiệm","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/25sfytcb","kind":"textbox","name":"Text","position":{"left":849,"top":467,"width":348,"height":138},"text":"Dừng một ca DFS khi đạt 20.000 nút. Báo “hết ngân sách”, không kết luận vô nghiệm.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0}
+]}

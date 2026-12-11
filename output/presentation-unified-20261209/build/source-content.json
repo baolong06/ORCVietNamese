@@ -1,0 +1,1456 @@
+[
+  {
+    "part": "ppt/slides/slide1.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "PHẦN 1"
+      },
+      {
+        "name": "Title",
+        "text": "ĐỒ THỊ HAMILTON\nVÀ ỨNG DỤNG BÀI TOÁN\nMÃ ĐI TUẦN"
+      },
+      {
+        "name": "Text",
+        "text": "TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT HƯNG YÊN"
+      },
+      {
+        "name": "Text",
+        "text": "Học phần Trí tuệ nhân tạo"
+      },
+      {
+        "name": "Text",
+        "text": "Lương Bảo Long và Lương Trung Chiến\nLớp 12424TN"
+      },
+      {
+        "name": "Text",
+        "text": "Tháng 12 năm 2026"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide2.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "CƠ SỞ LÝ THUYẾT"
+      },
+      {
+        "name": "Title",
+        "text": "Hamilton và mô hình mã đi tuần"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Mỗi ô là một đỉnh, mỗi nước mã hợp lệ là một cạnh"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: Georgia Tech, Lecture 8 và Pohl (1967)"
+      },
+      {
+        "name": "Board square 0",
+        "text": ""
+      },
+      {
+        "name": "Board square 1",
+        "text": ""
+      },
+      {
+        "name": "Board square 2",
+        "text": ""
+      },
+      {
+        "name": "Board square 3",
+        "text": ""
+      },
+      {
+        "name": "Board square 4",
+        "text": ""
+      },
+      {
+        "name": "Board square 5",
+        "text": ""
+      },
+      {
+        "name": "Board square 6",
+        "text": ""
+      },
+      {
+        "name": "Board square 7",
+        "text": ""
+      },
+      {
+        "name": "Board square 8",
+        "text": ""
+      },
+      {
+        "name": "Board square 9",
+        "text": ""
+      },
+      {
+        "name": "Board square 10",
+        "text": ""
+      },
+      {
+        "name": "Board square 11",
+        "text": ""
+      },
+      {
+        "name": "Board square 12",
+        "text": ""
+      },
+      {
+        "name": "Board square 13",
+        "text": ""
+      },
+      {
+        "name": "Board square 14",
+        "text": ""
+      },
+      {
+        "name": "Board square 15",
+        "text": ""
+      },
+      {
+        "name": "Board square 16",
+        "text": ""
+      },
+      {
+        "name": "Board square 17",
+        "text": ""
+      },
+      {
+        "name": "Board square 18",
+        "text": ""
+      },
+      {
+        "name": "Board square 19",
+        "text": ""
+      },
+      {
+        "name": "Board square 20",
+        "text": ""
+      },
+      {
+        "name": "Board square 21",
+        "text": ""
+      },
+      {
+        "name": "Board square 22",
+        "text": ""
+      },
+      {
+        "name": "Board square 23",
+        "text": ""
+      },
+      {
+        "name": "Board square 24",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Graph vertex 1",
+        "text": ""
+      },
+      {
+        "name": "Text",
+        "text": "M"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Đường đi Hamilton"
+      },
+      {
+        "name": "Text",
+        "text": "Đi qua mọi đỉnh đúng một lần. Bài toán mã đi tuần yêu cầu thăm mọi ô theo nước mã."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Tour mở và tour kín"
+      },
+      {
+        "name": "Text",
+        "text": "Tour mở cần một đường đi Hamilton. Tour kín có thêm nước đi từ ô cuối về ô đầu."
+      },
+      {
+        "name": "Text",
+        "text": "Bàn 8×8: 64 đỉnh, 168 cạnh"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide3.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "DỮ LIỆU VÀ BÀI TOÁN"
+      },
+      {
+        "name": "Title",
+        "text": "Dữ liệu và bài toán ứng dụng"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Tự sinh các bàn cờ và thử mọi ô xuất phát, không cần dữ liệu huấn luyện"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: knight_tour.py và kết quả thực nghiệm ngày 09/12/2026"
+      },
+      {
+        "name": "Text",
+        "text": "125 ca xuất phát"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Đầu vào và trạng thái"
+      },
+      {
+        "name": "Text",
+        "text": "Kích thước bàn, ô bắt đầu, path và tập visited."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Mục tiêu và ràng buộc"
+      },
+      {
+        "name": "Text",
+        "text": "Phủ mọi ô đúng một lần. Mỗi bước phải đúng nước mã và nằm trong bàn."
+      },
+      {
+        "name": "Text",
+        "text": "Ba thuật toán, mỗi ca lặp 3 lần"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide4.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "THUẬT TOÁN"
+      },
+      {
+        "name": "Title",
+        "text": "So sánh ba chiến lược tìm kiếm"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Warnsdorff ưu tiên ô có ít nước đi tiếp tới các ô chưa thăm"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: bài giảng DFS, Pohl (1967) và cài đặt của nhóm"
+      },
+      {
+        "name": "Text",
+        "text": "Ý tưởng: xử lý ô ít lối thoát trước để tránh bỏ lại ngõ cụt"
+      },
+      {
+        "name": "Text",
+        "text": "Heuristic giúp định hướng, nhưng không bảo đảm bản tham lam luôn tìm được"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide5.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "CÀI ĐẶT"
+      },
+      {
+        "name": "Title",
+        "text": "Cài đặt và kiểm tra lời giải"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Python thuần với danh sách kề, mảng visited và ngăn xếp đệ quy"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: chương trình và hành trình 8×8 tự chạy"
+      },
+      {
+        "name": "Code backdrop",
+        "text": ""
+      },
+      {
+        "name": "Text",
+        "text": "SEARCH(u):"
+      },
+      {
+        "name": "Text",
+        "text": "  nếu đủ số ô: trả về thành công"
+      },
+      {
+        "name": "Text",
+        "text": "  xếp ô kề chưa thăm theo Warnsdorff"
+      },
+      {
+        "name": "Text",
+        "text": "  thử v, đánh dấu và gọi SEARCH(v)"
+      },
+      {
+        "name": "Text",
+        "text": "  nếu thất bại: bỏ dấu và thử ô khác"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Kiểm tra độc lập"
+      },
+      {
+        "name": "Text",
+        "text": "Đủ 64 ô khác nhau và 63 nước mã hợp lệ."
+      },
+      {
+        "name": "Board square 0",
+        "text": ""
+      },
+      {
+        "name": "Visit order 0",
+        "text": "1"
+      },
+      {
+        "name": "Board square 1",
+        "text": ""
+      },
+      {
+        "name": "Visit order 1",
+        "text": "34"
+      },
+      {
+        "name": "Board square 2",
+        "text": ""
+      },
+      {
+        "name": "Visit order 2",
+        "text": "3"
+      },
+      {
+        "name": "Board square 3",
+        "text": ""
+      },
+      {
+        "name": "Visit order 3",
+        "text": "18"
+      },
+      {
+        "name": "Board square 4",
+        "text": ""
+      },
+      {
+        "name": "Visit order 4",
+        "text": "49"
+      },
+      {
+        "name": "Board square 5",
+        "text": ""
+      },
+      {
+        "name": "Visit order 5",
+        "text": "32"
+      },
+      {
+        "name": "Board square 6",
+        "text": ""
+      },
+      {
+        "name": "Visit order 6",
+        "text": "13"
+      },
+      {
+        "name": "Board square 7",
+        "text": ""
+      },
+      {
+        "name": "Visit order 7",
+        "text": "16"
+      },
+      {
+        "name": "Board square 8",
+        "text": ""
+      },
+      {
+        "name": "Visit order 8",
+        "text": "4"
+      },
+      {
+        "name": "Board square 9",
+        "text": ""
+      },
+      {
+        "name": "Visit order 9",
+        "text": "19"
+      },
+      {
+        "name": "Board square 10",
+        "text": ""
+      },
+      {
+        "name": "Visit order 10",
+        "text": "56"
+      },
+      {
+        "name": "Board square 11",
+        "text": ""
+      },
+      {
+        "name": "Visit order 11",
+        "text": "33"
+      },
+      {
+        "name": "Board square 12",
+        "text": ""
+      },
+      {
+        "name": "Visit order 12",
+        "text": "14"
+      },
+      {
+        "name": "Board square 13",
+        "text": ""
+      },
+      {
+        "name": "Visit order 13",
+        "text": "17"
+      },
+      {
+        "name": "Board square 14",
+        "text": ""
+      },
+      {
+        "name": "Visit order 14",
+        "text": "50"
+      },
+      {
+        "name": "Board square 15",
+        "text": ""
+      },
+      {
+        "name": "Visit order 15",
+        "text": "31"
+      },
+      {
+        "name": "Board square 16",
+        "text": ""
+      },
+      {
+        "name": "Visit order 16",
+        "text": "57"
+      },
+      {
+        "name": "Board square 17",
+        "text": ""
+      },
+      {
+        "name": "Visit order 17",
+        "text": "2"
+      },
+      {
+        "name": "Board square 18",
+        "text": ""
+      },
+      {
+        "name": "Visit order 18",
+        "text": "35"
+      },
+      {
+        "name": "Board square 19",
+        "text": ""
+      },
+      {
+        "name": "Visit order 19",
+        "text": "48"
+      },
+      {
+        "name": "Board square 20",
+        "text": ""
+      },
+      {
+        "name": "Visit order 20",
+        "text": "55"
+      },
+      {
+        "name": "Board square 21",
+        "text": ""
+      },
+      {
+        "name": "Visit order 21",
+        "text": "52"
+      },
+      {
+        "name": "Board square 22",
+        "text": ""
+      },
+      {
+        "name": "Visit order 22",
+        "text": "15"
+      },
+      {
+        "name": "Board square 23",
+        "text": ""
+      },
+      {
+        "name": "Visit order 23",
+        "text": "12"
+      },
+      {
+        "name": "Board square 24",
+        "text": ""
+      },
+      {
+        "name": "Visit order 24",
+        "text": "20"
+      },
+      {
+        "name": "Board square 25",
+        "text": ""
+      },
+      {
+        "name": "Visit order 25",
+        "text": "5"
+      },
+      {
+        "name": "Board square 26",
+        "text": ""
+      },
+      {
+        "name": "Visit order 26",
+        "text": "60"
+      },
+      {
+        "name": "Board square 27",
+        "text": ""
+      },
+      {
+        "name": "Visit order 27",
+        "text": "53"
+      },
+      {
+        "name": "Board square 28",
+        "text": ""
+      },
+      {
+        "name": "Visit order 28",
+        "text": "36"
+      },
+      {
+        "name": "Board square 29",
+        "text": ""
+      },
+      {
+        "name": "Visit order 29",
+        "text": "47"
+      },
+      {
+        "name": "Board square 30",
+        "text": ""
+      },
+      {
+        "name": "Visit order 30",
+        "text": "30"
+      },
+      {
+        "name": "Board square 31",
+        "text": ""
+      },
+      {
+        "name": "Visit order 31",
+        "text": "51"
+      },
+      {
+        "name": "Board square 32",
+        "text": ""
+      },
+      {
+        "name": "Visit order 32",
+        "text": "41"
+      },
+      {
+        "name": "Board square 33",
+        "text": ""
+      },
+      {
+        "name": "Visit order 33",
+        "text": "58"
+      },
+      {
+        "name": "Board square 34",
+        "text": ""
+      },
+      {
+        "name": "Visit order 34",
+        "text": "37"
+      },
+      {
+        "name": "Board square 35",
+        "text": ""
+      },
+      {
+        "name": "Visit order 35",
+        "text": "46"
+      },
+      {
+        "name": "Board square 36",
+        "text": ""
+      },
+      {
+        "name": "Visit order 36",
+        "text": "61"
+      },
+      {
+        "name": "Board square 37",
+        "text": ""
+      },
+      {
+        "name": "Visit order 37",
+        "text": "54"
+      },
+      {
+        "name": "Board square 38",
+        "text": ""
+      },
+      {
+        "name": "Visit order 38",
+        "text": "11"
+      },
+      {
+        "name": "Board square 39",
+        "text": ""
+      },
+      {
+        "name": "Visit order 39",
+        "text": "26"
+      },
+      {
+        "name": "Board square 40",
+        "text": ""
+      },
+      {
+        "name": "Visit order 40",
+        "text": "6"
+      },
+      {
+        "name": "Board square 41",
+        "text": ""
+      },
+      {
+        "name": "Visit order 41",
+        "text": "21"
+      },
+      {
+        "name": "Board square 42",
+        "text": ""
+      },
+      {
+        "name": "Visit order 42",
+        "text": "42"
+      },
+      {
+        "name": "Board square 43",
+        "text": ""
+      },
+      {
+        "name": "Visit order 43",
+        "text": "59"
+      },
+      {
+        "name": "Board square 44",
+        "text": ""
+      },
+      {
+        "name": "Visit order 44",
+        "text": "38"
+      },
+      {
+        "name": "Board square 45",
+        "text": ""
+      },
+      {
+        "name": "Visit order 45",
+        "text": "27"
+      },
+      {
+        "name": "Board square 46",
+        "text": ""
+      },
+      {
+        "name": "Visit order 46",
+        "text": "64"
+      },
+      {
+        "name": "Board square 47",
+        "text": ""
+      },
+      {
+        "name": "Visit order 47",
+        "text": "29"
+      },
+      {
+        "name": "Board square 48",
+        "text": ""
+      },
+      {
+        "name": "Visit order 48",
+        "text": "43"
+      },
+      {
+        "name": "Board square 49",
+        "text": ""
+      },
+      {
+        "name": "Visit order 49",
+        "text": "40"
+      },
+      {
+        "name": "Board square 50",
+        "text": ""
+      },
+      {
+        "name": "Visit order 50",
+        "text": "23"
+      },
+      {
+        "name": "Board square 51",
+        "text": ""
+      },
+      {
+        "name": "Visit order 51",
+        "text": "8"
+      },
+      {
+        "name": "Board square 52",
+        "text": ""
+      },
+      {
+        "name": "Visit order 52",
+        "text": "45"
+      },
+      {
+        "name": "Board square 53",
+        "text": ""
+      },
+      {
+        "name": "Visit order 53",
+        "text": "62"
+      },
+      {
+        "name": "Board square 54",
+        "text": ""
+      },
+      {
+        "name": "Visit order 54",
+        "text": "25"
+      },
+      {
+        "name": "Board square 55",
+        "text": ""
+      },
+      {
+        "name": "Visit order 55",
+        "text": "10"
+      },
+      {
+        "name": "Board square 56",
+        "text": ""
+      },
+      {
+        "name": "Visit order 56",
+        "text": "22"
+      },
+      {
+        "name": "Board square 57",
+        "text": ""
+      },
+      {
+        "name": "Visit order 57",
+        "text": "7"
+      },
+      {
+        "name": "Board square 58",
+        "text": ""
+      },
+      {
+        "name": "Visit order 58",
+        "text": "44"
+      },
+      {
+        "name": "Board square 59",
+        "text": ""
+      },
+      {
+        "name": "Visit order 59",
+        "text": "39"
+      },
+      {
+        "name": "Board square 60",
+        "text": ""
+      },
+      {
+        "name": "Visit order 60",
+        "text": "24"
+      },
+      {
+        "name": "Board square 61",
+        "text": ""
+      },
+      {
+        "name": "Visit order 61",
+        "text": "9"
+      },
+      {
+        "name": "Board square 62",
+        "text": ""
+      },
+      {
+        "name": "Visit order 62",
+        "text": "28"
+      },
+      {
+        "name": "Board square 63",
+        "text": ""
+      },
+      {
+        "name": "Visit order 63",
+        "text": "63"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide6.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "KẾT QUẢ"
+      },
+      {
+        "name": "Title",
+        "text": "Kết quả thực nghiệm trên bàn 8×8"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Thử đủ 64 ô xuất phát, tour mở, giới hạn DFS 20.000 nút mỗi ca"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: thực nghiệm ngày 09/12/2026, Python 3.12.16, CPU cục bộ"
+      },
+      {
+        "name": "Text",
+        "text": "Warnsdorff có quay lui tìm được lời giải ở cả 64 ô xuất phát"
+      },
+      {
+        "name": "Text",
+        "text": "DFS hết ngân sách là chưa tìm thấy trong giới hạn, không phải vô nghiệm"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide7.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "ĐÁNH GIÁ"
+      },
+      {
+        "name": "Title",
+        "text": "Đánh giá và chuyển sang phần học máy"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Tìm kiếm giải bài toán bằng luật và không gian trạng thái được mô tả rõ"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: tổng hợp thực nghiệm và tài liệu học phần"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "name": "Text",
+        "text": "Mô hình đồ thị rõ, dễ kiểm tra. Warnsdorff giảm mạnh số nút tìm kiếm trong bộ thử này."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Giới hạn"
+      },
+      {
+        "name": "Text",
+        "text": "Chỉ thử bàn vuông không ô cấm. Kết quả phụ thuộc cách phá hòa và giới hạn tìm kiếm."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Kết luận"
+      },
+      {
+        "name": "Text",
+        "text": "Kết hợp heuristic và quay lui hiệu quả hơn DFS cố định trong thực nghiệm này."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Tiếp theo: Phần 2, học máy"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide8.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "PHẦN 2"
+      },
+      {
+        "name": "Title",
+        "text": "ỨNG DỤNG THUẬT TOÁN HỌC MÁY\nOCR NHẬN DẠNG CHỮ VIẾT TAY\nTIẾNG VIỆT"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Đầu vào là ảnh chữ viết tay, đầu ra là văn bản Unicode"
+      },
+      {
+        "name": "Text",
+        "text": "thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển."
+      },
+      {
+        "name": "Text",
+        "text": "Ứng dụng: số hóa ghi chép và hỗ trợ nhập liệu"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide9.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "NGUỒN GỐC BỘ DỮ LIỆU"
+      },
+      {
+        "name": "Title",
+        "text": "UIT-HWDB được tạo từ VNOnDB và IAM"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Kết hợp nét viết của người thật, màu nét/nền và ground-truth tiếng Việt"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: Nguyen và cộng sự (2022), mục IV-A, Algorithm 1, Transferring method"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "VNOnDB"
+      },
+      {
+        "name": "Text",
+        "text": "Tọa độ nét viết"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Dựng hình chữ"
+      },
+      {
+        "name": "Text",
+        "text": "Giữ phong cách người viết"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "IAM"
+      },
+      {
+        "name": "Text",
+        "text": "Ảnh viết tay thực tế"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ước lượng nét và nền"
+      },
+      {
+        "name": "Text",
+        "text": "Màu / cường độ, Beta(α, β)"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ảnh tổng hợp"
+      },
+      {
+        "name": "Text",
+        "text": "Lấy mẫu màu nét và nền"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "UIT-HWDB"
+      },
+      {
+        "name": "Text",
+        "text": "Ảnh và nhãn"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ground-truth text"
+      },
+      {
+        "name": "Text",
+        "text": "Nhãn từ VNOnDB"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Kiểm tra, sửa nhãn"
+      },
+      {
+        "name": "Text",
+        "text": "Đối chiếu văn bản và ảnh"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide10.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "MÔ TẢ BỘ DỮ LIỆU"
+      },
+      {
+        "name": "Title",
+        "text": "Dữ liệu sử dụng trong project"
+      },
+      {
+        "name": "Subtitle",
+        "text": "119.162 ảnh thuộc ba mức: từ, dòng và đoạn văn"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: kho UIT-HWDB và giao thức chia dữ liệu full corpus của project"
+      },
+      {
+        "name": "Text",
+        "text": "Chia theo nhóm nguồn, giữ test tách khỏi quá trình học"
+      },
+      {
+        "name": "Text",
+        "text": "Đầu vào: ảnh và nhãn Unicode. Dấu thanh và nét nối là những điểm khó."
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide11.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "CƠ SỞ LÝ THUYẾT VÀ THUẬT TOÁN"
+      },
+      {
+        "name": "Title",
+        "text": "CNN, mô hình chuỗi và CTC"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Học ánh xạ từ ảnh sang chuỗi ký tự có độ dài thay đổi"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: Graves và cộng sự (2006); mã nguồn các kiến trúc trong project"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ảnh chữ"
+      },
+      {
+        "name": "Text",
+        "text": "Thang xám"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "CNN"
+      },
+      {
+        "name": "Text",
+        "text": "Đặc trưng nét"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Mô hình chuỗi"
+      },
+      {
+        "name": "Text",
+        "text": "BiLSTM / GRU / TCN / attention"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "CTC"
+      },
+      {
+        "name": "Text",
+        "text": "Chuỗi ký tự"
+      },
+      {
+        "name": "Text",
+        "text": "CTC học từ nhãn toàn chuỗi, không cần cắt và gán nhãn từng ký tự"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Bốn mô hình cơ sở"
+      },
+      {
+        "name": "Text",
+        "text": "CRNN–BiLSTM, CRNN–BiGRU\nCNN–TCN, CNN–Transformer"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Hai hướng bổ sung"
+      },
+      {
+        "name": "Text",
+        "text": "ContextHTR: residual và attention\nHTR–ConvText: mục tiêu ngữ cảnh khi train"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide12.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "CÀI ĐẶT VÀ BÀI TOÁN ỨNG DỤNG"
+      },
+      {
+        "name": "Title",
+        "text": "Huấn luyện và triển khai demo"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Sáu mô hình khởi tạo từ đầu, chạy trên Kaggle T4"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: provenance, lịch sử huấn luyện và pipeline web demo của project"
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ảnh từ"
+      },
+      {
+        "name": "Text",
+        "text": "5 epoch"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Dòng và đoạn"
+      },
+      {
+        "name": "Text",
+        "text": "60 epoch joint"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Validation"
+      },
+      {
+        "name": "Text",
+        "text": "Chọn checkpoint"
+      },
+      {
+        "name": "Diagram edge",
+        "text": ""
+      },
+      {
+        "name": "Flow arrow",
+        "text": ""
+      },
+      {
+        "name": "Dataset flow box",
+        "text": ""
+      },
+      {
+        "name": "Panel heading",
+        "text": "Test"
+      },
+      {
+        "name": "Text",
+        "text": "Chấm điểm OCR thuần"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Cài đặt học máy"
+      },
+      {
+        "name": "Text",
+        "text": "Python, PaddlePaddle, AdamW và AMP. Ảnh chuẩn hóa cao 80 pixel, giữ tỷ lệ."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Ứng dụng trên web"
+      },
+      {
+        "name": "Text",
+        "text": "Tải ảnh từ, dòng hoặc đoạn. Chọn một trong sáu mô hình để xuất và sao chép văn bản."
+      },
+      {
+        "name": "Text",
+        "text": "Điểm test phản ánh OCR thuần, không dùng LLM sửa đầu ra"
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide13.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "KẾT QUẢ THỰC NGHIỆM"
+      },
+      {
+        "name": "Title",
+        "text": "Kết quả test của sáu mô hình"
+      },
+      {
+        "name": "Subtitle",
+        "text": "CER: tỷ lệ lỗi ký tự. Macro CER: trung bình ba mức. Thấp hơn tốt hơn"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: kết quả đánh giá test của sáu checkpoint full corpus trong project"
+      },
+      {
+        "name": "Text",
+        "text": "BiLSTM tốt nhất tổng thể: 12,82%. TCN tốt nhất ảnh dòng: 6,94%."
+      }
+    ]
+  },
+  {
+    "part": "ppt/slides/slide14.xml",
+    "shapes": [
+      {
+        "name": "Section",
+        "text": "PHÂN TÍCH, ĐÁNH GIÁ"
+      },
+      {
+        "name": "Title",
+        "text": "Phân tích lỗi và đánh giá"
+      },
+      {
+        "name": "Subtitle",
+        "text": "Mô hình đã nhận dạng được chữ, nhưng lỗi dấu tiếng Việt vẫn còn"
+      },
+      {
+        "name": "Source footnote",
+        "text": "Nguồn: một dự đoán sai thật trên line test của CRNN–BiLSTM, không dùng LLM"
+      },
+      {
+        "name": "Text",
+        "text": "Ground truth: “cậu bé…”"
+      },
+      {
+        "name": "Text",
+        "text": "Dự đoán: “cậu bế…”"
+      },
+      {
+        "name": "Panel heading",
+        "text": "Giới hạn"
+      },
+      {
+        "name": "Text",
+        "text": "Một seed, ảnh tổng hợp và lỗi dấu còn tồn tại. Chưa thể suy rộng sang mọi ảnh chụp thực tế."
+      },
+      {
+        "name": "Panel heading",
+        "text": "Hướng cải thiện"
+      },
+      {
+        "name": "Text",
+        "text": "Rà nhãn bằng ảnh, kiểm thử ảnh chụp mới và tăng cường dữ liệu phù hợp với nét chữ, nền giấy."
+      }
+    ]
+  }
+]

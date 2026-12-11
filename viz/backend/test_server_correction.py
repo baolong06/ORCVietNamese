@@ -27,7 +27,7 @@ class ServerCorrectionTests(unittest.TestCase):
             self.assertEqual(rows, [{"text": "chữ Việt", "conf": 0.9}])
             self.assertIn("chữ Việt", raw)
 
-    def test_correction_uses_original_image_and_keeps_ocr_and_latency(self):
+    def test_correction_receives_only_ocr_rows_and_keeps_ocr_and_latency(self):
         image = Image.new("RGB", (128, 64), (200, 210, 220))
         rows = [{"text": "bản OCR", "conf": 0.8}]
         correction = {"status": "error", "text": None, "message": "API unavailable"}
@@ -42,8 +42,7 @@ class ServerCorrectionTests(unittest.TestCase):
                 self.assertEqual(response["results"], rows)
                 self.assertEqual(response["elapsed"], 1.25)
                 self.assertEqual(response["llm"], correction)
-                self.assertEqual(correct.call_args.args[0].getpixel((0, 0)), (200, 210, 220))
-                self.assertTrue(correct.call_args.args[2])
+                correct.assert_called_once_with(rows, True)
             self.assertEqual(list(Path(tmp).glob("*.png")), [])
 
     def test_legacy_three_argument_calls_leave_llm_disabled(self):
@@ -51,8 +50,8 @@ class ServerCorrectionTests(unittest.TestCase):
             with patch.object(server, "TEMP_DIR", tmp), \
                  patch.object(server, "run_inference", return_value=([{"text": "chữ", "conf": None}], 1, "")), \
                  patch.object(server, "correct_ocr", return_value={"status": "disabled"}) as correct:
-                self.assertTrue(server.infer(Image.new("RGB", (100, 40), "white"), "HTR cải tiến", False)["ok"])
-                self.assertFalse(correct.call_args.args[2])
+                self.assertTrue(server.infer(Image.new("RGB", (100, 40), "white"), "CNN–BiLSTM–CTC", False)["ok"])
+                self.assertFalse(correct.call_args.args[1])
 
     def test_new_model_receives_original_uploaded_bytes_and_worker_preview(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -66,7 +65,7 @@ class ServerCorrectionTests(unittest.TestCase):
             with patch.object(server, "run_inference", side_effect=recognize), \
                  patch.object(server, "adaptive_preprocess_for_ocr") as adaptive, \
                  patch.object(server, "safe_crop_text_band") as crop:
-                response = server.infer(str(path), "HTR cải tiến", True, False)
+                response = server.infer(str(path), "CNN–BiLSTM–CTC", True, False)
             self.assertTrue(response["ok"])
             self.assertEqual(response["processed_image"], preview)
             self.assertTrue(response["preprocessed"])

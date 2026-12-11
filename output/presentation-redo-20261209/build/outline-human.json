@@ -1,0 +1,116 @@
+[
+  {
+    "slide": 2,
+    "title": "Bài toán mã đi tuần",
+    "subtitle": "Quân mã phải đi qua đủ 64 ô của bàn cờ, mỗi ô đúng một lần",
+    "section": "PHẦN 1 / 01 ĐẶT VẤN ĐỀ"
+  },
+  {
+    "slide": 3,
+    "title": "Biểu diễn bàn cờ bằng đồ thị",
+    "subtitle": "Hành trình của quân mã tương ứng với một đường đi Hamilton",
+    "section": "PHẦN 1 / 02 CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 4,
+    "title": "Chọn nước đi theo quy tắc Warnsdorff",
+    "subtitle": "Ưu tiên ô còn ít đường đi tiếp. Nếu bằng nhau, xét thêm một bước",
+    "section": "PHẦN 1 / 03 GIẢI PHÁP"
+  },
+  {
+    "slide": 5,
+    "title": "Các trường hợp thử nghiệm",
+    "subtitle": "Nhóm thay đổi kích thước bàn cờ và thử từ từng ô xuất phát",
+    "section": "PHẦN 1 / 04 THIẾT LẬP THỬ NGHIỆM"
+  },
+  {
+    "slide": 6,
+    "title": "Các bước tìm hành trình",
+    "subtitle": "Ví dụ trên bàn 8×8, bắt đầu từ ô được đánh số 0",
+    "section": "PHẦN 1 / 05 LUỒNG HOẠT ĐỘNG"
+  },
+  {
+    "slide": 7,
+    "title": "Quay lui khi không còn nước đi",
+    "subtitle": "Khi gặp ngõ cụt, trở về ô trước và thử lựa chọn khác",
+    "section": "PHẦN 1 / 06 QUAY LUI"
+  },
+  {
+    "slide": 8,
+    "title": "Kết quả nghiên cứu của Pohl (1967)",
+    "subtitle": "Cách chọn nước đi khi bằng điểm ảnh hưởng đến kết quả tìm kiếm",
+    "section": "PHẦN 1 / 07 KẾT QUẢ NGHIÊN CỨU"
+  },
+  {
+    "slide": 9,
+    "title": "Kết quả chương trình của nhóm",
+    "subtitle": "Thử cả 64 ô xuất phát trên bàn 8×8, giới hạn 20.000 nút cho mỗi lần tìm",
+    "section": "PHẦN 1 / 08 THỰC NGHIỆM NHÓM"
+  },
+  {
+    "slide": 10,
+    "title": "Nhận dạng chữ viết tay tiếng Việt",
+    "subtitle": "Mục tiêu là đọc đúng nội dung trên giấy, kể cả dấu tiếng Việt",
+    "section": "PHẦN 2 / 01 ĐẶT VẤN ĐỀ"
+  },
+  {
+    "slide": 11,
+    "title": "Mô hình nhận dạng CNN–BiLSTM–CTC",
+    "subtitle": "CNN học nét chữ, BiLSTM đọc chuỗi đặc trưng, CTC ghép thành văn bản",
+    "section": "PHẦN 2 / 02 CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 12,
+    "title": "Cách xây dựng bộ dữ liệu UIT-HWDB",
+    "subtitle": "Kết hợp nét viết tiếng Việt từ VNOnDB với độ đậm nét và nền giấy từ IAM",
+    "section": "PHẦN 2 / 03 GIẢI PHÁP"
+  },
+  {
+    "slide": 13,
+    "title": "Bộ dữ liệu sử dụng trong đề tài",
+    "subtitle": "Nhóm sử dụng đủ ba loại ảnh: từ, dòng và đoạn văn",
+    "section": "PHẦN 2 / 04 BỘ DỮ LIỆU"
+  },
+  {
+    "slide": 14,
+    "title": "Ảnh đầu vào và nội dung cần nhận dạng",
+    "subtitle": "Một dòng chữ trong tập kiểm tra của nhóm",
+    "section": "PHẦN 2 / 05 MẪU DỮ LIỆU"
+  },
+  {
+    "slide": 15,
+    "title": "Xử lý ảnh và trích xuất đặc trưng",
+    "subtitle": "Minh họa các bước xử lý bằng mô hình CRNN–BiLSTM của nhóm",
+    "section": "PHẦN 2 / 06 LUỒNG ẢNH"
+  },
+  {
+    "slide": 16,
+    "title": "Giải mã CTC để thu được văn bản",
+    "subtitle": "Gộp các ký tự lặp liền nhau, sau đó bỏ ký hiệu trống",
+    "section": "PHẦN 2 / 07 GIẢI MÃ CTC"
+  },
+  {
+    "slide": 17,
+    "title": "Các mô hình nhóm sử dụng",
+    "subtitle": "Cả sáu mô hình học trên cùng bộ dữ liệu và giải mã bằng CTC",
+    "section": "PHẦN 2 / 08 KIẾN TRÚC VÀ CÀI ĐẶT"
+  },
+  {
+    "slide": 18,
+    "title": "Kết quả trong nghiên cứu UIT-HWDB",
+    "subtitle": "Kết quả của năm mô hình trên ảnh từ và ảnh dòng, đơn vị %",
+    "section": "PHẦN 2 / 09 KẾT QUẢ NGHIÊN CỨU"
+  },
+  {
+    "slide": 19,
+    "title": "Cách đánh giá kết quả nhận dạng",
+    "subtitle": "S: thay thế, D: xóa, I: chèn. N: số ký tự hoặc số từ trong văn bản chuẩn",
+    "section": "PHẦN 2 / 10 THƯỚC ĐO ĐÁNH GIÁ"
+  },
+  {
+    "slide": 20,
+    "title": "Kết quả thử nghiệm và nhận xét",
+    "subtitle": "Huấn luyện: 5 lượt ảnh từ, 60 lượt ảnh dòng và đoạn. Kết quả CER tính theo %",
+    "section": "PHẦN 2 / 11 THỰC NGHIỆM NHÓM"
+  }
+]

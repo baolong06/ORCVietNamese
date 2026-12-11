@@ -1,0 +1,10 @@
+{
+  "pohl": "Ira Pohl (1967). A method for finding Hamilton paths and Knight’s tours. Communications of the ACM 10(7), 446–449. https://doi.org/10.1145/363427.363463",
+  "hamilton": "William T. Trotter, Georgia Tech, Math 3012 Lecture 8. Hamiltonian paths and cycles. https://trotter.math.gatech.edu/math-3012/3012-Lecture-8.pdf",
+  "ownH": "Thực nghiệm của nhóm: output/hamilton-slides-20261209/knight_tour.py và experiment/results.json. 125 điểm đầu, 3 thuật toán, mỗi ca lặp 3 lần, Python 3.12.16, giới hạn hai bản DFS 20.000 nút",
+  "uit": "Nguyen, Vo, Nguyen (2022). UIT-HWDB: Using Transferring Method to Construct A Novel Benchmark for Evaluating Unconstrained Handwriting Image Recognition in Vietnamese. arXiv:2211.05407. https://arxiv.org/pdf/2211.05407",
+  "ctc": "Graves et al. (2006). Connectionist Temporal Classification. ICML, 369–376. https://www.cs.toronto.edu/~graves/icml_2006.pdf",
+  "release": "UIT-HWDB official release: 110745 word,7273 line,1144 paragraph. https://github.com/nghiangh/UIT-HWDB-dataset",
+  "ownO": "Project models/full-corpus-20261208: protocol.json, provenance.json, result.json, test_results.json. Sáu checkpoint chọn bằng validation, greedy CTC, không LLM hậu xử lý",
+  "trace": "Luồng tensor thật của CRNN–BiLSTM, checkpoint joint epoch28, SHA256 19e5e7fe94b0afc54e441b1ff0f1faba0bd4bad96eee876b5c786c749d3de8f9. build/trace_model.py và trace.json ngày 09/12/2026"
+}

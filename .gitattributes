@@ -1,2 +1,5 @@
 dataset/archives/*.zip filter=lfs diff=lfs merge=lfs -text
 models/context-htr-epoch58/best.pdparams filter=lfs diff=lfs merge=lfs -text
+models/ocr-semantic-retrieval/encoder/model.onnx filter=lfs diff=lfs merge=lfs -text
+models/ocr-semantic-retrieval/encoder/tokenizer.json filter=lfs diff=lfs merge=lfs -text
+models/ocr-semantic-retrieval/vectors.npy filter=lfs diff=lfs merge=lfs -text

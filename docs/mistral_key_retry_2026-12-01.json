@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Test replacement Mistral credential without exposing it",
+  "provider": "mistral",
+  "model": "mistral-small-latest",
+  "models_http_status": 200,
+  "model_available": true,
+  "original_ocr": [
+    "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+  ],
+  "requests": [
+    {
+      "http_status": 402,
+      "endpoint": "https://api.mistral.ai/v1/chat/completions",
+      "image_blocks": 0,
+      "attachments": 0,
+      "error": {
+        "object": "error",
+        "message": "You need a subscription to access this API.",
+        "type": "billing_no_api_budget_configured",
+        "param": null,
+        "code": "2314",
+        "raw_status_code": 402
+      }
+    }
+  ],
+  "llm": {
+    "status": "error",
+    "text": null,
+    "model": "mistral-small-latest",
+    "elapsed": 2.125,
+    "message": "API LLM chưa có gói thanh toán hoặc ngân sách API (HTTP 402); bản OCR vẫn được giữ.",
+    "changes": [],
+    "uncertain_spans": [],
+    "input_mode": "text_only",
+    "images_sent": false,
+    "semantic_retrieval": [
+      {
+        "line_id": "line-1",
+        "status": "no_match",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dimensions": 384,
+        "context_count": 0,
+        "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+      }
+    ],
+    "visual_candidate_count": 4,
+    "semantic_candidate_count": 5
+  },
+  "saved_to_backend": false
+}

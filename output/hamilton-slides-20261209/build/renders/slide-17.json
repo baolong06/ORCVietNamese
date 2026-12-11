@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/gftc9y","index":16,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/kf6xg321","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"KẾT QUẢ THỰC NGHIỆM","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/jedw7ilw","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Thiết kế thực nghiệm có thể tái lập","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/yd4fedkb","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Đánh giá tour mở trên mọi ô xuất phát của ba kích thước bàn cờ","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/xcve583q","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: thực nghiệm tự chạy ngày 09/12/2026","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"tb/54nulkne","kind":"table","position":{"left":74,"top":226,"width":1136,"height":336},"text":"Thiết lập\tGiá trị\nSố ca xuất phát\t25 + 36 + 64 = 125\nSố thuật toán và lặp\t3 thuật toán, mỗi ca chạy 3 lần\nNgân sách DFS\t20.000 nút / ca / lần chạy\nĐo thời gian\tTrung vị 3 lần, chỉ đo solve()\nKiểm tra lời giải\tHàm valid() độc lập sau mỗi lần tìm thấy","rows":6,"cols":2},
+{"id":"sh/badw3ylk","kind":"textbox","name":"Text","position":{"left":80,"top":589,"width":1100,"height":38},"text":"Cùng thứ tự hướng và quy tắc phá hòa, chạy CPU cục bộ","style":{"fontSize":26.67,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0}
+]}

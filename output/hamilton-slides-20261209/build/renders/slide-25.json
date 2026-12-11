@@ -1,0 +1,15 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/77rreo","index":24,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/gj6h0vup","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"PHÂN TÍCH, ĐÁNH GIÁ","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/fyx0rat4","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Độ phức tạp và tài nguyên","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/uxozy5cj","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Đặt V = m×n, mỗi ô có tối đa 8 láng giềng","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/pozixkb6","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: phân tích trực tiếp cài đặt knight_tour.py","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/4n6h4ful","kind":"textbox","name":"Panel heading","position":{"left":80,"top":237,"width":516,"height":36},"text":"Sinh đồ thị","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/3mx0vat0","kind":"textbox","name":"Text","position":{"left":80,"top":283,"width":516,"height":114},"text":"O(V + E). Với nước mã, E ≤ 4V nên kích thước danh sách kề tăng tuyến tính theo số ô.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/2loz25cf","kind":"textbox","name":"Panel heading","position":{"left":678,"top":237,"width":516,"height":36},"text":"Warnsdorff tham lam","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/5svilgb2","kind":"textbox","name":"Text","position":{"left":678,"top":283,"width":516,"height":114},"text":"O(V) với tối đa 8 ứng viên mỗi bước và phép đếm bậc trực tiếp như cài đặt.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/krmhsbuh","kind":"textbox","name":"Panel heading","position":{"left":80,"top":431,"width":516,"height":36},"text":"Quay lui","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/i1kvqd4n","kind":"textbox","name":"Text","position":{"left":80,"top":477,"width":516,"height":126},"text":"Trường hợp xấu tăng theo số mũ. Một cận trên thô là O(8^V), dù heuristic thường giảm nhánh thực tế.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/32dwjil8","kind":"textbox","name":"Panel heading","position":{"left":678,"top":431,"width":516,"height":36},"text":"Bộ nhớ","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/43mdsnmt","kind":"textbox","name":"Text","position":{"left":678,"top":477,"width":516,"height":126},"text":"O(V) cho đồ thị bậc bị chặn, visited, path và ngăn xếp đệ quy.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0}
+]}

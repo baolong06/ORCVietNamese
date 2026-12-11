@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 
 const STATS = [
   { value: "UIT-HWDB", label: "Bộ dữ liệu chữ viết tay" },
-  { value: "7,273", label: "Mẫu dòng văn bản" },
-  { value: "Model mới", label: "Huấn luyện trên UIT-HWDB" },
-  { value: "Epoch 58", label: "Checkpoint đang sử dụng" },
+  { value: "119.162", label: "Ảnh từ, dòng và đoạn" },
+  { value: "6 mô hình", label: "Đã train và đánh giá test" },
+  { value: "12,82%", label: "Macro CER test tốt nhất" },
 ];
 
 export function Hero() {
@@ -28,8 +28,8 @@ export function Hero() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
-          Nhận dạng dòng chữ viết tay tiếng Việt bằng mô hình cải tiến được
-          huấn luyện từ đầu trên ảnh từ và ảnh dòng UIT-HWDB.
+          Nhận dạng chữ viết tay tiếng Việt và đối chiếu sáu mô hình được
+          huấn luyện từ đầu trên ảnh từ, ảnh dòng và ảnh đoạn UIT-HWDB.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

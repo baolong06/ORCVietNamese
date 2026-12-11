@@ -1,0 +1,162 @@
+[
+  {
+    "slide": 1,
+    "title": "ĐỒ THỊ HAMILTON VÀ ỨNG DỤNG BÀI TOÁN MÃ ĐI TUẦN"
+  },
+  {
+    "slide": 2,
+    "title": "Nội dung trình bày",
+    "subtitle": "Từ mô hình đồ thị đến chương trình tìm đường đi trên bàn cờ",
+    "section": "PHẦN 1"
+  },
+  {
+    "slide": 3,
+    "title": "64 ô, một hành trình không lặp",
+    "subtitle": "Mục tiêu là đi qua mỗi ô đúng một lần theo nước đi của quân mã",
+    "section": "BÀI TOÁN"
+  },
+  {
+    "slide": 4,
+    "title": "Đường đi và chu trình Hamilton",
+    "subtitle": "Đồ thị Hamilton là đồ thị có chu trình đi qua mọi đỉnh đúng một lần",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 5,
+    "title": "Hamilton xét đỉnh, Euler xét cạnh",
+    "subtitle": "Hai yêu cầu khác nhau dẫn tới cách tìm kiếm khác nhau",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 6,
+    "title": "Chuyển bàn cờ thành đồ thị",
+    "subtitle": "Mỗi ô là một đỉnh, mỗi nước mã hợp lệ là một cạnh vô hướng",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 7,
+    "title": "Mỗi nước mã đổi màu ô",
+    "subtitle": "Tính hai phía tạo ra các điều kiện cần trước khi tìm kiếm",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 8,
+    "title": "Khi nào tồn tại tour kín?",
+    "subtitle": "Định lý Schwenk áp dụng cho bàn chữ nhật đầy đủ, với m ≤ n",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 9,
+    "title": "Bộ dữ liệu là các ca bàn cờ tự sinh",
+    "subtitle": "Không cần ảnh gán nhãn hay dữ liệu huấn luyện cho bài toán tìm kiếm này",
+    "section": "MÔ TẢ BỘ DỮ LIỆU"
+  },
+  {
+    "slide": 10,
+    "title": "Mã hóa bàn cờ và kết quả",
+    "subtitle": "Danh sách kề lưu các nước đi hợp lệ, path lưu thứ tự thăm ô",
+    "section": "MÔ TẢ BỘ DỮ LIỆU"
+  },
+  {
+    "slide": 11,
+    "title": "Phát biểu bài toán dưới dạng tìm kiếm",
+    "subtitle": "Mỗi trạng thái phải ghi cả vị trí hiện tại và tập ô đã thăm",
+    "section": "BÀI TOÁN ỨNG DỤNG"
+  },
+  {
+    "slide": 12,
+    "title": "Ba chiến lược tìm đường đi",
+    "subtitle": "Giữ cùng đồ thị và thứ tự hướng, chỉ thay cách chọn nhánh",
+    "section": "THUẬT TOÁN"
+  },
+  {
+    "slide": 13,
+    "title": "Quay lui DFS thử từng nhánh đến cùng",
+    "subtitle": "Đánh dấu khi đi vào một ô, bỏ đánh dấu khi quay lui",
+    "section": "THUẬT TOÁN"
+  },
+  {
+    "slide": 14,
+    "title": "Warnsdorff ưu tiên ô ít lối thoát",
+    "subtitle": "Bậc còn lại chỉ đếm những đỉnh kề chưa thăm",
+    "section": "THUẬT TOÁN"
+  },
+  {
+    "slide": 15,
+    "title": "Kết hợp Warnsdorff với quay lui",
+    "subtitle": "Thử ô ít lối thoát trước, vẫn giữ các nhánh còn lại để phục hồi",
+    "section": "THUẬT TOÁN"
+  },
+  {
+    "slide": 16,
+    "title": "Cài đặt bằng Python thuần",
+    "subtitle": "Danh sách kề, mảng visited và ngăn xếp đệ quy đủ cho bản minh họa",
+    "section": "CÀI ĐẶT"
+  },
+  {
+    "slide": 17,
+    "title": "Thiết kế thực nghiệm có thể tái lập",
+    "subtitle": "Đánh giá tour mở trên mọi ô xuất phát của ba kích thước bàn cờ",
+    "section": "KẾT QUẢ THỰC NGHIỆM"
+  },
+  {
+    "slide": 18,
+    "title": "Sắp nhánh cải thiện tỷ lệ tìm thấy lời giải",
+    "subtitle": "Tỷ lệ thành công dưới giới hạn 20.000 nút, mỗi kích thước thử mọi ô",
+    "section": "KẾT QUẢ THỰC NGHIỆM"
+  },
+  {
+    "slide": 19,
+    "title": "Chi phí tìm kiếm trên bàn 8×8",
+    "subtitle": "Trung vị trên 64 ô xuất phát, thời gian chỉ gồm hàm solve()",
+    "section": "KẾT QUẢ THỰC NGHIỆM"
+  },
+  {
+    "slide": 20,
+    "title": "Một hành trình phủ đủ 64 ô",
+    "subtitle": "Các số trên bàn cờ biểu diễn thứ tự thăm ô, bắt đầu từ góc trên trái",
+    "section": "KẾT QUẢ THỰC NGHIỆM"
+  },
+  {
+    "slide": 21,
+    "title": "Warnsdorff vẫn có thể mắc kẹt",
+    "subtitle": "Một ca thực tế cho thấy lựa chọn cục bộ chưa đủ để bảo đảm lời giải",
+    "section": "PHÂN TÍCH KẾT QUẢ"
+  },
+  {
+    "slide": 22,
+    "title": "Tour kín cần thêm cạnh cuối về đầu",
+    "subtitle": "Đây là một ca chạy riêng với điều kiện closed = True",
+    "section": "KẾT QUẢ THỰC NGHIỆM"
+  },
+  {
+    "slide": 23,
+    "title": "Bàn 5×5 cho thấy vai trò của lý thuyết",
+    "subtitle": "13/25 ca thành công phù hợp với điều kiện cần về màu ô xuất phát",
+    "section": "PHÂN TÍCH KẾT QUẢ"
+  },
+  {
+    "slide": 24,
+    "title": "Đánh giá và hướng ứng dụng",
+    "subtitle": "Ưu tiên lời giải đúng, phép đo rõ và giới hạn được công bố",
+    "section": "PHÂN TÍCH, ĐÁNH GIÁ"
+  },
+  {
+    "slide": 25,
+    "title": "Độ phức tạp và tài nguyên",
+    "subtitle": "Đặt V = m×n, mỗi ô có tối đa 8 láng giềng",
+    "section": "PHÂN TÍCH, ĐÁNH GIÁ"
+  },
+  {
+    "slide": 26,
+    "title": "Kết luận",
+    "subtitle": "Đồ thị cung cấp mô hình, heuristic định hướng và quay lui phục hồi lựa chọn",
+    "section": "TỔNG KẾT"
+  },
+  {
+    "slide": 27,
+    "title": "Tài liệu tham khảo",
+    "subtitle": "Tài liệu học phần, bài báo gốc và mã thực nghiệm đi kèm",
+    "section": "TÀI LIỆU"
+  }
+]

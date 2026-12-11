@@ -15,15 +15,11 @@ import random
 import sys
 import time
 
-from context_htr import ContextHTR
+from context_htr import model_from_provenance
+from baseline_models import BASELINES
 from htr_augmentation import AffineImages
 from train_htr import Images, batches, cool, evaluate, manifest, nn, np, paddle
-
-
-def atomic_json(path, value):
-    pending = path.with_name(path.name + ".pending")
-    pending.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
-    pending.replace(path)
+from training_io import atomic_json, replace_file
 
 
 def save_training_state(path, model, optimizer, scaler, progress):
@@ -31,7 +27,7 @@ def save_training_state(path, model, optimizer, scaler, progress):
     paddle.save({"model": model.state_dict(), "optimizer": optimizer.state_dict(),
                  "optimizer_slot_names": optimizer_slot_names(model, optimizer),
                  "scaler": scaler.state_dict(), "progress": progress}, str(pending))
-    pending.replace(path)
+    replace_file(pending, path)
 
 
 def optimizer_slot_names(model, optimizer):
@@ -81,6 +77,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--model-type", choices=["context_htr_v1", *BASELINES], default="context_htr_v1")
     parser.add_argument("--word-epochs", type=int, default=5)
     parser.add_argument("--line-epochs", type=int, default=60)
     parser.add_argument("--min-line-epochs", type=int, default=20)
@@ -165,19 +162,20 @@ def main():
         val_words = Images(validation_words, encoding, args.word_width, args.height)
         probe_rows = random.Random(20261105).sample(line_train, min(64, len(line_train)))
         train_probe = Images(probe_rows, encoding, args.line_width, args.height)
-        model = ContextHTR(len(characters) + 1)
+        model = model_from_provenance({"model_type": args.model_type, "alphabet": characters, "padding_mode": "masked"})
         for parameter in model.parameters():
             if parameter.stop_gradient:
                 raise RuntimeError("Unexpected frozen parameter")
         config = {k: str(v.resolve()) if isinstance(v, Path) else v for k, v in vars(args).items()
                   if k != "resume"}
         provenance = {
-            "model_type": "context_htr_v1", "padding_mode": "masked", "alphabet": characters,
+            "model_type": args.model_type, "padding_mode": "masked", "alphabet": characters,
             "arguments": config, "manifest_sha256": hashes, "data_summary": data_summary,
             "initialization": "random; no checkpoint loaded", "source_checkpoint": None,
             "parameters": sum(int(np.prod(p.shape)) for p in model.parameters()),
             "trainable_parameters": sum(int(np.prod(p.shape)) for p in model.parameters() if not p.stop_gradient),
-            "architecture": "9 convolution layers including 2 residual blocks + 2 BiLSTM layers + 2 visual self-attention blocks + CTC",
+            "architecture": (BASELINES[args.model_type]["architecture"] if args.model_type in BASELINES else
+                "9 convolution layers including 2 residual blocks + 2 BiLSTM layers + 2 visual self-attention blocks + CTC"),
             "paddle": paddle.__version__, "device": paddle.device.get_device(),
             "gpu": paddle.device.cuda.get_device_name(), "llm": False, "language_model": False,
             "decoder": "greedy CTC", "official_test_read": False,
@@ -187,7 +185,7 @@ def main():
                        "train_words": len(word_train), "word_val_probe": len(validation_words)},
         }
         provenance["source_hashes"] = {}
-        for name in ("train_htr.py", "context_htr.py", "htr_augmentation.py", "train_context_scratch.py"):
+        for name in ("train_htr.py", "context_htr.py", "baseline_models.py", "htr_augmentation.py", "train_context_scratch.py", "training_io.py"):
             content = Path(__file__).with_name(name).read_bytes()
             provenance["source_hashes"][name] = hashlib.sha256(content).hexdigest()
         if args.resume:

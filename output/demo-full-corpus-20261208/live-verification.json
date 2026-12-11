@@ -1,0 +1,806 @@
+{
+  "url": "http://127.0.0.1:7861",
+  "models": [
+    {
+      "key": "CNN–BiLSTM–CTC",
+      "model_type": "crnn_lstm_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 1602356,
+      "validation": {
+        "samples": 574,
+        "cer": 0.05749229342622992,
+        "wer": 0.1902185674096516,
+        "exact_match": 0.13414634146341464,
+        "character_errors": 2294,
+        "word_errors": 1758,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.07293013215527304,
+        "wer": 0.21985202786628505,
+        "exact_match": 0.14705882352941177,
+        "character_errors": 5811,
+        "word_errors": 4071,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.16004742145820983,
+          "wer": 0.3842607836680935,
+          "exact_match": 0.62155636044342,
+          "character_errors": 4860,
+          "word_errors": 3501,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.05749229342622992,
+          "wer": 0.1902185674096516,
+          "exact_match": 0.13414634146341464,
+          "character_errors": 2294,
+          "word_errors": 1758,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.1371110791504866,
+          "wer": 0.31517183570829843,
+          "exact_match": 0.0,
+          "character_errors": 5720,
+          "word_errors": 3008,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.16779165827120693,
+          "wer": 0.389511653718091,
+          "exact_match": 0.6201442841287459,
+          "character_errors": 9993,
+          "word_errors": 7019,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.07293013215527304,
+          "wer": 0.21985202786628505,
+          "exact_match": 0.14705882352941177,
+          "character_errors": 5811,
+          "word_errors": 4071,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.1439792846257728,
+          "wer": 0.3389857968353405,
+          "exact_match": 0.0,
+          "character_errors": 11621,
+          "word_errors": 6277,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.12823369168408424,
+      "validation_macro_cer": 0.11821693134497545,
+      "selected_epoch": 28,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": true,
+      "llm_context_distillation": false
+    },
+    {
+      "key": "CNN–BiGRU–CTC",
+      "model_type": "crnn_gru_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 1404724,
+      "validation": {
+        "samples": 574,
+        "cer": 0.05736698328362698,
+        "wer": 0.19140878597706124,
+        "exact_match": 0.1254355400696864,
+        "character_errors": 2289,
+        "word_errors": 1769,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.07059576550910529,
+        "wer": 0.21590970459577685,
+        "exact_match": 0.14215686274509803,
+        "character_errors": 5625,
+        "word_errors": 3998,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.16225383652769546,
+          "wer": 0.38909011085501044,
+          "exact_match": 0.6194709691581605,
+          "character_errors": 4927,
+          "word_errors": 3545,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.05736698328362698,
+          "wer": 0.19140878597706124,
+          "exact_match": 0.1254355400696864,
+          "character_errors": 2289,
+          "word_errors": 1769,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.1310465506495997,
+          "wer": 0.318105616093881,
+          "exact_match": 0.0,
+          "character_errors": 5467,
+          "word_errors": 3036,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.17163677883000872,
+          "wer": 0.3905105438401776,
+          "exact_match": 0.6214206437291898,
+          "character_errors": 10222,
+          "word_errors": 7037,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.07059576550910529,
+          "wer": 0.21590970459577685,
+          "exact_match": 0.14215686274509803,
+          "character_errors": 5625,
+          "word_errors": 3998,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.14446247816336896,
+          "wer": 0.3440082086731112,
+          "exact_match": 0.0,
+          "character_errors": 11660,
+          "word_errors": 6370,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.128898340834161,
+      "validation_macro_cer": 0.11688912348697404,
+      "selected_epoch": 55,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": false,
+      "llm_context_distillation": false
+    },
+    {
+      "key": "ContextHTR",
+      "model_type": "context_htr_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 3615668,
+      "validation": {
+        "samples": 574,
+        "cer": 0.06072529510538583,
+        "wer": 0.19800908894178748,
+        "exact_match": 0.10975609756097561,
+        "character_errors": 2423,
+        "word_errors": 1830,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.07464953124411702,
+        "wer": 0.22784468326402765,
+        "exact_match": 0.13562091503267973,
+        "character_errors": 5948,
+        "word_errors": 4219,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.17842323651452283,
+          "wer": 0.4249807924486884,
+          "exact_match": 0.5782021731972341,
+          "character_errors": 5418,
+          "word_errors": 3872,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.06072529510538583,
+          "wer": 0.19800908894178748,
+          "exact_match": 0.10975609756097561,
+          "character_errors": 2423,
+          "word_errors": 1830,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.12980008629368617,
+          "wer": 0.3069991617770327,
+          "exact_match": 0.0,
+          "character_errors": 5415,
+          "word_errors": 2930,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.1885452347370542,
+          "wer": 0.4335183129855716,
+          "exact_match": 0.5714761376248613,
+          "character_errors": 11229,
+          "word_errors": 7812,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.07464953124411702,
+          "wer": 0.22784468326402765,
+          "exact_match": 0.13562091503267973,
+          "character_errors": 5948,
+          "word_errors": 4219,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.14015090505866465,
+          "wer": 0.33552951342010046,
+          "exact_match": 0.005235602094240838,
+          "character_errors": 11312,
+          "word_errors": 6213,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.13444855701327862,
+      "validation_macro_cer": 0.12298287263786495,
+      "selected_epoch": 9,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": false,
+      "llm_context_distillation": false
+    },
+    {
+      "key": "CNN–TCN–CTC",
+      "model_type": "cnn_tcn_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 2390836,
+      "validation": {
+        "samples": 574,
+        "cer": 0.056615122428009326,
+        "wer": 0.1878381302748323,
+        "exact_match": 0.15156794425087108,
+        "character_errors": 2259,
+        "word_errors": 1736,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.06937838075277049,
+        "wer": 0.21315547874925744,
+        "exact_match": 0.1454248366013072,
+        "character_errors": 5528,
+        "word_errors": 3947,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.23134426661397617,
+          "wer": 0.5315552628690594,
+          "exact_match": 0.47963999560970255,
+          "character_errors": 7025,
+          "word_errors": 4843,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.056615122428009326,
+          "wer": 0.1878381302748323,
+          "exact_match": 0.15156794425087108,
+          "character_errors": 2259,
+          "word_errors": 1736,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.12706745289802962,
+          "wer": 0.29652137468566636,
+          "exact_match": 0.0,
+          "character_errors": 5301,
+          "word_errors": 2830,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.2336792262744308,
+          "wer": 0.5404550499445061,
+          "exact_match": 0.47835738068812433,
+          "character_errors": 13917,
+          "word_errors": 9739,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.06937838075277049,
+          "wer": 0.21315547874925744,
+          "exact_match": 0.1454248366013072,
+          "character_errors": 5528,
+          "word_errors": 3947,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.1414394211589211,
+          "wer": 0.3347734514230167,
+          "exact_match": 0.0,
+          "character_errors": 11416,
+          "word_errors": 6199,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.1481656760620408,
+      "validation_macro_cer": 0.1383422806466717,
+      "selected_epoch": 55,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": false,
+      "llm_context_distillation": false
+    },
+    {
+      "key": "HTR–ConvText",
+      "model_type": "htr_convtext_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 2654388,
+      "validation": {
+        "samples": 574,
+        "cer": 0.05779303776847698,
+        "wer": 0.1898939623458126,
+        "exact_match": 0.1480836236933798,
+        "character_errors": 2306,
+        "word_errors": 1755,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.06991804616021788,
+        "wer": 0.21569368688232435,
+        "exact_match": 0.13071895424836602,
+        "character_errors": 5571,
+        "word_errors": 3994,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.2317394454323915,
+          "wer": 0.5367138623641752,
+          "exact_match": 0.4789814509933048,
+          "character_errors": 7037,
+          "word_errors": 4890,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.05779303776847698,
+          "wer": 0.1898939623458126,
+          "exact_match": 0.1480836236933798,
+          "character_errors": 2306,
+          "word_errors": 1755,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.1305431708135577,
+          "wer": 0.30176026823134955,
+          "exact_match": 0.0,
+          "character_errors": 5446,
+          "word_errors": 2880,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.2349217543152663,
+          "wer": 0.5427302996670367,
+          "exact_match": 0.47802441731409545,
+          "character_errors": 13991,
+          "word_errors": 9780,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.06991804616021788,
+          "wer": 0.21569368688232435,
+          "exact_match": 0.13071895424836602,
+          "character_errors": 5571,
+          "word_errors": 3994,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.1403739174606321,
+          "wer": 0.33590754441864235,
+          "exact_match": 0.0,
+          "character_errors": 11330,
+          "word_errors": 6220,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.1484045726453721,
+      "validation_macro_cer": 0.14002521800480874,
+      "selected_epoch": 52,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": false,
+      "llm_context_distillation": true
+    },
+    {
+      "key": "CNN–Transformer–CTC",
+      "model_type": "cnn_transformer_v1",
+      "status": "completed",
+      "ready": true,
+      "stage": null,
+      "epoch": null,
+      "step": null,
+      "steps": null,
+      "parameters": 3445556,
+      "validation": {
+        "samples": 574,
+        "cer": 0.061251597704318185,
+        "wer": 0.21034408136766933,
+        "exact_match": 0.11149825783972125,
+        "character_errors": 2444,
+        "word_errors": 1944,
+        "decoder": "greedy CTC; no language model"
+      },
+      "test": {
+        "samples": 1224,
+        "cer": 0.07562845919250995,
+        "wer": 0.2407517416428147,
+        "exact_match": 0.11683006535947713,
+        "character_errors": 6026,
+        "word_errors": 4458,
+        "decoder": "greedy CTC; no language model"
+      },
+      "validation_by_kind": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.23164065072778767,
+          "wer": 0.5304576885083965,
+          "exact_match": 0.4821644166392273,
+          "character_errors": 7034,
+          "word_errors": 4833,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.061251597704318185,
+          "wer": 0.21034408136766933,
+          "exact_match": 0.11149825783972125,
+          "character_errors": 2444,
+          "word_errors": 1944,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.14645956181983796,
+          "wer": 0.3461860854987427,
+          "exact_match": 0.0,
+          "character_errors": 6110,
+          "word_errors": 3304,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_by_kind": {
+        "word": {
+          "samples": 18020,
+          "cer": 0.23713815568540533,
+          "wer": 0.5402885682574917,
+          "exact_match": 0.47730299667036624,
+          "character_errors": 14123,
+          "word_errors": 9736,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 1224,
+          "cer": 0.07562845919250995,
+          "wer": 0.2407517416428147,
+          "exact_match": 0.11683006535947713,
+          "character_errors": 6026,
+          "word_errors": 4458,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 191,
+          "cer": 0.15483255485485609,
+          "wer": 0.37057838742776905,
+          "exact_match": 0.0,
+          "character_errors": 12497,
+          "word_errors": 6862,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "test_macro_cer": 0.1558663899109238,
+      "validation_macro_cer": 0.1464506034173146,
+      "selected_epoch": 25,
+      "word_epochs": 5,
+      "joint_epochs": 60,
+      "supports_llm": false,
+      "llm_context_distillation": false
+    }
+  ],
+  "cases": [
+    {
+      "model": "crnn_lstm_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 11.62,
+      "text": "3",
+      "expected": "3",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "crnn_lstm_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 9.11,
+      "text": "Đông.",
+      "expected": "Đông.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "crnn_lstm_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 8.84,
+      "text": "kHiớt QVT Về Biển Đỏ Vit NM Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Viật Nam là một phần biến Đông Bờ biển dài 3 260km, từ Quảng Ninh đến kiên Gang. Như vậy cứ 100 kỏm thì có t km bờ biển (trung bình của thế giới là 60 kin đất liên /1 km bơ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm vục địa với diện tích trên 1 triệu kải (gấp 3 diện tích đất liên : 1 triệu Km /330.000 km)",
+      "expected": "kHiớt QVT Về Biển Đỏ Vit NM Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Viật Nam là một phần biến Đông Bờ biển dài 3 260km, từ Quảng Ninh đến kiên Gang. Như vậy cứ 100 kỏm thì có t km bờ biển (trung bình của thế giới là 60 kin đất liên /1 km bơ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm vục địa với diện tích trên 1 triệu kải (gấp 3 diện tích đất liên : 1 triệu Km /330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "crnn_gru_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 8.58,
+      "text": "3",
+      "expected": "3",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "crnn_gru_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 8.58,
+      "text": "Đông.",
+      "expected": "Đông.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "crnn_gru_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 9.88,
+      "text": "kớt QV GT về BiểN Đ ViếT N Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến Việt Nam là một phần biến Đồg. Bờ biển dài 3 22 60 km, từ Quảng Ninh đển Kiên Guang. Nhủ vậy cứ 100 kim thì có km bờ biển (rung bình của thế giới là 600 kỉ đất liên / 1 km bơ biển Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với diện tích trên 1 triệu koỉ (ấp 3 diện tích đất liên : 1 triệu kim / 330.000 km)",
+      "expected": "kớt QV GT về BiểN Đ ViếT N Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến Việt Nam là một phần biến Đồg. Bờ biển dài 3 22 60 km, từ Quảng Ninh đển Kiên Guang. Nhủ vậy cứ 100 kim thì có km bờ biển (rung bình của thế giới là 600 kỉ đất liên / 1 km bơ biển Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với diện tích trên 1 triệu koỉ (ấp 3 diện tích đất liên : 1 triệu kim / 330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "context_htr_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 10.58,
+      "text": "3",
+      "expected": "3",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "context_htr_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 10.08,
+      "text": "Đông.",
+      "expected": "Đông.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "context_htr_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 10.09,
+      "text": "Ká QVNT về Biể Đa VệT MCM Mước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Việt Nam là một phần biển Đông Bờ biển dài 3260 km, từ Quảng Ninh đến Kiên Gang. Như vậy cứ 100 kả thì có 1 km bờ biển (tung bình của thế giới là 600 kủ đất liển /1km bơ biển)c Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thêm lục địa với diện tích trên 1 triệu k (gấp 3 diện tích đất liền : 1 triệu kim /330.000 km)",
+      "expected": "Ká QVNT về Biể Đa VệT MCM Mước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Việt Nam là một phần biển Đông Bờ biển dài 3260 km, từ Quảng Ninh đến Kiên Gang. Như vậy cứ 100 kả thì có 1 km bờ biển (tung bình của thế giới là 600 kủ đất liển /1km bơ biển)c Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thêm lục địa với diện tích trên 1 triệu k (gấp 3 diện tích đất liền : 1 triệu kim /330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_tcn_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 8.88,
+      "text": "",
+      "expected": "",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_tcn_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 9.48,
+      "text": "Đâng.",
+      "expected": "Đâng.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_tcn_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 9.39,
+      "text": "KH QV st vồi Biể Đ viT N Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến Việt Vam là một phần biến Đông Bờ biển dài 3260 km, từ Quảng Ninh đển kiên Gang. Nư vậy cứ 100 km thì có 1km bờ biển (rung bình của thế giới là 600 k đất liên /11km bợ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thm lục địa với diện tích trên 1 triệu km (gấp 3 diện tích đất liên : 1 triệu Km / 330.000 km)",
+      "expected": "KH QV st vồi Biể Đ viT N Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến Việt Vam là một phần biến Đông Bờ biển dài 3260 km, từ Quảng Ninh đển kiên Gang. Nư vậy cứ 100 km thì có 1km bờ biển (rung bình của thế giới là 600 k đất liên /11km bợ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thm lục địa với diện tích trên 1 triệu km (gấp 3 diện tích đất liên : 1 triệu Km / 330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "htr_convtext_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 9.34,
+      "text": "3",
+      "expected": "3",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "htr_convtext_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 10.67,
+      "text": "Đông.",
+      "expected": "Đông.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "htr_convtext_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 10.53,
+      "text": "KHt Qt v Biể NĐo viTN Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến ViệtNam là một phần biến Đông Bờ biển dài 3260km, từ Quảng Ninh đến kiên Gang. Nư vậy cứ 100 k thì có 1 km bờ biên (trung bình của thế giới là 600 k2 đất liên /1km bợ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thêm lục địa với diện tịch trên 1 triệu kả (gấp 3 diện tích đất liền : 1 triệu k / 330.000 km)",
+      "expected": "KHt Qt v Biể NĐo viTN Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biến ViệtNam là một phần biến Đông Bờ biển dài 3260km, từ Quảng Ninh đến kiên Gang. Nư vậy cứ 100 k thì có 1 km bờ biên (trung bình của thế giới là 600 k2 đất liên /1km bợ biển) Biển có vùng nội thủy, lãnh hải, vùng đặc quyền kinh tế và thêm lục địa với diện tịch trên 1 triệu kả (gấp 3 diện tích đất liền : 1 triệu k / 330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_transformer_v1",
+      "unit": "word",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_word\\UIT_HWDB_word\\train_data\\1\\90.jpg",
+      "ok": true,
+      "seconds": 9.25,
+      "text": "3",
+      "expected": "3",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_transformer_v1",
+      "unit": "line",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\3.jpg",
+      "ok": true,
+      "seconds": 9.19,
+      "text": "Đông.",
+      "expected": "Đông.",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    },
+    {
+      "model": "cnn_transformer_v1",
+      "unit": "paragraph",
+      "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_paragraph\\UIT_HWDB_paragraph\\train_data\\1\\1.jpg",
+      "ok": true,
+      "seconds": 9.92,
+      "text": "ki Qu t Vc BiểN ĐD sỏ vêT NM Nước ta giáp với biển Đông ở hai phíá Đông và Nam. Vùng biến Việt Nam là một phần biến ông Bợ biển dài 3260Km, từ Quảng Ninh đến Kiên Grang. Nhủ vậy cứ 100 kn thì có 1 Km bờ biển (trung bình của thế giới là 600 k2 đất liên / 1km bỏ biển) Biển có vùng nôi thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với diện tích trên 1 triệu kn (ấp 3 diện tích đất liền : 1 triệu km / 330.000 km)",
+      "expected": "ki Qu t Vc BiểN ĐD sỏ vêT NM Nước ta giáp với biển Đông ở hai phíá Đông và Nam. Vùng biến Việt Nam là một phần biến ông Bợ biển dài 3260Km, từ Quảng Ninh đến Kiên Grang. Nhủ vậy cứ 100 kn thì có 1 Km bờ biển (trung bình của thế giới là 600 k2 đất liên / 1km bỏ biển) Biển có vùng nôi thủy, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa với diện tích trên 1 triệu kn (ấp 3 diện tích đất liền : 1 triệu km / 330.000 km)",
+      "exact_saved_prediction": true,
+      "checkpoint_matches": true,
+      "llm_disabled": true,
+      "has_preview": true
+    }
+  ],
+  "passed": true
+}

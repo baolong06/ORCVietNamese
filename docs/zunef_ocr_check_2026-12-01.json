@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Zunef Anthropic text-only integration check; not an accuracy benchmark",
+  "model": "claude-sonnet-4-6",
+  "timeout_seconds": 3000.0,
+  "original_ocr": [
+    "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+  ],
+  "outbound_requests": [
+    {
+      "endpoint": "https://claude-api.zunef.com/v1/ai/v1/messages",
+      "image_blocks": 0,
+      "attachments": 0,
+      "auth_scheme": "Bearer",
+      "custom_header": "X-ZUNEF-CLIENT: claude-code",
+      "http_status": 200,
+      "served_model": "claude-sonnet-4-6",
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 2052
+      },
+      "stop_reason": "end_turn"
+    }
+  ],
+  "llm": {
+    "status": "applied",
+    "text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+    "model": "claude-sonnet-4-6",
+    "elapsed": 20.75,
+    "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+    "changes": [
+      {
+        "before": "trình",
+        "after": "tình"
+      }
+    ],
+    "uncertain_spans": [],
+    "input_mode": "text_only",
+    "images_sent": false,
+    "semantic_retrieval": [
+      {
+        "line_id": "line-1",
+        "status": "no_match",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dimensions": 384,
+        "context_count": 0,
+        "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+      }
+    ],
+    "visual_candidate_count": 4,
+    "semantic_candidate_count": 5,
+    "selections": [
+      {
+        "line_id": "line-1",
+        "candidate_id": "line-1-c1"
+      }
+    ]
+  },
+  "backend_health": {
+    "ok": true,
+    "models": [
+      "HTR cải tiến"
+    ],
+    "spa_mounted": true,
+    "llm": {
+      "configured": true,
+      "model": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "input_mode": "text_only",
+      "images_sent": false
+    },
+    "ocr": {
+      "model": "HTR cải tiến",
+      "epoch": 58,
+      "configured": true,
+      "checkpoint_sha256": "8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b"
+    },
+    "semantic_retrieval": {
+      "enabled": true,
+      "configured": true,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "dimensions": 384,
+      "contexts": 5102,
+      "split": "train"
+    }
+  },
+  "web_api_check": {
+    "ok": true,
+    "ocr_text": [
+      "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+    ],
+    "ocr_elapsed": 8.949,
+    "llm_status": "applied",
+    "final_text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+    "llm_elapsed": 14.828,
+    "model": "claude-sonnet-4-6",
+    "input_mode": "text_only",
+    "images_sent": false
+  }
+}

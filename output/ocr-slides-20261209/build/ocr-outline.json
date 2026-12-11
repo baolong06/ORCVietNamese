@@ -1,0 +1,36 @@
+[
+  {
+    "combined": 8,
+    "title": "Ứng dụng thuật toán học máy OCR nhận dạng chữ viết tay tiếng Việt"
+  },
+  {
+    "combined": 9,
+    "title": "UIT-HWDB được tạo từ VNOnDB và IAM",
+    "subtitle": "Kết hợp nét viết của người thật, màu nét/nền và ground-truth tiếng Việt"
+  },
+  {
+    "combined": 10,
+    "title": "Dữ liệu sử dụng trong project",
+    "subtitle": "119.162 ảnh thuộc ba mức: từ, dòng và đoạn văn"
+  },
+  {
+    "combined": 11,
+    "title": "CNN, mô hình chuỗi và CTC",
+    "subtitle": "Học ánh xạ từ ảnh sang chuỗi ký tự có độ dài thay đổi"
+  },
+  {
+    "combined": 12,
+    "title": "Huấn luyện và triển khai demo",
+    "subtitle": "Sáu mô hình khởi tạo từ đầu, chạy trên Kaggle T4"
+  },
+  {
+    "combined": 13,
+    "title": "Kết quả test của sáu mô hình",
+    "subtitle": "CER: tỷ lệ lỗi ký tự. Macro CER: trung bình ba mức. Thấp hơn tốt hơn"
+  },
+  {
+    "combined": 14,
+    "title": "Phân tích lỗi và đánh giá",
+    "subtitle": "Mô hình đã nhận dạng được chữ, nhưng lỗi dấu tiếng Việt vẫn còn"
+  }
+]

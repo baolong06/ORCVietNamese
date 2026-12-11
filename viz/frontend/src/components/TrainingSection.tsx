@@ -77,7 +77,7 @@ export function TrainingSection() {
         eyebrow="Chương 3-4 · Huấn luyện"
         eyebrowIcon={<Settings2 className="h-3.5 w-3.5" />}
         title="Huấn luyện các mô hình tham chiếu"
-        description="Cấu hình CRNN/SVTR trong báo cáo trước. Model HTR đang chạy trên demo được train riêng từ trọng số ngẫu nhiên: 5 epoch ảnh từ, 60 epoch ảnh dòng, chọn checkpoint epoch 58."
+        description="Sáu mô hình trên demo đã train từ đầu trên Kaggle T4: 5 epoch ảnh từ rồi 60 epoch học chung ảnh dòng và ảnh đoạn, chọn checkpoint theo validation. Phần dưới giữ cấu hình CRNN/SVTR của báo cáo trước để tham khảo."
       />
 
       {/* 2-stage cards */}

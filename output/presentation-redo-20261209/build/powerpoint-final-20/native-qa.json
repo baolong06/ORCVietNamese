@@ -1,0 +1,54 @@
+{
+  "overflow": [
+    {
+      "slide": 3,
+      "shape": "Text",
+      "text": "25 ô cờ, mỗi ô là một trạng thái vị trí.",
+      "height": 41.25,
+      "boundHeight": 48.0
+    },
+    {
+      "slide": 3,
+      "shape": "Text",
+      "text": "Nối hai ô nếu một nước đi là hợp lệ: (±1,±2) hoặc (±2,±1).",
+      "height": 57.75,
+      "boundHeight": 72.0
+    },
+    {
+      "slide": 3,
+      "shape": "Text",
+      "text": "Danh sách ô theo thứ tự, không chỉ một điểm cuối đẹp mắt.",
+      "height": 48.75,
+      "boundHeight": 72.0
+    },
+    {
+      "slide": 10,
+      "shape": "Text",
+      "text": "Một nét dấu nhỏ có thể biến “bé” thành “bế”, nên đánh giá phải giữ đúng ký tự và dấu.",
+      "height": 27.0,
+      "boundHeight": 72.0
+    },
+    {
+      "slide": 10,
+      "shape": "Text",
+      "text": "Ảnh → Unicode đúng nội dung, không tự ý paraphrase để câu trôi chảy hơn.",
+      "height": 27.0,
+      "boundHeight": 48.0
+    },
+    {
+      "slide": 19,
+      "shape": "Text",
+      "text": "(|dự đoán − nhãn| ở cấp ký tự) / số ký tự nhãn",
+      "height": 44.25,
+      "boundHeight": 48.0
+    },
+    {
+      "slide": 19,
+      "shape": "Panel heading",
+      "text": "So đúng protocol trước khi hỏi mô hình nào tốt hơn",
+      "height": 33.75,
+      "boundHeight": 50.4
+    }
+  ],
+  "slides": 20
+}

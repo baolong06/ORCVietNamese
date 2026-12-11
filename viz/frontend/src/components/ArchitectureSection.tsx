@@ -49,21 +49,21 @@ const PIPELINE_STEPS: {
     step: "02",
     title: "Trích xuất đặc trưng",
     subtitle: "Backbone",
-    desc: "Residual CNN gồm 9 lớp tích chập học nét chữ và dấu tiếng Việt. Vùng padding được loại khỏi thống kê chuẩn hóa để kết quả nhất quán giữa các batch.",
+    desc: "CNN học nét chữ và dấu tiếng Việt. Vùng padding được loại khỏi thống kê chuẩn hóa để kết quả nhất quán giữa các batch; ContextHTR bổ sung các khối residual.",
     icon: <Boxes className="h-5 w-5" strokeWidth={2} />,
   },
   {
     step: "03",
     title: "Mô hình hóa chuỗi",
     subtitle: "Neck",
-    desc: "Hai lớp BiLSTM kết hợp hai khối self-attention khai thác quan hệ giữa các vị trí trong dòng ảnh, không nhận bản chép tham chiếu làm đầu vào.",
+    desc: "Tùy mô hình, chuỗi đặc trưng được xử lý bằng BiLSTM, BiGRU, TCN hoặc self-attention. Bản chép tham chiếu không được đưa vào khi nhận dạng.",
     icon: <Workflow className="h-5 w-5" strokeWidth={2} />,
   },
   {
     step: "04",
     title: "Giải mã",
     subtitle: "Head — CTC",
-    desc: "CTC Head ánh xạ đặc trưng ảnh thành chuỗi ký tự bằng greedy CTC. Web có thêm bước LLM đối chiếu ảnh; điểm đánh giá model được đo trước bước này.",
+    desc: "CTC Head ánh xạ đặc trưng ảnh thành chuỗi ký tự bằng greedy CTC. Web có thêm bước LLM chọn ứng viên từ văn bản OCR và ngữ cảnh, không nhận ảnh; điểm đánh giá model được đo trước bước này.",
     icon: <Type className="h-5 w-5" strokeWidth={2} />,
   },
 ];
@@ -182,7 +182,7 @@ export function ArchitectureSection() {
         eyebrow="Chương 3 · Phương pháp đề xuất"
         eyebrowIcon={<Layers className="h-3.5 w-3.5" />}
         title="Phương pháp & Kiến trúc mô hình"
-        description="Demo hiện dùng residual CNN–BiLSTM–attention–CTC được train từ đầu. Các sơ đồ CRNN và SVTR phía dưới là kiến trúc tham chiếu trong báo cáo trước."
+        description="Demo hiện có sáu mô hình đã train trên ảnh từ, dòng và đoạn; mặc định là CNN–BiLSTM–CTC. Các sơ đồ CRNN và SVTR phía dưới là kiến trúc tham chiếu trong báo cáo trước."
       />
 
       {/* 3.1 — Pipeline overview */}
@@ -194,7 +194,8 @@ export function ArchitectureSection() {
         <p className="mb-5 mt-2 max-w-3xl text-sm leading-relaxed text-ink-muted">
           Model mới học trực tiếp từ ảnh–nhãn trên UIT-HWDB. Luồng nhận dạng
           gồm chuẩn hóa ảnh, trích xuất nét chữ, học quan hệ chuỗi và giải mã CTC.
-          Checkpoint đang triển khai được chọn ở epoch dòng 58 bằng CER validation.
+          Mỗi checkpoint được chọn bằng macro CER validation của ảnh từ, dòng và đoạn;
+          mô hình mặc định CNN–BiLSTM–CTC được chọn ở joint epoch 28.
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {PIPELINE_STEPS.map((s) => (
@@ -394,7 +395,7 @@ export function ArchitectureSection() {
             gian sẵn sàng cho khâu giải mã. Head của SVTR là một lớp Fully
             Connected ánh xạ mỗi bước thời gian lên các lớp ký tự tiếng Việt
             và blank token, sau đó áp dụng CTC decoding để sinh ra chuỗi văn bản.
-            Checkpoint đang triển khai có 163 đầu ra ở head CTC: 161 dòng từ
+            Checkpoint SVTR tham chiếu có 163 đầu ra ở head CTC: 161 dòng từ
             điển, một dấu cách do PaddleOCR thêm vào và một blank token. Cả hai
             mô hình dùng cùng bảng mã này để so sánh trên tập dữ liệu chung.
           </p>

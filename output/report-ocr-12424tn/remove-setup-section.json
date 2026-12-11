@@ -1,0 +1,12 @@
+{
+  "output": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh.docx",
+  "removed_body_nodes": 23,
+  "removed_tables": 1,
+  "heading_renamed": "3.8. Hạn chế và độ tin cậy của thực nghiệm",
+  "other_body_content_preserved": true,
+  "package_parts_changed_before_field_refresh": [
+    "word/document.xml"
+  ],
+  "sha256_before": "82686c7fa4a0db17e228a5daf8a29866a36f126559ff73cb9fcf45f0818d4432",
+  "sha256_after": "910a72e29de146011772a1da8ee6169144b6fbf85de0987fdc91b1f9b5b3875b"
+}

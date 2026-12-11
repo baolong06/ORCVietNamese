@@ -1,0 +1,10 @@
+{
+  "source": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh_can_deu.docx",
+  "output": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh_can_deu.docx",
+  "alignment": "right",
+  "pages": 34,
+  "only_changed_rendered_page": 2,
+  "other_pages_pixel_identical": 33,
+  "only_xml_change": "Ký và ghi rõ họ tên: left -> right",
+  "sha256": "74af8741079844c23bb9ff26e19bde3605f465bccfd5de69d714970597b1599d"
+}

@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/4r2msd","index":0,"layout":{"id":"ly/epobyh0z","name":"Cover"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"im/nuxwbyt4","kind":"image","position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","alt":"Minh họa quân mã thủy tinh xanh trên bàn cờ"},
+{"id":"sh/1kbqd4ja","kind":"textbox","name":"Section","position":{"left":64,"top":108,"width":480,"height":34},"text":"PHẦN 1","style":{"fontSize":20,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/0j2pkzip","kind":"textbox","name":"Title","position":{"left":64,"top":180,"width":780,"height":240},"text":"ĐỒ THỊ HAMILTON\nVÀ ỨNG DỤNG BÀI TOÁN\nMÃ ĐI TUẦN","style":{"fontSize":58.67,"color":"#1764DC","bold":true}},
+{"id":"sh/nmt8fe10","kind":"textbox","name":"Text","position":{"left":64,"top":38,"width":1090,"height":28},"text":"TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT HƯNG YÊN","style":{"fontSize":16,"color":"#142644","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/mlk7m90v","kind":"textbox","name":"Text","position":{"left":66,"top":435,"width":680,"height":40},"text":"Học phần Trí tuệ nhân tạo","style":{"fontSize":28,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/9obqh4z6","kind":"textbox","name":"Text","position":{"left":66,"top":520,"width":670,"height":74},"text":"Lương Bảo Long và Lương Trung Chiến\nLớp 12424TN","style":{"fontSize":22.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/on29ozil","kind":"textbox","name":"Text","position":{"left":66,"top":638,"width":560,"height":30},"text":"Tháng 12 năm 2026","style":{"fontSize":17.33,"color":"#526782","italic":true},"geometry":"rect","lineWidth":0}
+]}

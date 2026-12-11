@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-02",
+  "full_corpus_snapshot": {
+    "version": 2,
+    "corpora": [
+      "word",
+      "line",
+      "paragraph"
+    ],
+    "total_images": 119162,
+    "total_by_kind": {
+      "word": 110745,
+      "line": 7273,
+      "paragraph": 1144
+    },
+    "split_counts": {
+      "train": {
+        "word": 83614,
+        "line": 5475,
+        "paragraph": 860
+      },
+      "val": {
+        "word": 9111,
+        "line": 574,
+        "paragraph": 93
+      },
+      "test": {
+        "word": 18020,
+        "line": 1224,
+        "paragraph": 191
+      }
+    },
+    "excluded_images": 0,
+    "group_counts": {
+      "train": 70,
+      "val": 8,
+      "test": 5
+    },
+    "shared_source_grouping_sha256": "d5254670025627764565bcfb8c14307a1df6cf4d171fbc5336088837e0644b01",
+    "alphabet_size": 211,
+    "original_test_kept_heldout": true,
+    "test_overlap_train_documents": "held out with their source group, never discarded or trained",
+    "paragraph_pipeline": "image-only row projection; full paragraph transcript CTC; no reference-based line boundaries",
+    "paragraph_detected_lines": {
+      "7": 341,
+      "5": 145,
+      "4": 45,
+      "8": 159,
+      "9": 53,
+      "3": 23,
+      "6": 318,
+      "2": 42,
+      "10": 11,
+      "11": 3,
+      "1": 2,
+      "12": 2
+    },
+    "files_sha256": {
+      "all.jsonl": "0c62863973b4dec75e67b354ccf9989ba3a6867a699cea08b49962b944022cca",
+      "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+      "line_test.jsonl": "9099bd693b68e6135d264f1395247c7af4af5254a58ac6af13ea2955327e2d27",
+      "line_train.jsonl": "0c8434214ac85bb0b8928906115cbda6836659961bbaec86768f3fd1fdfadb04",
+      "line_val.jsonl": "c0eaaf4e9a5fbabe8cd0901be53e207574989bd45d2868b2870b383aaeb71fe6",
+      "paragraph_test.jsonl": "72a53c3301a85faf5bd9df3098fecde40f0533ef525df2d08c393f9d6038b8cb",
+      "paragraph_train.jsonl": "bd3805b7b2da06299e070ee3dc0a16b0e3133dd07dbb80a6d68538ca00cb5b26",
+      "paragraph_val.jsonl": "7ca67b2d491e14df50ce1df24121e08a172a99120cb76078ad68adc09fd7ab3c",
+      "word_test.jsonl": "1882d601e209a16937336410f3b840799379d5079ac4c2c700437f548fa8b1a6",
+      "word_train.jsonl": "2b960bb94a15d7d4e71648bd534ef6ca848db044a036fd30a0057d75cfd2fd49",
+      "word_val.jsonl": "cc5c1e902995604ee74e66d89d524009d730425e4973d1b5b863ec048b92bb8c"
+    }
+  },
+  "paragraph_capacity_check": {
+    "gpu": "NVIDIA GeForce RTX 2070 Super",
+    "frames": 4641,
+    "detected_lines": 12,
+    "label_characters": 712,
+    "models": {
+      "context_htr_v1": {
+        "finite_loss_and_gradients": true,
+        "loss": 29.63583755493164,
+        "memory_allocated_mb": 31.3
+      },
+      "crnn_lstm_v1": {
+        "finite_loss_and_gradients": true,
+        "loss": 30.842571258544922,
+        "memory_allocated_mb": 16.0
+      },
+      "crnn_gru_v1": {
+        "finite_loss_and_gradients": true,
+        "loss": 29.42300033569336,
+        "memory_allocated_mb": 17.5
+      },
+      "cnn_tcn_v1": {
+        "finite_loss_and_gradients": true,
+        "loss": 29.78546714782715,
+        "memory_allocated_mb": 25.0
+      },
+      "cnn_transformer_v1": {
+        "finite_loss_and_gradients": true,
+        "loss": 30.62272834777832,
+        "memory_allocated_mb": 33.1
+      }
+    }
+  },
+  "api_checks": {
+    "/infer": {
+      "ok": true,
+      "llm_status": "disabled",
+      "text": "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+    },
+    "/infer_unit": {
+      "ok": true,
+      "llm_status": "disabled",
+      "text": "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+    }
+  },
+  "preflight_models": {
+    "cnn_tcn_v1": {
+      "status": "completed",
+      "smoke": true,
+      "batch_single_mismatches": 0,
+      "levels": [
+        "word",
+        "line",
+        "paragraph"
+      ]
+    },
+    "cnn_transformer_v1": {
+      "status": "completed",
+      "smoke": true,
+      "batch_single_mismatches": 0,
+      "levels": [
+        "word",
+        "line",
+        "paragraph"
+      ]
+    },
+    "context_htr_v1": {
+      "status": "completed",
+      "smoke": true,
+      "batch_single_mismatches": 0,
+      "levels": [
+        "word",
+        "line",
+        "paragraph"
+      ]
+    },
+    "crnn_gru_v1": {
+      "status": "completed",
+      "smoke": true,
+      "batch_single_mismatches": 0,
+      "levels": [
+        "word",
+        "line",
+        "paragraph"
+      ]
+    },
+    "crnn_lstm_v1": {
+      "status": "completed",
+      "smoke": true,
+      "batch_single_mismatches": 0,
+      "levels": [
+        "word",
+        "line",
+        "paragraph"
+      ]
+    }
+  },
+  "note": "Preflight is not an accuracy result. Full training is running separately.",
+  "first_full_epoch": {
+    "stage": "word",
+    "epoch": 1,
+    "train_loss": 1.8116714691931581,
+    "seen_by_kind": {
+      "word": 83614
+    },
+    "validation": {
+      "word": {
+        "samples": 9111,
+        "cer": 0.1758216426266219,
+        "wer": 0.4255295796290199,
+        "exact_match": 0.5744704203709802,
+        "character_errors": 5339,
+        "word_errors": 3877,
+        "decoder": "greedy CTC; no language model"
+      }
+    },
+    "macro_cer": 0.1758216426266219,
+    "elapsed_seconds": 556.4220000000205
+  },
+  "epoch_checkpoint_saved": true,
+  "log_monitor_active": true
+}

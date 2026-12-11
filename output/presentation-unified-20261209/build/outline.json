@@ -1,0 +1,86 @@
+[
+  {
+    "slide": 1,
+    "title": "TRÍ TUỆ\nNHÂN TẠO",
+    "section": "BÁO CÁO BÀI TẬP LỚN",
+    "layout": "Cover"
+  },
+  {
+    "slide": 2,
+    "title": "Hamilton và mô hình mã đi tuần",
+    "section": "PHẦN 1 / CƠ SỞ LÝ THUYẾT",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 3,
+    "title": "Dữ liệu và bài toán ứng dụng",
+    "section": "PHẦN 1 / DỮ LIỆU VÀ BÀI TOÁN",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 4,
+    "title": "So sánh ba chiến lược tìm kiếm",
+    "section": "PHẦN 1 / THUẬT TOÁN",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 5,
+    "title": "Cài đặt và kiểm tra lời giải",
+    "section": "PHẦN 1 / CÀI ĐẶT",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 6,
+    "title": "Kết quả thực nghiệm trên bàn 8×8",
+    "section": "PHẦN 1 / KẾT QUẢ",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 7,
+    "title": "Từ tìm kiếm đến học từ dữ liệu",
+    "section": "CHUYỂN TIẾP / TỪ TÌM KIẾM ĐẾN HỌC MÁY",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 8,
+    "title": "OCR nhận dạng chữ viết tay tiếng Việt",
+    "section": "PHẦN 2 / BÀI TOÁN ỨNG DỤNG",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 9,
+    "title": "UIT-HWDB được tạo từ VNOnDB và IAM",
+    "section": "PHẦN 2 / NGUỒN GỐC DỮ LIỆU",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 10,
+    "title": "Bộ dữ liệu và cách chia tập",
+    "section": "PHẦN 2 / BỘ DỮ LIỆU",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 11,
+    "title": "CNN, mô hình chuỗi và CTC",
+    "section": "PHẦN 2 / LÝ THUYẾT VÀ THUẬT TOÁN",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 12,
+    "title": "Huấn luyện và triển khai demo",
+    "section": "PHẦN 2 / HUẤN LUYỆN VÀ TRIỂN KHAI",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 13,
+    "title": "Kết quả kiểm thử của sáu mô hình",
+    "section": "PHẦN 2 / KẾT QUẢ",
+    "layout": "Blue white content"
+  },
+  {
+    "slide": 14,
+    "title": "Đánh giá chung và kết luận",
+    "section": "TỔNG KẾT / ĐÁNH GIÁ HAI ĐỀ TÀI",
+    "layout": "Blue white content"
+  }
+]

@@ -1,0 +1,1068 @@
+[
+  {
+    "slide": 1,
+    "texts": [
+      "BÁO CÁO BÀI TẬP LỚN",
+      "TRÍ TUỆNHÂN TẠO",
+      "TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT HƯNG YÊN",
+      "Tìm kiếm trên đồ thị và học máy",
+      "Lương Bảo Long và Lương Trung ChiếnLớp 12424TN",
+      "Tháng 12 năm 2026",
+      "01",
+      "Đồ thị Hamilton và bài toán mã đi tuần",
+      "02",
+      "Học máy OCR chữ viết tay tiếng Việt"
+    ],
+    "tables": []
+  },
+  {
+    "slide": 2,
+    "texts": [
+      "PHẦN 1 / 01 ĐẶT VẤN ĐỀ",
+      "Mã đi tuần khó ở quyết định nào?",
+      "Tìm 63 bước đi hợp lệ để thăm đủ 64 ô, mỗi ô đúng một lần",
+      "Nguồn: định nghĩa Hamilton và một ca Warnsdorff mắc kẹt thật của nhóm",
+      "",
+      "45",
+      "",
+      "14",
+      "",
+      "41",
+      "",
+      "56",
+      "",
+      "51",
+      "",
+      "16",
+      "",
+      "39",
+      "",
+      "20",
+      "",
+      "42",
+      "",
+      "55",
+      "",
+      "44",
+      "",
+      "15",
+      "",
+      "40",
+      "",
+      "19",
+      "",
+      "2",
+      "",
+      "17",
+      "",
+      "13",
+      "",
+      "46",
+      "",
+      "57",
+      "",
+      "52",
+      "",
+      "1",
+      "",
+      "50",
+      "",
+      "21",
+      "",
+      "38",
+      "",
+      "60",
+      "",
+      "43",
+      "",
+      "54",
+      "",
+      "47",
+      "",
+      "58",
+      "",
+      "37",
+      "",
+      "18",
+      "",
+      "3",
+      "",
+      "",
+      "12",
+      "",
+      "59",
+      "",
+      "36",
+      "",
+      "53",
+      "",
+      "24",
+      "",
+      "49",
+      "",
+      "22",
+      "",
+      "32",
+      "",
+      "35",
+      "",
+      "",
+      "25",
+      "",
+      "48",
+      "",
+      "27",
+      "",
+      "4",
+      "",
+      "7",
+      "",
+      "11",
+      "",
+      "",
+      "33",
+      "",
+      "30",
+      "",
+      "9",
+      "",
+      "6",
+      "",
+      "23",
+      "",
+      "28",
+      "",
+      "34",
+      "",
+      "31",
+      "",
+      "10",
+      "",
+      "",
+      "26",
+      "",
+      "29",
+      "",
+      "8",
+      "",
+      "5",
+      "Một ca thực tế chỉ đi được 60/64 ô",
+      "Mô hình hóa bằng đồ thị",
+      "Ô cờ là đỉnh. Hai ô nối cạnh khi chênh hàng/cột là (1,2) hoặc (2,1).",
+      "Vì sao thử tuần tự quá tốn?",
+      "Mỗi bước có tối đa 8 lựa chọn. Quyết định sớm có thể để lại ô không còn đường tới.",
+      "Cần chọn nhánh để có thể phủ đủ bàn cờ"
+    ],
+    "tables": []
+  },
+  {
+    "slide": 3,
+    "texts": [
+      "PHẦN 1 / 02 CƠ SỞ LÝ THUYẾT",
+      "Bài toán Hamilton nhìn từ đồ thị",
+      "Mã đi tuần là bài toán tìm một Hamilton path trên đồ thị nước mã",
+      "Nguồn: định nghĩa Hamilton path và mô hình hóa knight graph",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "M",
+      "5 nước mã trên bàn 5×5",
+      "Đỉnh V",
+      "25 ô cờ, mỗi ô tương ứng một đỉnh.",
+      "Cạnh E",
+      "Nối hai ô khi chênh hàng/cột là (1,2) hoặc (2,1).",
+      "Điều kiện Hamilton",
+      "|path| = |V|, không lặp đỉnh, mọi cặp liên tiếp thuộc E.",
+      "Đầu ra cần kiểm chứng",
+      "Dãy ô theo thứ tự đi, đủ 25 ô và không trùng.",
+      "Tìm đường trên đồ thị → rồi xác minh lại hành trình"
+    ],
+    "tables": []
+  },
+  {
+    "slide": 4,
+    "texts": [
+      "PHẦN 1 / 03 GIẢI PHÁP",
+      "Ưu tiên ô khó đi, xử lý hòa có thông tin",
+      "Warnsdorff chọn bậc còn lại nhỏ nhất, Pohl xét thêm một mức khi hòa",
+      "Nguồn: Pohl (1967), phần Generalization and Analysis; ví dụ điểm tính từ bàn cờ",
+      "",
+      "1. Ưu tiên bậc còn lại nhỏ nhất",
+      "d(v) = số ô kề v chưa thăm",
+      "Đi vào ô ít lối thoát trước để tránh bỏ lại một vùng bị cô lập về cuối.",
+      "2. Nếu bằng nhau, nhìn thêm một mức",
+      "Ví dụ tự tính: ở ô 17, đã đi 0 và 17",
+      "Chọn ô 2 trong ví dụ này",
+      "Nhóm bổ sung quay lui để thử nhánh khác khi đi vào ngõ cụt"
+    ],
+    "tables": [
+      [
+        [
+          "Ứng viên",
+          "d(v)",
+          "Tổng mức sau"
+        ],
+        [
+          "Ô 2  (0,2)",
+          "3",
+          "14"
+        ],
+        [
+          "Ô 32 (4,0)",
+          "3",
+          "17"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 5,
+    "texts": [
+      "PHẦN 1 / 04 CA DỮ LIỆU",
+      "Dữ liệu đầu vào gồm bàn cờ và điểm bắt đầu",
+      "Không cần tập huấn luyện, mỗi cấu hình là một bài toán tìm kiếm",
+      "Nguồn: ca thí nghiệm được mô tả trong Pohl (1967) và giao thức tự chạy của nhóm",
+      "Thiết kế trong paper",
+      "Bàn 8×8, thử mọi ô xuất phát. Warnsdorff ban đầu được thử với 5 thứ tự hướng.",
+      "Biểu diễn một ca",
+      "Input: n = 8, start = 0State: current, visited, pathOutput: hành trình hoặc trạng thái dừng",
+      "",
+      "Bộ kiểm thử của nhóm",
+      "125 điểm đầu, 3 thuật toán, 3 lần lặp"
+    ],
+    "tables": [
+      [
+        [
+          "Bàn cờ",
+          "Đỉnh / cạnh",
+          "Điểm đầu"
+        ],
+        [
+          "5×5",
+          "25 / 48",
+          "25"
+        ],
+        [
+          "6×6",
+          "36 / 80",
+          "36"
+        ],
+        [
+          "8×8",
+          "64 / 168",
+          "64"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 6,
+    "texts": [
+      "PHẦN 1 / 05 LUỒNG HOẠT ĐỘNG",
+      "Một bàn cờ đi qua bộ giải như thế nào?",
+      "Theo dấu một ca 8×8, ô xuất phát 0, từ tạo đồ thị đến xác minh lời giải",
+      "Nguồn: trace giải thuật từ knight_tour.py, dữ liệu thật của nhóm",
+      "1",
+      "Sinh danh sách kề",
+      "adj[0] = [17,10], mỗi cạnh là một nước mã",
+      "",
+      "",
+      "",
+      "2",
+      "Lọc và xếp ứng viên",
+      "Bỏ ô đã thăm, ưu tiên bậc còn lại nhỏ",
+      "",
+      "",
+      "",
+      "3",
+      "Đi tiếp hoặc quay lui",
+      "Thêm ô vào path, phục hồi nếu gặp ngõ cụt",
+      "",
+      "",
+      "",
+      "4",
+      "Xác minh đầu ra",
+      "64 ô khác nhau, 63 nước đi hợp lệ",
+      "",
+      "1",
+      "",
+      "34",
+      "",
+      "3",
+      "",
+      "18",
+      "",
+      "49",
+      "",
+      "32",
+      "",
+      "13",
+      "",
+      "16",
+      "",
+      "4",
+      "",
+      "19",
+      "",
+      "56",
+      "",
+      "33",
+      "",
+      "14",
+      "",
+      "17",
+      "",
+      "50",
+      "",
+      "31",
+      "",
+      "57",
+      "",
+      "2",
+      "",
+      "35",
+      "",
+      "48",
+      "",
+      "55",
+      "",
+      "52",
+      "",
+      "15",
+      "",
+      "12",
+      "",
+      "20",
+      "",
+      "5",
+      "",
+      "60",
+      "",
+      "53",
+      "",
+      "36",
+      "",
+      "47",
+      "",
+      "30",
+      "",
+      "51",
+      "",
+      "41",
+      "",
+      "58",
+      "",
+      "37",
+      "",
+      "46",
+      "",
+      "61",
+      "",
+      "54",
+      "",
+      "11",
+      "",
+      "26",
+      "",
+      "6",
+      "",
+      "21",
+      "",
+      "42",
+      "",
+      "59",
+      "",
+      "38",
+      "",
+      "27",
+      "",
+      "64",
+      "",
+      "29",
+      "",
+      "43",
+      "",
+      "40",
+      "",
+      "23",
+      "",
+      "8",
+      "",
+      "45",
+      "",
+      "62",
+      "",
+      "25",
+      "",
+      "10",
+      "",
+      "22",
+      "",
+      "7",
+      "",
+      "44",
+      "",
+      "39",
+      "",
+      "24",
+      "",
+      "9",
+      "",
+      "28",
+      "",
+      "63",
+      "Hành trình hợp lệ của ca start = 0"
+    ],
+    "tables": []
+  },
+  {
+    "slide": 7,
+    "texts": [
+      "PHẦN 1 / 06 QUAY LUI",
+      "Khi tham lam mắc kẹt, quay lui làm gì?",
+      "Giữ heuristic để xếp nhánh, nhưng cho phép phục hồi quyết định trước đó",
+      "Nguồn: mã knight_tour.py và kết quả chạy của nhóm",
+      "",
+      "DFS có thứ tự",
+      "search(u):",
+      "  if len(path) == N: return True",
+      "  for v in ordered_unvisited(u):",
+      "    mark(v); path.append(v)",
+      "    if search(v): return True",
+      "    path.pop(); unmark(v)",
+      "  return False",
+      "",
+      "1",
+      "",
+      "",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "5",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "6",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "M",
+      "6 ô đầu của một trace hợp lệ",
+      "Giới hạn 20.000 nút, sau đó trả trạng thái hết ngân sách"
+    ],
+    "tables": []
+  },
+  {
+    "slide": 8,
+    "texts": [
+      "PHẦN 1 / 07 KẾT QUẢ PAPER",
+      "Pohl báo cáo kết quả gì trong paper?",
+      "So sánh quy tắc Warnsdorff ban đầu và cách phá hòa xét thêm một mức",
+      "Nguồn: Pohl, Communications of the ACM 10(7), 1967, tr. 446–449",
+      "Ý nghĩa",
+      "Chất lượng quyết định khi hòa ảnh hưởng trực tiếp khả năng tìm được lời giải."
+    ],
+    "tables": [
+      [
+        [
+          "Trong thí nghiệm của tác giả",
+          "Kết quả được báo cáo"
+        ],
+        [
+          "Warnsdorff, 5 thứ tự hướng",
+          "Tổng cộng 12 lần thất bại trên 8×8"
+        ],
+        [
+          "Phá hòa xét thêm 1 mức",
+          "Tìm tour từ mọi ô của bàn 8×8"
+        ],
+        [
+          "Thử trên bàn lớn",
+          "Tạo được tour 20×20 và 40×40"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 9,
+    "texts": [
+      "PHẦN 1 / 08 THỰC NGHIỆM NHÓM",
+      "Nhóm kiểm chứng và bổ sung quay lui",
+      "Cùng 64 điểm đầu của bàn 8×8, ngân sách DFS là 20.000 nút mỗi ca",
+      "Nguồn: kết quả tự chạy của nhóm ngày 09/12/2026, Python 3.12.16 trên CPU",
+      "Heuristic định hướng, quay lui phục hồi quyết định trước đó",
+      "Giới hạn: hết ngân sách chưa chứng minh vô nghiệm. Tiếp theo: học từ ảnh."
+    ],
+    "tables": [
+      [
+        [
+          "Bản nhóm cài đặt",
+          "Tìm thấy",
+          "Nút trung vị",
+          "Thời gian (ms)"
+        ],
+        [
+          "DFS cố định",
+          "0/64",
+          "20.000",
+          "11,982"
+        ],
+        [
+          "Warnsdorff",
+          "63/64",
+          "64",
+          "0,186"
+        ],
+        [
+          "Warnsdorff + quay lui",
+          "64/64",
+          "64",
+          "0,192"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 10,
+    "texts": [
+      "PHẦN 2 / 01 ĐẶT VẤN ĐỀ",
+      "Vì sao ảnh chữ Việt vẫn dễ đọc sai?",
+      "Mục tiêu: chuyển ảnh viết tay thành văn bản Unicode đúng nội dung trên giấy",
+      "Nguồn: UIT-HWDB, mục III và V-E; một lỗi dấu thật của CRNN–BiLSTM trong project",
+      "Nhãn đúng: “cậu bé…”",
+      "Dự đoán: “cậu bế…”",
+      "Khó từ hình ảnh",
+      "Nét nối, chữ nguệch ngoạc và dấu nhỏ khiến hình dạng các ký tự gần giống nhau.",
+      "Khó từ dữ liệu",
+      "Thiếu ảnh viết tay tiếng Việt đủ tự nhiên. Ảnh dựng đen–trắng có thể quá đơn giản."
+    ],
+    "tables": []
+  },
+  {
+    "slide": 11,
+    "texts": [
+      "PHẦN 2 / 02 CƠ SỞ LÝ THUYẾT",
+      "OCR viết tay gồm những lớp nào?",
+      "Từ ảnh pixel đến chuỗi ký tự: nhìn hình, học ngữ cảnh, rồi giải mã",
+      "Nguồn: Graves et al. (2006), mô hình CTC; kiến trúc CRNN–BiLSTM của project",
+      "",
+      "Ảnh",
+      "pixel 2D",
+      "dấu, nét, nền",
+      "",
+      "",
+      "",
+      "",
+      "CNN",
+      "đặc trưng",
+      "mẫu nét cục bộ",
+      "",
+      "",
+      "",
+      "",
+      "BiLSTM",
+      "chuỗi 1D",
+      "ngữ cảnh hai chiều",
+      "",
+      "",
+      "",
+      "",
+      "CTC",
+      "chuỗi chữ",
+      "gộp lặp, bỏ blank",
+      "CTC học căn chỉnh, không cần gán vị trí từng ký tự",
+      "Thách thức tiếng Việt",
+      "Giữ đúng ký tự và dấu, vì “bé” và “bế” khác nghĩa.",
+      "Đích của hệ thống",
+      "Chuyển ảnh sang Unicode đúng nội dung trên giấy."
+    ],
+    "tables": []
+  },
+  {
+    "slide": 12,
+    "texts": [
+      "PHẦN 2 / 03 GIẢI PHÁP",
+      "Giải pháp bắt đầu từ dữ liệu tự nhiên hơn",
+      "Paper đề xuất Transferring method, nhóm dùng ảnh–nhãn đó để học nhận dạng",
+      "Nguồn: UIT-HWDB, mục IV-A, Algorithm 1; sơ đồ tạo dữ liệu người dùng cung cấp",
+      "",
+      "VNOnDB",
+      "Tọa độ nét viết",
+      "",
+      "Dựng hình chữ",
+      "Giữ phong cách người thật",
+      "",
+      "IAM",
+      "Ảnh viết tay thực tế",
+      "",
+      "Nét và nền",
+      "Xấp xỉ Beta(α, β)",
+      "",
+      "Ảnh tổng hợp",
+      "Lấy mẫu màu, cường độ",
+      "",
+      "UIT-HWDB",
+      "Ảnh và nhãn",
+      "",
+      "Nhãn gốc VNOnDB",
+      "Ground-truth text",
+      "",
+      "Kiểm tra, sửa nhãn",
+      "Đối chiếu với ảnh",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "tables": []
+  },
+  {
+    "slide": 13,
+    "texts": [
+      "PHẦN 2 / 04 BỘ DỮ LIỆU",
+      "Từ bộ dữ liệu của paper đến tập học của nhóm",
+      "Ảnh tổng hợp từ nét viết thật, nhãn là bản chép tiếng Việt",
+      "Nguồn: paper UIT-HWDB, kho phát hành chính thức và protocol.json của project",
+      "Nguồn gốc",
+      "Paper đánh giá ảnh từ/dòng. Kho phát hành có thêm ảnh đoạn.",
+      "Giao thức nhóm",
+      "119.162 ảnh, chia theo nhóm nguồn. Test không đi vào quá trình học."
+    ],
+    "tables": [
+      [
+        [
+          "Mức ảnh",
+          "Train",
+          "Validation",
+          "Test",
+          "Tổng"
+        ],
+        [
+          "Từ",
+          "83.614",
+          "9.111",
+          "18.020",
+          "110.745"
+        ],
+        [
+          "Dòng",
+          "5.475",
+          "574",
+          "1.224",
+          "7.273"
+        ],
+        [
+          "Đoạn",
+          "860",
+          "93",
+          "191",
+          "1.144"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 14,
+    "texts": [
+      "PHẦN 2 / 05 MẪU DỮ LIỆU",
+      "Một mẫu ảnh dòng và nhãn tương ứng",
+      "Ví dụ test thật của nhóm, dùng nhãn để chấm điểm sau khi model nhận dạng",
+      "Nguồn: mẫu line test và trace CRNN–BiLSTM ngày 09/12/2026",
+      "Nhãn: thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.",
+      "Tên thư mục gốc được giữ nguyên. Manifest quyết định mẫu thuộc train, validation hay test."
+    ],
+    "tables": [
+      [
+        [
+          "Thông tin",
+          "Mẫu đang minh họa"
+        ],
+        [
+          "Mức nhận dạng",
+          "line, ảnh một dòng"
+        ],
+        [
+          "Đường dẫn rút gọn",
+          "train_data/1/9.jpg"
+        ],
+        [
+          "Partition hiện tại",
+          "test, theo manifest chia nhóm nguồn"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 15,
+    "texts": [
+      "PHẦN 2 / 06 LUỒNG ẢNH",
+      "Theo dấu một ảnh: pixel thành đặc trưng",
+      "Các kích thước dưới đây lấy trực tiếp từ CRNN–BiLSTM đã triển khai",
+      "Nguồn: trace mô hình thật ngày 09/12/2026, checkpoint chọn tại joint epoch 28",
+      "",
+      "1. Nhận ảnh gốc",
+      "",
+      "2. Chuẩn hóa ảnh",
+      "",
+      "3. CNN và BiLSTM",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "2048 × 181 pixel",
+      "908 × 80 pixel",
+      "227 × 256 đặc trưng",
+      "Đọc ảnh chữ viết tay, chưa có nhãn tham chiếu khi nhận dạng.",
+      "Chuyển xám, crop có kiểm soát, giữ tỷ lệ và đổi cường độ về [−1,1].",
+      "CNN học nét bút. BiLSTM ghép ngữ cảnh hai chiều giữa các vùng ảnh."
+    ],
+    "tables": []
+  },
+  {
+    "slide": 16,
+    "texts": [
+      "PHẦN 2 / 07 GIẢI MÃ CTC",
+      "Từ xác suất ký tự đến văn bản cuối",
+      "CTC học căn chỉnh từ nhãn chuỗi, khi chạy sẽ gộp lặp và bỏ blank",
+      "Nguồn: Graves et al. (2006), trace top-1 thật và giao thức huấn luyện project",
+      "",
+      "4. Head dự đoán 212 lớp ở 227 vị trí",
+      "Các nhóm top-1 đầu chuỗi thật",
+      "",
+      "t",
+      "1 frame",
+      "",
+      "h",
+      "1 frame",
+      "",
+      "blank",
+      "15 frame",
+      "",
+      "à",
+      "1 frame",
+      "",
+      "n n",
+      "2 frame",
+      "",
+      "h h",
+      "2 frame",
+      "Gộp lặp, bỏ blank",
+      "",
+      "",
+      "",
+      "“thành”",
+      "Đầu ra đầy đủ: thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.",
+      "Khi học: ảnh + nhãn → CTC loss → cập nhật trọng số. Khi nhận dạng: chỉ cần ảnh."
+    ],
+    "tables": []
+  },
+  {
+    "slide": 17,
+    "texts": [
+      "PHẦN 2 / 08 KIẾN TRÚC VÀ CÀI ĐẶT",
+      "Sáu mô hình khác nhau ở đâu?",
+      "Cùng giao thức dữ liệu và CTC, khác ở các khối xử lý đặc trưng",
+      "Nguồn: result.json và checkpoint của full-corpus-20261208",
+      "* ConvText dùng mục tiêu LLM khi train, suy luận không gọi LLM."
+    ],
+    "tables": [
+      [
+        [
+          "Mô hình",
+          "Các khối chính",
+          "Cấu hình"
+        ],
+        [
+          "CRNN–BiLSTM",
+          "CNN + BiLSTM",
+          "2 tầng, 128 mỗi chiều"
+        ],
+        [
+          "CRNN–BiGRU",
+          "CNN + BiGRU",
+          "2 tầng, 128 mỗi chiều"
+        ],
+        [
+          "ContextHTR",
+          "CNN dư + BiLSTM + attention",
+          "2 khối attention, 4 head"
+        ],
+        [
+          "CNN–TCN",
+          "CNN + TCN",
+          "4 khối, dilation 1/2/4/8"
+        ],
+        [
+          "HTR–ConvText*",
+          "TCN + dự đoán ngữ cảnh",
+          "vector 384 chiều, có gate"
+        ],
+        [
+          "CNN–Transformer",
+          "CNN + Transformer encoder",
+          "4 khối, 4 head, 256 chiều"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 18,
+    "texts": [
+      "PHẦN 2 / 09 KẾT QUẢ PAPER",
+      "Paper UIT-HWDB đánh giá mô hình nào?",
+      "Bảng IV của paper, CER và WER trên test word/line, đơn vị %",
+      "Nguồn: Nguyen et al. (2022), Table IV, trang PDF 4, mục V-D và V-E",
+      "TransformerOCR tốt nhất: CER từ 5,29%, CER dòng 11,42%",
+      "Vẫn khó với chữ nguệch ngoạc và số ít xuất hiện trong dữ liệu học"
+    ],
+    "tables": [
+      [
+        [
+          "Baseline paper",
+          "CER từ",
+          "WER từ",
+          "CER dòng",
+          "WER dòng"
+        ],
+        [
+          "CRNN",
+          "9,93",
+          "20,76",
+          "31,23",
+          "100,00"
+        ],
+        [
+          "BiCRNN",
+          "8,07",
+          "18,08",
+          "11,76",
+          "30,94"
+        ],
+        [
+          "NRTR",
+          "8,25",
+          "21,31",
+          "49,72",
+          "91,70"
+        ],
+        [
+          "TransformerOCR",
+          "5,29",
+          "10,37",
+          "11,42",
+          "21,67"
+        ],
+        [
+          "AED",
+          "6,70",
+          "14,68",
+          "12,53",
+          "35,31"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 19,
+    "texts": [
+      "PHẦN 2 / 10 THƯỚC ĐO ĐÁNH GIÁ",
+      "CER và WER tính lỗi như thế nào?",
+      "S là thay thế, D là xóa, I là chèn. N là số ký tự hoặc số từ trong nhãn",
+      "Nguồn: evaluator project và định nghĩa CER/WER trong UIT-HWDB",
+      "CER (%)",
+      "(S + D + I) / N ký tự × 100",
+      "WER (%)",
+      "(S + D + I) / N từ × 100",
+      "Macro CER của nhóm",
+      "(CER từ + CER dòng + CER đoạn) / 3",
+      "Lỗi khoảng trắng tác động mạnh đến WER"
+    ],
+    "tables": [
+      [
+        [
+          "Nhãn / dự đoán",
+          "CER",
+          "WER"
+        ],
+        [
+          "“bé” / “bế”",
+          "50,00%",
+          "100,00%"
+        ],
+        [
+          "“bàn học” / “bànhọc”",
+          "14,29%",
+          "100,00%"
+        ]
+      ]
+    ]
+  },
+  {
+    "slide": 20,
+    "texts": [
+      "PHẦN 2 / 11 THỰC NGHIỆM NHÓM",
+      "Kết quả project và điều rút ra",
+      "Sáu mô hình, 5 epoch ảnh từ rồi 60 epoch dòng/đoạn, test bằng OCR thuần",
+      "Nguồn: checkpoint/test của project. *ConvText có mục tiêu LLM khi train, không gọi LLM khi chấm test.",
+      "BiLSTM tốt nhất macro CER, TCN tốt nhất ảnh dòng (CER: %)",
+      "Khác tập test và giao thức nên chưa kết luận vượt paper. Cần thử thêm ảnh chụp mới."
+    ],
+    "tables": [
+      [
+        [
+          "Mô hình nhóm",
+          "CER từ",
+          "CER dòng",
+          "CER đoạn",
+          "Macro CER"
+        ],
+        [
+          "CRNN–BiLSTM",
+          "16,78",
+          "7,29",
+          "14,40",
+          "12,82"
+        ],
+        [
+          "CRNN–BiGRU",
+          "17,16",
+          "7,06",
+          "14,45",
+          "12,89"
+        ],
+        [
+          "ContextHTR",
+          "18,85",
+          "7,46",
+          "14,02",
+          "13,44"
+        ],
+        [
+          "CNN–TCN",
+          "23,37",
+          "6,94",
+          "14,14",
+          "14,82"
+        ],
+        [
+          "HTR–ConvText*",
+          "23,49",
+          "6,99",
+          "14,04",
+          "14,84"
+        ],
+        [
+          "CNN–Transformer",
+          "23,71",
+          "7,56",
+          "15,48",
+          "15,59"
+        ]
+      ]
+    ]
+  }
+]

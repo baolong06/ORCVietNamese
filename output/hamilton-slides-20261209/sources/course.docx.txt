@@ -1,0 +1,357 @@
+
+CHƯƠNG TRÌNH TRÌNH ĐỘ ĐẠI HỌC 
+NGÀNH ĐÀO TẠO: KHOA HỌC MÁY TÍNH
+ĐỀ CƯƠNG CHI TIẾT HỌC PHẦN 
+Trí tuệ Nhân tạo (Artificial Intelligence)
+ 
+1. Thông tin về Giảng viên (ít nhất 2 người)
+1.1. Giảng viên 1: 
+- Họ và tên: Nguyễn Văn Hậu
+- Chức danh, học hàm, học vị: Tiến sĩ
+- Email, điện thoại cơ quan: haunv@utehy.edu.vn
+1.2. Giảng viên 2:
+- Họ và tên: Nguyễn Hoàng Điệp
+- Chức danh, học hàm, học vị: ThS
+- Email, điện thoại cơ quan: diep82003@gmail.com
+1.3. Trợ giảng (nếu có): 
+2. Thông tin chung về học phần 
+2.1. Tên học phần: Trí tuệ Nhân tạo
+2.2. Mã số: 215667
+2.3. Khối lượng: 3TC (3 Lí thuyết)
+2.4. Thời gian đối với các hoạt động dạy học:
+
+2.5. Học phần: bắt buộc
+2.6. Điều kiện học phần:
+- Học phần tiên quyết: Toán rời rạc, Cấu trúc dữ liệu và giải thuật
+- Học phần học trước: 
+- Học phần song hành:	
+2.7. Đối tượng tham dự: Sinh viên Đại học khối ngành Kỹ thuật
+2.8. Địa chỉ khoa/bộ môn phụ trách học phần: Bộ môn Khoa học Máy tính
+3. Mô tả học phần
+Học phần Trí tuệ nhân tạo (AI) là một môn học trong lĩnh vực Khoa học Máy tính, nghiên cứu về cách máy tính có thể hoạt động như con người trong việc học tập, suy luận, ra quyết định và thực hiện các nhiệm vụ thông minh. Sinh viên có khả năng áp dụng các kiến thức vào giải quyết các bài toán thực tế. Sinh viên biết cách đưa ra biểu diễn thích hợp cho các vấn đề cụ thể, biết cách biểu diễn tri thức và có thể đề xuất các phương pháp tìm kiếm, lập luận thích hợp. 
+4. Mục tiêu của học phần (Course objective; viết tắt là COs)
+Học phần này trang bị cho người học:
+Kiến thức:
+CO1. Hiểu được các khái niệm cơ bản của Trí tuệ nhân tạo và các vấn đề đạo đức, xã hội, và luật pháp liên quan đến việc áp dụng Trí tuệ nhân tạo trong thực tế.
+CO2. Vận dụng được các thuật toán tìm kiếm và các thuật toán khác trên các cấu trúc dữ liệu;
+CO3. Áp dụng được các phương thức giải quyết vấn đề trong Trí tuệ nhân tạo
+Kỹ năng:
+CO4. Cài đặt được thủ tục tìm kiếm mù, tìm kiếm Heuristics
+CO5 Lập trình giải quyết các bài toán thực tế sử dụng các giải thuật tìm kiếm mù và có kinh nghiệm, tìm kiếm thoả mãn các ràng buộc và tìm kiếm có đối thủ
+CO6 Phát triển kỹ năng nghiên cứu, phân tích, thiết kế, và triển khai các hệ thống Trí tuệ nhân tạo
+Thái độ:
+CO7. Ham học hỏi và hợp tác với các bạn trong lớp.
+
+5. Chuẩn đầu ra của học phần (Course learning outcomes; viết tắt là CLOs)
+6. Mức độ đóng góp của học phần cho chuẩn đầu ra của chương trình đào tạo
+ (0 = Không đóng góp; 1 = Đóng góp thấp; 2= Đóng góp trung bình; 3= Đóng góp cao)
+7. Nội dung chi tiết học phần
+Liệt kê nội dung chi tiết của học phần theo từng chương, mục, tiểu mục hoặc theo các vấn đề chính của học phần (Tín chỉ lí thuyết trình bày theo mẫu đề cương học phần lí thuyết; Tín chỉ thực hành/thí nghiệm trình bày theo các bài thực hành, thí nghiệm). 
+Bài 1: Mở đầu về Trí tuệ Nhân tạo
+1.1 Trí tuệ Nhân tạo là gì?
+1.2 Lịch sử Trí tuệ Nhân tạo
+1.3 Nền tảng của Trí tuệ Nhân tạo
+1.4 Thành tựu của Trí tuệ Nhân tạo
+1.5 Thảo luận và mở rộng
+Bài 2: Các chiến lược tìm kiếm
+2.1 Giải bài toán bằng tìm kiếm
+2.2 Các chiến lược tìm kiếm mù
+		2.2.1 Tìm kiếm theo chiều rộng (Breadth-first search)
+2.2.2 Tìm kiếm theo chiều sâu (Deepth-first search)
+2.2.3 Tìm kiếm sâu lặp và sâu có giới hạn (Depth-limited & iterative deepening)
+2.3 Các chiến lược tìm kiếm có thông tin heuristic
+2.3.1 Giải thuật tìm kiếm tốt nhất đầu tiền (Best first search) 
+2.3.2 Thuật toán tìm kiếm A*
+2.3.3 Tìm kiếm trong khả năng nhớ giới hạn (Beam search, Iterative-deepening A* - IDA*, Recursive best-first search - RBFS)
+2.4 Thảo luận và Bài tập
+2.4.1 Độ phức tạp – không gian nhớ và tốc độ tính toán 
+2.4.2 Tính tối ưu/đầy đủ của các thuật toán tìm kiếm
+Bài 3: Tìm kiếm cục bộ và bài toán tối ưu
+3.1 Tìm kiếm leo đồi
+3.2 Tìm kiếm Simulated annealing
+3.3 Tìm kiếm Local beam
+3.3 Tìm kiếm có đối thủ
+3.4 Thảo luận và Bài tập
+Bài 4: Tìm kiếm có đối thủ
+4.1 Cây trò chơi
+4.2 Hàm đánh giá minimax
+4.3 Phương pháp cắt tỉa Alpha-Beta
+4.4 Thảo luận và Bài tập
+------
+(Chia nhóm và giao bài tập lớn)
+------
+Bài 5: Giới thiệu về Học máy
+5.1. Giới thiệu về Học máy
+5.2. Một số khái niệm trong học máy
+5.3. Đánh giá mô hình học máy có giám sát
+5.4. Quy trình phát triển ứng ụng học máy
+5.5. Ngôn ngữ lập trình python và học máy
+Bài 6: Hồi quy tuyến tính đơn biến
+6.1. Bài toán và dữ liệu
+6.2. Mô hình hồi quy tuyến tính đơn biến
+6.3. Thuật toán Gradient Descent
+6.4. Đồ thị hóa mô hình dự đoán
+6.5. Hàm chi phí
+
+Bài 7: Hồi quy tuyến tính đa biến
+7.1. Bài toán và dữ liệu
+7.2. Thuật toán Gradient Descent
+7.3. Hàm chi phí
+7.4. Bài tập
+Bài 8: Hồi quy Logistic
+8.1. Hàm Logistic
+8.2. Bài toán và dữ liệu
+8.3. Hàm chi phí và Gradient Descent
+8.4. Bài tập
+Bài 9: Cây quyết định
+9.1. Cây quyết định
+9.2. Bài toán và dữ liệu
+9.3. Tách dữ liệu
+9.4. Entropy
+9.5. Gini
+9.6 Xây dựng cây quyết định 
+Bài 10: Cây quyết định(tiếp)
+10.1. Hiển thị cây quyết định
+10.2. Dự đoán
+10.3. Random Forest
+10.4. Bài tập và Thảo luận
+Bài 11: Tổng kết và mở rộng
+11.1 Rủi ro và lợi ích của Trí tuệ Nhân tạo  
+11.2 Giới hạn nào cho Trí tuệ Nhân tạo?
+11.3 Đạo đức trong Trí tuệ Nhân tạo
+11.4 Tương lai của Trí tuệ Nhân tạo
+11.5 Thảo luận và tổng kết môn học
+8. Học liệu (giáo trình, bài giảng, tài liệu tham khảo)
+8.1. Học liệu bắt buộc
+[1] Nguyễn Văn Hậu, “Trí tuệ Nhân tạo”, Giáo trình nội bộ, ĐHSPKT Hưng Yên, 2020.
+[2] TS Nguyễn Văn Hậu, TS Phạm Minh Chuẩn, TS Nguyễn Văn Quyết, “giáo trình Học máy cơ bản”, NXB Khoa học và kỹ thuật, 2022.
+8.2. Học liệu tham khảo
+[3] Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach, 1136 pages (4th Ed.) ISBN 978-0-13-461099-3 by Stuart J. Russell and Peter Norvig, published by Pearson Education © 2021.
+[4] Ivan Bratko, Prolog Programming for Artificial Intelligence, Publisher: ‎ Pearson Education Canada; 4th edition (August 31, 2011), 696 pages, 2011.
+9. Kế hoạch dạy học
+9.1. Lịch trình chung
+9.1. Lịch trình chi tiết (thiết kế cho cả tiến trình, 15 tuần)
+10. Quy định của học phần đối với người học
+- Chuyên cần: Có mặt đầy đủ trên lớp, cho phép vắng không quá 20% tổng số tiết lên lớp theo quy chế đào tạo hiện hành. Có ý thức tự học, chuẩn bị tốt các câu hỏi, nhiệm vụ học tập được giao.
+- Bài tập cá nhân, nhóm: các nhóm làm bài tập lớn.
+- Thảo luận: hoàn thành các bài thảo luận.
+- Hoàn thành tất cả các bài thực hành/thí nghiệm trong chương trình học phần. Sinh viên phải thực hiện bài tập một cách nghiêm túc, không được gian lận dưới mọi hình thức.
+11. Danh mục các thiết bị, dụng cụ phục vụ cho quá trình dạy học thực hành, thí nghiệm
+
+
+
+
+12. Phương pháp, hình thức dạy học và đánh giá kết quả học tập
+12.1. Phương pháp, hình thức tổ chức dạy học
+
+12.2. Mục đích, nội dung, tiêu chí và hình thức đánh giá các điểm thành phần
+12.2.1. Đánh giá quá trình (thực hành)
+    • Mục đích: Đánh giá mức độ tích lũy kiến thức, kỹ năng cài đặt và đánh giá mô hình
+    • Nội dung: Sinh viên phải phân tích và cài đặt được theo yêu cầu
+    • Hình thức đánh giá: Được tiến hành kiểm tra nhiều lần tại phòng thực hành.
+12.2.2. Đánh giá kết thúc học phần
+    • Mục đích: Đánh giá kiến thức tổng hợp về môn học thông qua làm một dự án ứng dụng.
+    • Nội dung: Phân tích bài toán, cài đặt và đánh giá mô hình
+    • Hình thức đánh giá: Bài tập lớn
+12.2.3. Lịch thi, kiểm tra 
+    • Điểm đánh giá thực hành được GV giảng dạy đánh giá trong quá trình sinh viên thực hành tại phòng thực hành.
+    • Lịch bảo vệ bài tập lớn: Theo lịch thi của phòng Đào tạo và GV
+12.3. Cách thức đánh giá điểm
+- Dùng thang điểm 10 để đánh giá. Các điểm thành phần chấm đến 0,25 điểm, làm tròn đến một chữ số thập phân. 
+- Sinh viên có điểm bài thực hành/thí nghiệm nào < 5 sẽ phải học lại (theo quy định) và làm lại bài thực hành/thí nghiệm đó đến khi đạt (≥ 5 điểm). 
+- Điểm thi KTHP phải đạt từ 5 trở lên, trường hợp không đạt thì phải học lại cả học phần.
+- Trọng số các điểm thành phần như sau:
+- Rubric của từng thành phần đánh giá trong bảng:
+
+
++ Rubric đánh giá điểm thực hành 
+
++ Rubric đánh giá bảo vệ BTL
+
+
+13. Ngày hoàn thành đề cương
+……./……/202
+
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+TRƯỜNG ĐẠI HỌC SPKT HƯNG YÊN
+ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập – Tự do – Hạnh phúc
+        Hoạt động dạy học
+
+Thời gian | Giờ giảng trên lớp | Thực hành/Thí nghiệm | Tự học, tự nghiên cứu | Tổng
+Tiết/Giờ thực hiện  | 45 | 0 | 90 | 135
+Mục tiêu HP | CĐR của HP | Nội dung CĐR của học phần
+(Hoàn thành học phần này, sinh viên sẽ có khả năng:) | CĐR của CTĐT
+ | Kiến thức | Kiến thức | 
+CO1 | CLO1 | Hiểu được khái niệm Trí tuệ Nhân tạo và các ứng dụng của nó; | PLO2,PLO3
+CO2 | CLO2 | Vận dụng các thuật toán của AI vào các vấn đề trong tin học; | PLO3
+CO3 | CLO3 | Áp dụng được các phương thức giải quyết vấn đề vào những vấn đề trong cuộc sống. | PLO3
+ | Kỹ năng | Kỹ năng | 
+CO4 | CLO4 | Cài đặt được thủ tục tìm kiếm mù, tìm kiếm. Lập trình giải quyết các bài toán thực tế sử dụng các giải thuật tìm kiếm mù và có kinh nghiệm, tìm kiếm thoả mãn các ràng buộc và tìm kiếm có đối thủ | PLO5
+CO5 | CLO5 | Cài đặt được các bài toán thực tế sử dụng các giải thuật trong machine learing. | PLO6, PLO7
+CO6 | CLO6 | Phát triển kỹ năng nghiên cứu, phân tích, thiết kế, và triển khai các hệ thống Trí tuệ nhân tạo | PLO6, PLO7
+ | Mức tự chủ và trách nhiệm | Mức tự chủ và trách nhiệm | 
+CO7 | CLO7 | Có khả năng làm việc nhóm, cộng tác để thực hiện phát triển một phần mềm AI | PLO8
+Mã HP | Tên HP | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT | Mức độ đóng góp của học phần cho CĐR của CTĐT
+215667 | Trí tuệ Nhân tạo | PLO1 | PLO2 | PLO3 | PLO4
+ | PLO5 | PLO6 | PLO7 | PLO8
+215667 | Trí tuệ Nhân tạo | 0 | 2 | 3 | 0 | 3 | 3 | 3 | 2
+Nội dung | Hình thức tổ chức dạy học | Hình thức tổ chức dạy học | Hình thức tổ chức dạy học | Hình thức tổ chức dạy học | Hình thức tổ chức dạy học | Hình thức tổ chức dạy học | Tổng số
+Nội dung | Lên lớp | Lên lớp | Lên lớp | Thực hành/Thí nghiệm | Thực tập tại xưởng hoặc cơ sở | Tự học, tự nghiên cứu | Tổng số
+Nội dung | Lý thuyết | Bài tập | Thảo luận | Thực hành/Thí nghiệm | Thực tập tại xưởng hoặc cơ sở | Tự học, tự nghiên cứu | Tổng số
+Bài 1 | 3 | 1 |  |  |  | 8 | 12
+Bài 2 | 3 | 1 |  |  |  | 8 | 12
+Bài 3 | 3 | 1 |  |  |  | 8 | 12
+Bài 4 | 3 | 1 |  |  |  | 8 | 12
+Bài 5 | 3 |  | 1 |  |  | 8 | 12
+Bài 6 | 3 |  | 1 |  |  | 8 | 12
+Bài 7 | 3 | 1 |  |  |  | 8 | 12
+Bài 8 | 3 | 1 |  |  |  | 8 | 12
+Bài 9 | 3 |  | 1 |  |  | 8 | 12
+Bài 10 | 3 |  | 1 |  |  | 8 | 12
+Bài 11 | 0 | 2 | 3 |  |  | 10 | 15
+Cộng | 30 | 8 | 7 |  |  | 90 | 135
+Tuần | Nội dung chính | Hình thức tổ chức dạy học | Số tiết/giờ | Yêu cầu sinh viên chuẩn bị | CĐR của HP
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Lí thuyết  | 3 | [1] Bài. 1 | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Thảo luận |  |  | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Làm việc nhóm |  |  | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Bài tập | 1 |  | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Thực hành/thí nghiệm |  |  | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | Tự học, tự NC | 8 | [1] Bài. 1 | CLO1, 2, 3, 4
+1
+ | Mở đầu về Trí tuệ Nhân tạo | KTĐG |  |  | CLO1, 2, 3, 4
+2 | Các chiến lược tìm kiếm  | Lí thuyết  | 3 | [1] Bài. 2 | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | Thảo luận |  |  | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | Làm việc nhóm |  |  | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | Bài tập | 1 |  | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | Thực hành/thí nghiệm |  |  | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | Tự học, tự NC | 8 | [1] Bài. 2 | CLO 3, 4, 5, 6
+2 | Các chiến lược tìm kiếm  | KTĐG |  |  | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Lí thuyết  | 3 | [1] Bài. 3 | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Thảo luận |  |  | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Làm việc nhóm |  |  | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Bài tập | 1 |  | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Thực hành/thí nghiệm |  |  | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | Tự học, tự NC | 8 | [1] Bài. 3 | CLO 3, 4, 5, 6
+3 | Tìm kiếm cục bộ và bài toán tối ưu | KTĐG |  |  | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Lí thuyết  | 3 | [1] Bài. 4 | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Thảo luận |  |  | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Làm việc nhóm |  |  | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Bài tập | 1 |  | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Thực hành/thí nghiệm |  |  | CLO 3, 4, 5, 6
+4 | Tìm kiếm có đối thủ
+ | Tự học, tự NC | 8 | [1] Bài. 4 | CLO 3, 4, 5, 6
+5 | Giới thiệu về Học máy | Lí thuyết  | 3 | [2] Chương 1 | CLO 1,2,3, 6
+5 | Giới thiệu về Học máy | Thảo luận | 1 |  | CLO 1,2,3, 6
+5 | Giới thiệu về Học máy | Làm việc nhóm |  |  | CLO 1,2,3, 6
+5 | Giới thiệu về Học máy | Bài tập |  |  | CLO 1,2,3, 6
+5 | Giới thiệu về Học máy | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 6
+5 | Giới thiệu về Học máy | Tự học, tự NC | 8 | [2] Chương 1 | CLO 1,2,3, 6
+6 | Hồi quy tuyến tính đơn biến | Lí thuyết  | 3 | [2]Chương2.1 | CLO 1,2,3, 5,6
+6 | Hồi quy tuyến tính đơn biến | Thảo luận | 1 |  | CLO 1,2,3, 5,6
+6 | Hồi quy tuyến tính đơn biến | Làm việc nhóm |  |  | CLO 1,2,3, 5,6
+6 | Hồi quy tuyến tính đơn biến | Bài tập |  |  | CLO 1,2,3, 5,6
+6 | Hồi quy tuyến tính đơn biến | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 5,6
+6 | Hồi quy tuyến tính đơn biến | Tự học, tự NC | 8 | [2]Chương2.1 | CLO 1,2,3, 5,6
+7 | Hồi quy tuyến tính đa biến | Lí thuyết  | 3 | [2]Chương2.2 | CLO 1,2,3, 5,6,7
+7 | Hồi quy tuyến tính đa biến | Thảo luận |  |  | CLO 1,2,3, 5,6,7
+7 | Hồi quy tuyến tính đa biến | Làm việc nhóm |  |  | CLO 1,2,3, 5,6,7
+7 | Hồi quy tuyến tính đa biến | Bài tập | 1 |  | CLO 1,2,3, 5,6,7
+7 | Hồi quy tuyến tính đa biến | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 5,6,7
+7 | Hồi quy tuyến tính đa biến | Tự học, tự NC KTĐG | 8 | [2]Chương2.2 | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Lí thuyết  | 3 | [2] Chương 4 | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Thảo luận |  |  | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Làm việc nhóm |  |  | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Bài tập | 1 |  | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 5,6,7
+8 | Hồi quy Logistic | Tự học, tự NC KTĐG | 8 | [2] Chương 4 | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Lí thuyết  | 3 | [2] Chương 5 | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Thảo luận | 1 |  | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Làm việc nhóm |  |  | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Bài tập |  |  | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | Tự học, tự NC | 8 | [2] Chương 5 | CLO 1,2,3, 5,6,7
+9 | Cây quyết định | KTĐG |  |  | CLO 1,2,3, 5,6,7
+10 | Cây quyết định(tiếp) | Lí thuyết  | 3 | [2] Chương 5 | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Thảo luận | 1 |  | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Làm việc nhóm |  |  | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Bài tập |  |  | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Thực hành/thí nghiệm |  |  | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Tự học, tự NC | 8 | [2] Chương 5 | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Thực hành/thí nghiệm |  |  | 
+CLO 4, 5, 6, 7
+10 | Cây quyết định(tiếp) | Tự học, tự NC | 8 |  | 
+CLO 4, 5, 6, 7
+11 | Tổng kết và mở rộng | Lí thuyết  | 0 |  | CLO 1,2,3, 7
+11 | Tổng kết và mở rộng | Thảo luận | 2 |  | CLO 1,2,3, 7
+11 | Tổng kết và mở rộng | Làm việc nhóm |  |  | CLO 1,2,3, 7
+11 | Tổng kết và mở rộng | Bài tập | 3 |  | CLO 1,2,3, 7
+11 | Tổng kết và mở rộng | Thực hành/thí nghiệm |  |  | CLO 1,2,3, 7
+11 | Tổng kết và mở rộng | Tự học, tự NC | 10 |  | CLO 1,2,3, 7
+TT | Tên dụng cụ, thiết bị | Số lượng | Ghi chú
+ | DỤNG CỤ CÁ NHÂN  | DỤNG CỤ CÁ NHÂN  | DỤNG CỤ CÁ NHÂN 
+1 | Máy tính xách tay |  | 01 chiếc/sinh viên
+ | THIẾT BỊ DÙNG CHUNG (cho 1 nhóm thực tập) (Nhà trường) | THIẾT BỊ DÙNG CHUNG (cho 1 nhóm thực tập) (Nhà trường) | THIẾT BỊ DÙNG CHUNG (cho 1 nhóm thực tập) (Nhà trường)
+1 | Phòng học | 01 | 
+2 | Máy chiếu | 01 | 
+3 | Màn chiếu | 01 | 
+Loại giờ học | Phương pháp, hình thức tổ chức DH | Mục đích sử dụng | CĐR của học phần
+LT | Thuyết trình, hỏi đáp, thảo luận | Truyền đại kiến thức tới người học | 
+TH | Thuyết trình, làm mẫu, thảo luận | Củng cố kiến thức và kỹ năng của người học | 
+TL | Thuyết trình, thảo luận nhóm, trình bày slide | Củng cố kiến thức và kỹ năng của người học | 
+Thành phần đánh giá | Thành phần đánh giá | Trọng số (%) | Chuẩn đầu ra của học phần
+Đánh giá quá trình | Kiểm tra giữa kì | 50 % | CLO2; CLO3; CLO4; CLO5; CLO6
+Bảo vệ bài tập lớn | Bảo vệ bài tập lớn | 50 % | CLO2; CLO3; CLO4; CLO5; CLO6
+
+Tiêu chí | 
+Tỷ lệ | Mức chất lượng | Mức chất lượng | Mức chất lượng | Mức chất lượng | Mức chất lượng
+
+Tiêu chí | 
+Tỷ lệ | Tốt | Khá | Trung bình | Không đạt yêu cầu | Điểm
+
+Tiêu chí | 
+Tỷ lệ | Từ 8 - 10 | Từ 7 - dưới 8 | Từ 5 - dưới 7 | Dưới 5 | 
+Khả năng hoàn thành yêu cầu bài kiểm tra | 30 | Đủ số bài và trong thời gian cho phép  | Đủ số bài và trong thời gian cho phép, sản phẩm đạt chất lượng khá | Đủ số bài và trong thời gian cho phép, sản phẩm đạt chất lượng trung bình | Không đủ số bài kiểm tra trong thời gian cho phép, sản phẩm
+do người khác thực hiện | 
+Sản phẩm | 70 | Sản phẩm đạt chất lượng tốt ( trên 80% yêu cầu kiến thức) | Sản phẩm đạt chất lượng khá (trên 70% và dưới 80% yêu cầu kiến thức) | Sản phẩm đạt chất lượng trung bình (trên 50% và dưới 70% yêu cầu kiến thức) | Sản phẩm chưa đạt (hoàn thành dưới <50 yêu cầu bài kiểm tra) | 
+Tiêu chí | 
+Tỷ lệ
+ | Mức chất lượng | Mức chất lượng | Mức chất lượng | Mức chất lượng | Mức chất lượng
+Tiêu chí | 
+Tỷ lệ
+ | Tốt | Khá | Trung bình | Không đạt yêu cầu | Điểm
+Tiêu chí | 
+Tỷ lệ
+ | Từ 8 - 10 | Từ 7 - dưới 8 | Từ 5 - dưới 7 | Dưới 5 | 
+Khả năng trả lời câu hỏi | 100 | Đúng từ 80% câu hỏi yêu cầu trở nên | Đúng từ 70% đến 80% câu hỏi yêu cầu | Đúng từ 50% đến 70% câu hỏi yêu cầu | Đúng dưới 50% câu hỏi yêu cầu trở xuống | 
+TRƯỞNG KHOA | TRƯỞNG BỘ MÔN | GIẢNG VIÊN
+(Kí, ghi rõ họ tên)
+
+
+
+Nguyễn Văn Hậu | (Kí, ghi rõ họ tên)
+
+
+
+Phạm Minh Chuẩn | (Kí, ghi rõ họ tên)
+
+
+
+Nguyễn Văn Hậu

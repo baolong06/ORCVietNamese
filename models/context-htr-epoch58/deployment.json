@@ -1,0 +1,8 @@
+{
+  "model": "context_htr_v1",
+  "selected_epoch": 58,
+  "checkpoint_sha256": "8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b",
+  "source_run": "E:\\AI_thucchien\\Baitaplon\\ocr-context-from-scratch-20261105\\run-01",
+  "decoder": "greedy CTC",
+  "llm_in_ocr": false
+}

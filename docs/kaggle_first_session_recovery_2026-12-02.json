@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-02",
+  "scope": "First incomplete cloud checkpoint session, no final-test metrics",
+  "cause_of_pause": "Kaggle wrapped output in _output_.zip; manager filter omitted archive",
+  "wrapper_bytes": 2304802887,
+  "state_archive_bytes": 177948792,
+  "models": {
+    "context_htr_v1": {
+      "word_epochs": 5,
+      "joint_epochs": 4,
+      "latest_validation": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.17144174405585194,
+          "wer": 0.4202612226978378,
+          "exact_match": 0.5900559762923938,
+          "character_errors": 5206,
+          "word_errors": 3829,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.08776722387910077,
+          "wer": 0.2752650941354685,
+          "exact_match": 0.07142857142857142,
+          "character_errors": 3502,
+          "word_errors": 2544,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.15329114530897933,
+          "wer": 0.3681894383906119,
+          "exact_match": 0.0,
+          "character_errors": 6395,
+          "word_errors": 3514,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "best_epoch": 4,
+      "latest_epoch_seconds": 722.9921215019995
+    },
+    "crnn_lstm_v1": {
+      "word_epochs": 5,
+      "joint_epochs": 5,
+      "latest_validation": {
+        "word": {
+          "samples": 9111,
+          "cer": 0.24211288941579398,
+          "wer": 0.5547140818790474,
+          "exact_match": 0.45242015146526177,
+          "character_errors": 7352,
+          "word_errors": 5054,
+          "decoder": "greedy CTC; no language model"
+        },
+        "line": {
+          "samples": 574,
+          "cer": 0.11465878048169219,
+          "wer": 0.3524128976412032,
+          "exact_match": 0.017421602787456445,
+          "character_errors": 4575,
+          "word_errors": 3257,
+          "decoder": "greedy CTC; no language model"
+        },
+        "paragraph": {
+          "samples": 93,
+          "cer": 0.19324991610336065,
+          "wer": 0.4798826487845767,
+          "exact_match": 0.0,
+          "character_errors": 8062,
+          "word_errors": 4580,
+          "decoder": "greedy CTC; no language model"
+        }
+      },
+      "best_epoch": 5,
+      "latest_epoch_seconds": 619.9449307159994
+    }
+  },
+  "recovery_verified": true,
+  "teacher_cache_complete": true,
+  "teacher_documents": 185,
+  "updated_unix": 1796207280.278295,
+  "continuation_version": 4,
+  "continuation_submitted": true,
+  "continuation_state": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nbolong0916/ocr-six-parallel-t4 has status \"KernelWorkerStatus.QUEUED\"",
+  "checkpoint_uploaded": true
+}

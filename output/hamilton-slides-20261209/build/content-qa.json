@@ -1,0 +1,17 @@
+{
+  "slides": 27,
+  "valid_found_algorithm_cases": 232,
+  "all_found_paths_checked": true,
+  "closed_tour_checked": true,
+  "displayed_8x8_order_matches_result": true,
+  "speaker_notes_parts": 27,
+  "all_notes_have_sources": true,
+  "editable_native_chart": true,
+  "editable_native_tables": 7,
+  "embedded_chart_values_match_actual_results": true,
+  "sha256": "224b684eaf4ebc195d53b11141c92c923d8564a031cbe1facd0ba2b01ee90b0b",
+  "native_powerpoint_rendered_slides": 27,
+  "all_final_slides_visually_reviewed": true,
+  "final_pages_identical_to_reviewed_pages": 27,
+  "native_text_height_overflow": 0
+}

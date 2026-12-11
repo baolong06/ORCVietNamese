@@ -1,0 +1,108 @@
+{
+  "comparison": {
+    "models": [
+      {
+        "key": "HTR cải tiến",
+        "model_type": "context_htr_v1",
+        "status": "completed",
+        "ready": true,
+        "parameters": 3615668,
+        "validation": {
+          "samples": 574,
+          "cer": 0.04774316433172101,
+          "wer": 0.15526942220298637,
+          "exact_match": 0.17421602787456447,
+          "character_errors": 1905,
+          "word_errors": 1435,
+          "decoder": "greedy CTC; no language model"
+        },
+        "test": {
+          "samples": 201,
+          "cer": 0.07647687375973133,
+          "wer": 0.2215568862275449,
+          "exact_match": 0.15920398009950248,
+          "character_errors": 1002,
+          "word_errors": 666,
+          "decoder": "greedy CTC; no language model"
+        },
+        "selected_epoch": 58,
+        "word_epochs": 5,
+        "line_epochs": 60
+      },
+      {
+        "key": "CNN–BiLSTM–CTC",
+        "model_type": "crnn_lstm_v1",
+        "status": "training",
+        "ready": false,
+        "stage": "word",
+        "epoch": 1,
+        "step": 800,
+        "steps": 5226,
+        "parameters": 1602356,
+        "validation": null,
+        "test": null,
+        "selected_epoch": null,
+        "word_epochs": null,
+        "line_epochs": null
+      },
+      {
+        "key": "CNN–BiGRU–CTC",
+        "model_type": "crnn_gru_v1",
+        "status": "queued",
+        "ready": false,
+        "stage": null,
+        "epoch": null,
+        "step": null,
+        "steps": null,
+        "parameters": null,
+        "validation": null,
+        "test": null,
+        "selected_epoch": null,
+        "word_epochs": null,
+        "line_epochs": null
+      },
+      {
+        "key": "CNN–TCN–CTC",
+        "model_type": "cnn_tcn_v1",
+        "status": "queued",
+        "ready": false,
+        "stage": null,
+        "epoch": null,
+        "step": null,
+        "steps": null,
+        "parameters": null,
+        "validation": null,
+        "test": null,
+        "selected_epoch": null,
+        "word_epochs": null,
+        "line_epochs": null
+      },
+      {
+        "key": "CNN–Transformer–CTC",
+        "model_type": "cnn_transformer_v1",
+        "status": "queued",
+        "ready": false,
+        "stage": null,
+        "epoch": null,
+        "step": null,
+        "steps": null,
+        "parameters": null,
+        "validation": null,
+        "test": null,
+        "selected_epoch": null,
+        "word_epochs": null,
+        "line_epochs": null
+      }
+    ],
+    "decoder": "greedy CTC",
+    "llm": false,
+    "language_model": false,
+    "test_note": "Tập test lịch sử 201 dòng, không phải tập độc lập mới.",
+    "suite_status": "training"
+  },
+  "raw_web_check": {
+    "ok": true,
+    "text": "khắc phục trình trạng quan liêu, cửa quyền, hách dịch.",
+    "llm_status": "disabled"
+  }
+}

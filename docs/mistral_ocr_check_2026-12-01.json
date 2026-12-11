@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Mistral text-only integration check; not an accuracy benchmark",
+  "original_ocr": [
+    "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+  ],
+  "outbound_requests": [
+    {
+      "endpoint": "https://api.mistral.ai/v1/chat/completions",
+      "text_messages": 2,
+      "image_blocks": 0,
+      "attachments": 0,
+      "response_format": {
+        "type": "json_object"
+      },
+      "http_status": 402
+    }
+  ],
+  "llm": {
+    "status": "error",
+    "text": null,
+    "model": "mistral-small-latest",
+    "elapsed": 3.188,
+    "message": "API LLM trả HTTP 402; bản OCR vẫn được giữ.",
+    "changes": [],
+    "uncertain_spans": [],
+    "input_mode": "text_only",
+    "images_sent": false,
+    "semantic_retrieval": [
+      {
+        "line_id": "line-1",
+        "status": "no_match",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dimensions": 384,
+        "context_count": 0,
+        "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+      }
+    ],
+    "visual_candidate_count": 4,
+    "semantic_candidate_count": 5
+  },
+  "diagnostic_request": {
+    "http_status": 402,
+    "model": "mistral-small-latest",
+    "response": {
+      "object": "error",
+      "message": "You need a subscription to access this API.",
+      "type": "billing_no_api_budget_configured",
+      "param": null,
+      "code": "2314",
+      "raw_status_code": 402
+    }
+  },
+  "backend_health": {
+    "ok": true,
+    "models": [
+      "HTR cải tiến"
+    ],
+    "spa_mounted": true,
+    "llm": {
+      "configured": true,
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "input_mode": "text_only",
+      "images_sent": false
+    },
+    "ocr": {
+      "model": "HTR cải tiến",
+      "epoch": 58,
+      "configured": true,
+      "checkpoint_sha256": "8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b"
+    },
+    "semantic_retrieval": {
+      "enabled": true,
+      "configured": true,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "dimensions": 384,
+      "contexts": 5102,
+      "split": "train"
+    }
+  },
+  "web_api_check": {
+    "ok": true,
+    "ocr_text": [
+      "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+    ],
+    "ocr_elapsed": 12.082341100031044,
+    "llm_status": "error",
+    "llm_message": "API LLM chưa có gói thanh toán hoặc ngân sách API (HTTP 402); bản OCR vẫn được giữ.",
+    "model": "mistral-small-latest",
+    "input_mode": "text_only",
+    "images_sent": false
+  }
+}

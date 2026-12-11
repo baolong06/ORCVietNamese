@@ -1,0 +1,33 @@
+{
+  "conversion": "chart_data_snapshot",
+  "converted_chart_count": 1,
+  "converted_charts": [
+    {
+      "chart_part": "ppt/slides/charts/chart1.xml",
+      "owner_slide": 18,
+      "point_count": 9,
+      "series_count": 3,
+      "source_note": "Th\u1ef1c nghi\u1ec7m ng\u00e0y 09/12/2026, experiment/results.json. T\u1ef7 l\u1ec7 found tr\u00ean m\u1ecdi \u00f4 xu\u1ea5t ph\u00e1t: 25, 36, 64. Ba thu\u1eadt to\u00e1n, gi\u1edbi h\u1ea1n DFS 20000 n\u00fat. T\u1ef7 l\u1ec7 l\u00e0m tr\u00f2n 12 ch\u1eef s\u1ed1 th\u1eadp ph\u00e2n \u0111\u1ec3 t\u01b0\u01a1ng th\u00edch Excel, nh\u00e3n hi\u1ec3n th\u1ecb ph\u1ea7n tr\u0103m nguy\u00ean.",
+      "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+    }
+  ],
+  "detected_chart_owner_slides": [
+    18
+  ],
+  "experimental": true,
+  "input_sha256": "062909db6a10dafd16a83e5b179e9e93da53b3647c9abb7da74718bb02189c7a",
+  "new_formulas_describe_snapshot_only": true,
+  "output_bytes": 1445462,
+  "output_sha256": "e628d6a9641b353ac40486f7508ccf64eb1b5bd555d5c7f711ebde543c6dd090",
+  "portable_chart_validation_passed": true,
+  "portable_validated_owner_slides": [
+    18
+  ],
+  "preserved_existing_workbook_chart_count": 0,
+  "preserved_existing_workbook_charts": [],
+  "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+  "source_formula_required_slides": [],
+  "source_formulas_preserved": false,
+  "source_workbook_preserved": false,
+  "source_workbook_required_slides": []
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "slide": 2,
+    "title": "Hamilton và mô hình mã đi tuần",
+    "subtitle": "Mỗi ô là một đỉnh, mỗi nước mã hợp lệ là một cạnh",
+    "section": "CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 3,
+    "title": "Dữ liệu và bài toán ứng dụng",
+    "subtitle": "Tự sinh các bàn cờ và thử mọi ô xuất phát, không cần dữ liệu huấn luyện",
+    "section": "DỮ LIỆU VÀ BÀI TOÁN"
+  },
+  {
+    "slide": 4,
+    "title": "So sánh ba chiến lược tìm kiếm",
+    "subtitle": "Warnsdorff ưu tiên ô có ít nước đi tiếp tới các ô chưa thăm",
+    "section": "THUẬT TOÁN"
+  },
+  {
+    "slide": 5,
+    "title": "Cài đặt và kiểm tra lời giải",
+    "subtitle": "Python thuần với danh sách kề, mảng visited và ngăn xếp đệ quy",
+    "section": "CÀI ĐẶT"
+  },
+  {
+    "slide": 6,
+    "title": "Kết quả thực nghiệm trên bàn 8×8",
+    "subtitle": "Thử đủ 64 ô xuất phát, tour mở, giới hạn DFS 20.000 nút mỗi ca",
+    "section": "KẾT QUẢ"
+  },
+  {
+    "slide": 7,
+    "title": "Đánh giá và chuyển sang phần học máy",
+    "subtitle": "Tìm kiếm giải bài toán bằng luật và không gian trạng thái được mô tả rõ",
+    "section": "ĐÁNH GIÁ"
+  }
+]

@@ -16,8 +16,46 @@ __pycache__/
 venv/
 env/
 .env
+.env.*
+!.env.example
+.venv/
 
 # Temporary generation scripts
 update_ipynb.py
 update_ngrok.py
 temp_infer/
+
+# Local corpora, cloned OCR engine and training artifacts
+/dataset/*
+!/dataset/README.md
+!/dataset/manifest.json
+!/dataset/archives/
+/dataset/archives/*
+!/dataset/archives/*.zip
+/runs/
+/models/*
+!/models/context-htr-epoch58/
+/models/context-htr-epoch58/*
+!/models/context-htr-epoch58/best.pdparams
+!/models/context-htr-epoch58/provenance.json
+!/models/context-htr-epoch58/deployment.json
+!/models/context-htr-epoch58/README.md
+!/models/ocr-semantic-retrieval/
+/models/ocr-semantic-retrieval/*
+!/models/ocr-semantic-retrieval/README.md
+!/models/ocr-semantic-retrieval/index.json
+!/models/ocr-semantic-retrieval/vectors.npy
+!/models/ocr-semantic-retrieval/encoder/
+/models/ocr-semantic-retrieval/encoder/*
+!/models/ocr-semantic-retrieval/encoder/model.onnx
+!/models/ocr-semantic-retrieval/encoder/tokenizer.json
+!/models/ocr-semantic-retrieval/encoder/model.json
+!/models/ocr-semantic-retrieval/encoder/LICENSE.txt
+!/models/ocr-semantic-retrieval/encoder/MODEL_CARD.md
+!/models/ocr-ngram/
+/models/ocr-ngram/*
+!/models/ocr-ngram/language_model.json
+!/models/ocr-ngram/README.md
+/PaddleOCR/
+*.pdparams.pending
+*.pdopt.pending

@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-07",
+  "purpose": "One text-only API integration smoke check, not an accuracy benchmark",
+  "source": "embedding-user-sample-20261106.json",
+  "original_ocr": [
+    "khắc phục trình trạng quan liêu, cửa quyền, hách dịch."
+  ],
+  "ocr_candidates": [
+    [
+      {
+        "text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+        "ctc_log_probability": -1.232,
+        "source": "visual_ctc_beam"
+      },
+      {
+        "text": "khắc phục trình trạng quan liêu, cửa quyền, hách dịch.",
+        "ctc_log_probability": -1.5741,
+        "source": "visual_ctc_beam"
+      },
+      {
+        "text": "khắc phục trnh trạng quan liêu, cửa quyền, hách dịch.",
+        "ctc_log_probability": -1.9278,
+        "source": "visual_ctc_beam"
+      },
+      {
+        "text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch",
+        "ctc_log_probability": -2.4852,
+        "source": "visual_ctc_beam"
+      },
+      {
+        "text": "khắc phục trình trạng quan liêu, cửa quyền, hách dịch",
+        "ctc_log_probability": -2.8273,
+        "source": "visual_ctc_beam"
+      }
+    ]
+  ],
+  "outbound_requests": [
+    {
+      "input_mode": "text_only",
+      "image_blocks": 0,
+      "attachments": 0,
+      "text_blocks": 2
+    }
+  ],
+  "llm": {
+    "status": "applied",
+    "text": "khắc phục tình trạng quan liêu, cửa quyền, hách dịch.",
+    "model": "gpt-6.1-sol",
+    "elapsed": 4.625,
+    "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+    "changes": [
+      {
+        "before": "trình",
+        "after": "tình"
+      }
+    ],
+    "uncertain_spans": [],
+    "input_mode": "text_only",
+    "images_sent": false,
+    "semantic_retrieval": [
+      {
+        "line_id": "line-1",
+        "status": "no_match",
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dimensions": 384,
+        "context_count": 0,
+        "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+      }
+    ],
+    "visual_candidate_count": 4,
+    "semantic_candidate_count": 5,
+    "selections": [
+      {
+        "line_id": "line-1",
+        "candidate_id": "line-1-c1"
+      }
+    ]
+  }
+}

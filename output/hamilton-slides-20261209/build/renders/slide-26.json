@@ -1,0 +1,15 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/le9vwd","index":25,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/ni14zixk","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"TỔNG KẾT","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/ojal8ne5","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Kết luận","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/pkjm1sfq","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Đồ thị cung cấp mô hình, heuristic định hướng và quay lui phục hồi lựa chọn","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/et832dg3","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: tổng hợp lý thuyết và thực nghiệm của nhóm","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/fuhkvixo","kind":"textbox","name":"Text","position":{"left":82,"top":232,"width":77,"height":56},"text":"01","style":{"fontSize":40,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/0fql4ny9","kind":"textbox","name":"Text","position":{"left":188,"top":236,"width":982,"height":68},"text":"Mã đi tuần là tìm đường đi Hamilton trên đồ thị nước mã.","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/1gz2xsfe","kind":"textbox","name":"Text","position":{"left":82,"top":323,"width":77,"height":56},"text":"02","style":{"fontSize":40,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/qp83ytgr","kind":"textbox","name":"Text","position":{"left":188,"top":327,"width":982,"height":68},"text":"Tour mở và tour kín có điều kiện đích khác nhau.","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/rqhkryxc","kind":"textbox","name":"Text","position":{"left":82,"top":414,"width":77,"height":56},"text":"03","style":{"fontSize":40,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/jih87ipk","kind":"textbox","name":"Text","position":{"left":188,"top":418,"width":982,"height":68},"text":"Trên 8×8, Warnsdorff có quay lui đạt 64/64 ô xuất phát.","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ih87ed8z","kind":"textbox","name":"Text","position":{"left":82,"top":505,"width":77,"height":56},"text":"04","style":{"fontSize":40,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/5kzq9s7q","kind":"textbox","name":"Text","position":{"left":188,"top":509,"width":982,"height":68},"text":"Hết ngân sách tìm kiếm chưa đủ để kết luận không có lời giải.","style":{"fontSize":30.67,"color":"#142644"},"geometry":"rect","lineWidth":0}
+]}

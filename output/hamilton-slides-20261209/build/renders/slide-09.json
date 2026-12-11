@@ -1,0 +1,20 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/573rj2","index":8,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/9wnetwzi","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"MÔ TẢ BỘ DỮ LIỆU","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/mtwfihg7","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Bộ dữ liệu là các ca bàn cờ tự sinh","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/nu5wrmhs","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Không cần ảnh gán nhãn hay dữ liệu huấn luyện cho bài toán tìm kiếm này","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/0rexgry1","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: bộ ca kiểm thử và chương trình tự xây dựng","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/1snepwzm","kind":"shape","name":"Metric header","position":{"left":80,"top":246,"width":350,"height":60},"geometry":"roundRect","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/e5wfehgv","kind":"textbox","name":"Panel heading","position":{"left":103,"top":264,"width":305,"height":31},"text":"DỮ LIỆU","style":{"fontSize":22.67,"color":"#FFFFFF","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/zq5wnmhg","kind":"textbox","name":"Text","position":{"left":104,"top":331,"width":330,"height":95},"text":"125","style":{"fontSize":72,"color":"#142644","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/knyxsby5","kind":"textbox","name":"Text","position":{"left":102,"top":436,"width":310,"height":75},"text":"ô xuất phát khác nhau","style":{"fontSize":29.33,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/5ory1gzq","kind":"shape","name":"Metric header","position":{"left":480,"top":246,"width":350,"height":60},"geometry":"roundRect","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/5kbmx0bq","kind":"textbox","name":"Panel heading","position":{"left":503,"top":264,"width":305,"height":31},"text":"PHƯƠNG PHÁP","style":{"fontSize":22.67,"color":"#FFFFFF","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/4j2lova5","kind":"textbox","name":"Text","position":{"left":504,"top":331,"width":330,"height":95},"text":"3","style":{"fontSize":72,"color":"#142644","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/3it4vqtk","kind":"textbox","name":"Text","position":{"left":502,"top":436,"width":310,"height":75},"text":"thuật toán so sánh","style":{"fontSize":29.33,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ixk3mlsz","kind":"shape","name":"Metric header","position":{"left":880,"top":246,"width":350,"height":60},"geometry":"roundRect","fillColor":"#1764DC","lineWidth":0},
+{"id":"sh/hwb2tgbe","kind":"textbox","name":"Panel heading","position":{"left":903,"top":264,"width":305,"height":31},"text":"SỐ LẦN CHẠY","style":{"fontSize":22.67,"color":"#FFFFFF","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/gv2lkba9","kind":"textbox","name":"Text","position":{"left":904,"top":331,"width":330,"height":95},"text":"1.125","style":{"fontSize":72,"color":"#142644","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/vu9kr6to","kind":"textbox","name":"Text","position":{"left":902,"top":436,"width":310,"height":75},"text":"lượt chạy, mỗi ca lặp 3 lần","style":{"fontSize":29.33,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ut03i1s3","kind":"textbox","name":"Text","position":{"left":90,"top":559,"width":1100,"height":52},"text":"Bàn 5×5, 6×6 và 8×8, lần lượt thử mọi ô xuất phát","style":{"fontSize":30.67,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0}
+]}

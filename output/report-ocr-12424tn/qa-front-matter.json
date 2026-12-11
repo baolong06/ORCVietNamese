@@ -1,0 +1,25 @@
+{
+  "final_docx": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh_can_deu.docx",
+  "final_sha256": "487fc16b2a89da430bbc7f00129de38d31f489b7591f00b8de2cfc14ea35f778",
+  "pages": 34,
+  "dotted_lines": 15,
+  "leader_width_twips": 8788,
+  "signature_alignment": "left",
+  "justified_prose": {
+    "NHẬN XÉT": 1,
+    "LỜI CAM ĐOAN": 3,
+    "LỜI CẢM ƠN": 4,
+    "TÓM TẮT ĐỀ TÀI": 3
+  },
+  "tables_unchanged": true,
+  "all_prose_text_unchanged": true,
+  "all_media_unchanged": true,
+  "visually_reviewed_pages": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "other_pages_pixel_identical_to_previously_reviewed_report": 32,
+  "saved_as_new_copy_due_to_open_original": true
+}

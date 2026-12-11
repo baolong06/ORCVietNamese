@@ -1,0 +1,450 @@
+{
+  "entries": [
+    [
+      "MỞ ĐẦU",
+      12,
+      true
+    ],
+    [
+      "PHẦN 1: ĐỒ THỊ HAMILTON VÀ ỨNG DỤNG BÀI TOÁN MÃ ĐI TUẦN",
+      13,
+      true
+    ],
+    [
+      "CHƯƠNG 1: BÀI TOÁN, CƠ SỞ LÝ THUYẾT VÀ HƯỚNG GIẢI QUYẾT",
+      13,
+      true
+    ],
+    [
+      "1.1. Yêu cầu của bài toán mã đi tuần",
+      13,
+      true
+    ],
+    [
+      "1.2. Biểu diễn bàn cờ bằng đồ thị",
+      14,
+      true
+    ],
+    [
+      "1.3. Điều kiện cần và những trường hợp không có lời giải",
+      14,
+      true
+    ],
+    [
+      "1.4. Tìm kiếm theo chiều sâu và quay lui",
+      15,
+      true
+    ],
+    [
+      "1.5. Quy tắc Warnsdorff và cách xét thêm một bước của Pohl",
+      16,
+      true
+    ],
+    [
+      "1.6. Hướng giải được chọn trong chương trình",
+      17,
+      true
+    ],
+    [
+      "CHƯƠNG 2: DỮ LIỆU THỬ NGHIỆM VÀ LUỒNG HOẠT ĐỘNG CỦA CHƯƠNG TRÌNH",
+      18,
+      true
+    ],
+    [
+      "2.1. Các trường hợp đầu vào",
+      18,
+      true
+    ],
+    [
+      "2.2. Biểu diễn bàn cờ, trạng thái và kết quả",
+      18,
+      true
+    ],
+    [
+      "2.3. Luồng từ bàn cờ đến hành trình",
+      19,
+      true
+    ],
+    [
+      "2.4. Giả mã quay lui kết hợp Warnsdorff",
+      20,
+      true
+    ],
+    [
+      "2.5. Ví dụ hành trình và kiểm tra tính đúng",
+      21,
+      true
+    ],
+    [
+      "2.6. Cách đo thời gian và lượng tìm kiếm",
+      22,
+      true
+    ],
+    [
+      "CHƯƠNG 3: KẾT QUẢ NGHIÊN CỨU, THỰC NGHIỆM VÀ ĐÁNH GIÁ BÀI TOÁN MÃ ĐI TUẦN",
+      23,
+      true
+    ],
+    [
+      "3.1. Thiết lập trong nghiên cứu của Pohl",
+      23,
+      true
+    ],
+    [
+      "3.2. Kết quả chương trình của nhóm trên ba kích thước bàn cờ",
+      23,
+      true
+    ],
+    [
+      "3.3. Phân tích riêng bàn cờ 8×8",
+      25,
+      true
+    ],
+    [
+      "3.4. Đối chiếu với bài báo và giới hạn của phép so sánh",
+      25,
+      true
+    ],
+    [
+      "3.5. Ứng dụng và kết luận phần một",
+      26,
+      true
+    ],
+    [
+      "PHẦN 2: ỨNG DỤNG THUẬT TOÁN HỌC MÁY OCR NHẬN DẠNG CHỮ VIẾT TAY TIẾNG VIỆT",
+      27,
+      true
+    ],
+    [
+      "CHƯƠNG 4: BÀI TOÁN NHẬN DẠNG VÀ BỘ DỮ LIỆU SỬ DỤNG",
+      27,
+      true
+    ],
+    [
+      "4.1. Vấn đề cần giải quyết và phạm vi ứng dụng",
+      27,
+      true
+    ],
+    [
+      "4.2. Vì sao chữ viết tay tiếng Việt dễ bị nhận sai?",
+      27,
+      true
+    ],
+    [
+      "4.3. Giải pháp tạo dữ liệu trong nghiên cứu UIT-HWDB",
+      28,
+      true
+    ],
+    [
+      "4.4. Các mức ảnh và số lượng dữ liệu",
+      29,
+      true
+    ],
+    [
+      "4.5. Chia theo nhóm nguồn và hạn chế trùng nội dung",
+      30,
+      true
+    ],
+    [
+      "4.6. Chuẩn hóa ảnh và nhãn trước khi học",
+      31,
+      true
+    ],
+    [
+      "CHƯƠNG 5: THUẬT TOÁN VÀ LUỒNG HOẠT ĐỘNG CỦA HỆ THỐNG OCR",
+      32,
+      true
+    ],
+    [
+      "5.1. Luồng tổng quát từ ảnh đến văn bản",
+      32,
+      true
+    ],
+    [
+      "5.2. CNN học và rút ra đặc điểm nét chữ",
+      33,
+      true
+    ],
+    [
+      "5.3. BiLSTM và BiGRU kết hợp thông tin theo chuỗi",
+      33,
+      true
+    ],
+    [
+      "5.4. CTC học căn chỉnh và giải mã chuỗi ký tự",
+      34,
+      true
+    ],
+    [
+      "5.5. TCN, ContextHTR và mục tiêu ngữ cảnh của ConvText",
+      35,
+      true
+    ],
+    [
+      "5.6. Nhận dạng đoạn văn theo thứ tự dòng",
+      36,
+      true
+    ],
+    [
+      "5.7. Ảnh có độ rộng khác nhau và ảnh hưởng của phần đệm",
+      37,
+      true
+    ],
+    [
+      "5.8. Lịch huấn luyện và cách chọn trọng số",
+      38,
+      true
+    ],
+    [
+      "5.9. Luồng sử dụng trên ứng dụng demo",
+      39,
+      true
+    ],
+    [
+      "CHƯƠNG 6: KẾT QUẢ NGHIÊN CỨU UIT-HWDB VÀ ĐÁNH GIÁ CÁC MÔ HÌNH CỦA NHÓM",
+      40,
+      true
+    ],
+    [
+      "6.1. Kết quả được công bố trong bài báo UIT-HWDB",
+      40,
+      true
+    ],
+    [
+      "6.2. Thước đo CER, WER và tỷ lệ khớp hoàn toàn",
+      41,
+      true
+    ],
+    [
+      "6.3. Năm thực nghiệm đã hoàn tất và trọng số được chọn",
+      41,
+      true
+    ],
+    [
+      "6.4. Kết quả trên cùng tập kiểm tra",
+      43,
+      true
+    ],
+    [
+      "6.5. Đối chiếu TCN với ConvText và lợi ích của ngữ cảnh",
+      45,
+      true
+    ],
+    [
+      "6.6. Phân tích ví dụ đúng và lỗi dấu",
+      46,
+      true
+    ],
+    [
+      "6.7. So sánh với bài báo và giới hạn của kết quả",
+      46,
+      true
+    ],
+    [
+      "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      48,
+      true
+    ],
+    [
+      "PHỤ LỤC: THÔNG TIN ĐỐI CHIẾU THỰC NGHIỆM",
+      49,
+      true
+    ],
+    [
+      "A. Chạy lại bài toán mã đi tuần",
+      49,
+      true
+    ],
+    [
+      "B. Trọng số OCR và nguồn số liệu",
+      49,
+      true
+    ],
+    [
+      "C. Phạm vi của các hình và bảng",
+      50,
+      true
+    ],
+    [
+      "TÀI LIỆU THAM KHẢO",
+      51,
+      true
+    ],
+    [
+      "Bảng 0.1: Thông tin sinh viên thực hiện",
+      5,
+      true
+    ],
+    [
+      "Bảng 1.1: Hai dạng yêu cầu của bài toán mã đi tuần. Nguồn: tổng hợp từ [10], [11]",
+      14,
+      true
+    ],
+    [
+      "Bảng 2.1: Các cấu hình trong bộ thử nghiệm của nhóm. Nguồn: kết quả chương trình [13]",
+      18,
+      true
+    ],
+    [
+      "Bảng 2.2: Thông tin chương trình lưu khi tìm kiếm. Nguồn: mã nguồn nhóm [13]",
+      19,
+      true
+    ],
+    [
+      "Bảng 3.1: Tóm tắt kết quả của Pohl. Nguồn: [10]",
+      23,
+      true
+    ],
+    [
+      "Bảng 3.2: Số trường hợp theo trạng thái dừng. Nguồn: chương trình nhóm [13]",
+      24,
+      true
+    ],
+    [
+      "Bảng 3.3: Kết quả hành trình mở trên bàn 8×8. Nguồn: [13], thời gian chỉ tính hàm giải",
+      25,
+      true
+    ],
+    [
+      "Bảng 4.1: Số lượng ảnh trong cách chia dữ liệu của nhóm. Nguồn: [14]",
+      30,
+      true
+    ],
+    [
+      "Bảng 5.1: Kích thước dữ liệu của ảnh mẫu qua CNN. Nguồn: cấu trúc mạng và lần chạy minh họa [14]",
+      33,
+      true
+    ],
+    [
+      "Bảng 5.2: Năm kiến trúc được đối chiếu trong báo cáo. Nguồn: cấu hình và số tham số trong [14]",
+      36,
+      true
+    ],
+    [
+      "Bảng 6.1: Kết quả gốc của các mô hình trên UIT-HWDB (%). Nguồn: Bảng IV, [1]",
+      40,
+      true
+    ],
+    [
+      "Bảng 6.2: Quá trình học hoàn tất và lựa chọn trọng số. Nguồn: [14]",
+      42,
+      true
+    ],
+    [
+      "Bảng 6.3: CER của năm mô hình trên tập kiểm tra (%). Nguồn: [14]",
+      43,
+      true
+    ],
+    [
+      "Bảng 6.4: WER trên tập kiểm tra (%). Nguồn: [14]",
+      44,
+      true
+    ],
+    [
+      "Bảng 6.5: Tỷ lệ ảnh được nhận dạng đúng hoàn toàn (%). Nguồn: [14]",
+      44,
+      true
+    ],
+    [
+      "Bảng A.1: Định danh trọng số dùng cho bảng kết quả OCR. Nguồn: [14]",
+      49,
+      true
+    ],
+    [
+      "Hình 1.1: Các nước đi hợp lệ của quân mã ở một ô trong bàn 8×8. Nguồn: nhóm minh họa theo luật di chuyển.",
+      13,
+      true
+    ],
+    [
+      "Hình 1.2: Bàn 3×3 và đồ thị tương ứng với đỉnh giữa cô lập. Nguồn: nhóm dựng từ danh sách cạnh; đối chiếu [10].",
+      15,
+      true
+    ],
+    [
+      "Hình 1.3: Ví dụ hai ô cùng bậc và cách xét thêm một bước. Nguồn: nhóm tính trên bàn 8×8 theo mô tả ở [10].",
+      17,
+      true
+    ],
+    [
+      "Hình 2.1: Luồng tìm kiếm có thứ tự và quay lui. Nguồn: nhóm xây dựng từ chương trình [13].",
+      20,
+      true
+    ],
+    [
+      "Hình 2.2: Hành trình kín tìm được từ ô 0 trên bàn 8×8. Nguồn: thử nghiệm bổ sung của nhóm [13].",
+      21,
+      true
+    ],
+    [
+      "Hình 3.1: Tỷ lệ tìm được hành trình trong giới hạn của từng cách giải. Nguồn: nhóm tổng hợp từ [13].",
+      24,
+      true
+    ],
+    [
+      "Hình 4.1: Một dòng trong tập kiểm tra có nét nối và dấu nhỏ. Nguồn: UIT-HWDB, ví dụ nhóm sử dụng trong đánh giá.",
+      28,
+      true
+    ],
+    [
+      "Hình 4.2: Quá trình tạo UIT-HWDB từ nét viết, cường độ ảnh và nhãn. Nguồn: nhóm vẽ lại theo mục IV của [1].",
+      29,
+      true
+    ],
+    [
+      "Hình 4.3: Tỷ lệ chia huấn luyện, kiểm định và kiểm tra ở ba mức ảnh. Nguồn: nhóm tổng hợp từ [14].",
+      30,
+      true
+    ],
+    [
+      "Hình 5.1: Ảnh dòng dùng để minh họa luồng nhận dạng. Nguồn: UIT-HWDB, mẫu kiểm tra trong [14].",
+      32,
+      true
+    ],
+    [
+      "Hình 5.2: Ảnh mẫu từ kích thước gốc đến chuỗi đặc trưng. Nguồn: nhóm ghi nhận trực tiếp từ CRNN–BiLSTM.",
+      32,
+      true
+    ],
+    [
+      "Hình 5.3: Ví dụ giải mã phần đầu câu thành từ “thành”. Nguồn: nhóm ghi nhận từ dự đoán của CRNN–BiLSTM; phép gộp theo [2].",
+      35,
+      true
+    ],
+    [
+      "Hình 5.4: Ảnh đoạn và các dải chữ tìm theo lượng mực. Nguồn: nhóm chạy thuật toán tách dải đang dùng trên một ảnh kiểm tra.",
+      37,
+      true
+    ],
+    [
+      "Hình 5.5: Hai giai đoạn học và vị trí sử dụng các tập dữ liệu. Nguồn: nhóm xây dựng theo cấu hình thực nghiệm [14].",
+      39,
+      true
+    ],
+    [
+      "Hình 6.1: CER trung bình kiểm định theo lượt học của năm mô hình. Nguồn: nhóm tổng hợp nhật ký huấn luyện [14].",
+      42,
+      true
+    ],
+    [
+      "Hình 6.2: CER trung bình trên tập kiểm tra của năm mô hình. Nguồn: nhóm tổng hợp từ [14].",
+      43,
+      true
+    ],
+    [
+      "Hình 6.3: So sánh CER riêng cho ảnh từ, dòng và đoạn. Nguồn: nhóm tổng hợp từ [14].",
+      45,
+      true
+    ],
+    [
+      "Hình 6.4: Một dòng được CRNN–BiLSTM đọc đúng hoàn toàn. Nguồn: mẫu kiểm tra và dự đoán trong [14].",
+      46,
+      true
+    ],
+    [
+      "Hình 6.5: Ví dụ dấu trong từ “bé” bị mô hình đọc thành “bế”. Nguồn: mẫu kiểm tra và dự đoán trong [14].",
+      46,
+      true
+    ]
+  ],
+  "unmatched": []
+}

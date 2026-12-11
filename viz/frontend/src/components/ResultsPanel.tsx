@@ -1,9 +1,8 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { AlertTriangle, ClipboardCopy, Cpu, FileText, Inbox, ScanText, Timer } from "lucide-react";
+import { AlertTriangle, ClipboardCopy, Cpu, Inbox, ScanText, Timer } from "lucide-react";
 import { useCallback, useState } from "react";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { cn, formatPercent, formatSeconds } from "@/lib/utils";
 import type { InferResponse } from "@/lib/gradio";
 
@@ -11,10 +10,10 @@ type Props = {
   status: "idle" | "loading" | "success" | "error";
   response: InferResponse | null;
   error: string | null;
-  showRaw: boolean;
 };
 
-export function ResultsPanel({ status, response, error, showRaw }: Props) {
+export function ResultsPanel({ status, response, error }: Props) {
+  const elapsed = response ? response.elapsed + (response.llm?.elapsed ?? 0) : 0;
   return (
     <Card>
       <CardHeader>
@@ -25,7 +24,7 @@ export function ResultsPanel({ status, response, error, showRaw }: Props) {
           </CardTitle>
           <CardDescription>
             {response?.model
-              ? <>Processed via <span className="font-medium text-ink">{response.model}</span> · {formatSeconds(response.elapsed)}</>
+              ? <>Processed via <span className="font-medium text-ink">{response.model}</span> · {formatSeconds(elapsed)}</>
               : "Results appear here after recognition."}
           </CardDescription>
         </div>
@@ -44,9 +43,9 @@ export function ResultsPanel({ status, response, error, showRaw }: Props) {
           <ErrorState key="error" message={error ?? "Unknown error."} />
         ) : status === "success" && response ? (
           response.results.length > 0 ? (
-            <SuccessResults key="ok" response={response} showRaw={showRaw} />
+            <SuccessResults key="ok" response={response} elapsed={elapsed} />
           ) : (
-            <EmptyResults key="empty" message="No text detected. Try enabling Adaptive thresholding." raw={showRaw ? response.raw : undefined} />
+            <EmptyResults key="empty" message="No text detected. Try enabling Adaptive thresholding." />
           )
         ) : (
           <IdleState key="idle" />
@@ -83,6 +82,7 @@ function SkeletonResults() {
       exit={{ opacity: 0 }}
       className="space-y-3"
     >
+      <p className="text-sm text-ink-muted" role="status">Đang nhận dạng…</p>
       {[0, 1].map((i) => (
         <div
           key={i}
@@ -113,7 +113,7 @@ function ErrorState({ message }: { message: string }) {
   );
 }
 
-function EmptyResults({ message, raw }: { message: string; raw?: string | undefined }) {
+function EmptyResults({ message }: { message: string }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 4 }}
@@ -124,12 +124,16 @@ function EmptyResults({ message, raw }: { message: string; raw?: string | undefi
       <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-4 text-sm text-amber-800">
         {message}
       </div>
-      {raw ? <RawLogs raw={raw} /> : null}
     </motion.div>
   );
 }
 
-function SuccessResults({ response, showRaw }: { response: InferResponse; showRaw: boolean }) {
+function SuccessResults({ response, elapsed }: { response: InferResponse; elapsed: number }) {
+  const correction = response.llm;
+  const correctedText = correction && (correction.status === "applied" || correction.status === "unchanged")
+    ? correction.text?.trim()
+    : null;
+  const results = correctedText ? [{ text: correctedText, conf: null }] : response.results;
   return (
     <motion.div
       initial={{ opacity: 0, y: 4 }}
@@ -137,15 +141,14 @@ function SuccessResults({ response, showRaw }: { response: InferResponse; showRa
       exit={{ opacity: 0, y: -4 }}
       className="space-y-3"
     >
-      {response.results.map((r, idx) => (
-        <ResultRow key={idx} text={r.text} conf={r.conf} elapsed={response.elapsed} />
+      {results.map((r, idx) => (
+        <ResultRow key={idx} text={r.text} conf={r.conf} elapsed={elapsed} />
       ))}
-      {showRaw ? <RawLogs raw={response.raw} /> : null}
     </motion.div>
   );
 }
 
-function ResultRow({ text, conf, elapsed }: { text: string; conf: number; elapsed: number }) {
+function ResultRow({ text, conf, elapsed }: { text: string; conf: number | null; elapsed: number }) {
   const [copied, setCopied] = useState(false);
 
   const copy = useCallback(async () => {
@@ -177,8 +180,12 @@ function ResultRow({ text, conf, elapsed }: { text: string; conf: number; elapse
         <span className="flex items-center gap-2">
           <span className="dot bg-lavender-500" />
           <span>
-            Model score <span className="font-medium text-ink">{formatPercent(conf)}</span>
-            <span className="ml-1 text-ink-soft">· may contain errors</span>
+            {conf === null ? (
+              <>Kết quả nhận dạng · kiểm tra lại khi cần</>
+            ) : (
+              <>Model score <span className="font-medium text-ink">{formatPercent(conf)}</span>
+                <span className="ml-1 text-ink-soft">· may contain errors</span></>
+            )}
           </span>
         </span>
         <span className="flex items-center gap-1 text-ink-soft">
@@ -187,32 +194,5 @@ function ResultRow({ text, conf, elapsed }: { text: string; conf: number; elapse
         </span>
       </div>
     </div>
-  );
-}
-
-function RawLogs({ raw }: { raw: string }) {
-  const tail = raw && raw.length > 3000 ? raw.slice(-3000) : raw || "(empty)";
-  return (
-    <details className="rounded-2xl border border-lavender-100 bg-white/70 p-3 text-xs text-ink-muted">
-      <summary className="flex cursor-pointer items-center gap-2 font-medium text-ink">
-        <FileText className="h-3.5 w-3.5 text-lavender-500" />
-        System logs
-        <Button
-          asChild
-          variant="ghost"
-          size="sm"
-          className="ml-auto text-xs"
-          onClick={(e) => {
-            e.preventDefault();
-            navigator.clipboard?.writeText(raw).catch(() => undefined);
-          }}
-        >
-          <span><ClipboardCopy className="h-3 w-3" /> Copy</span>
-        </Button>
-      </summary>
-      <pre className="mt-3 max-h-72 overflow-auto whitespace-pre-wrap rounded-xl bg-slate-950/95 p-3 font-mono text-[11px] leading-snug text-slate-100">
-        {tail}
-      </pre>
-    </details>
   );
 }

@@ -22,9 +22,10 @@ type Props = {
   onRun: () => void;
   isLoading: boolean;
   canRun: boolean;
+  inputUnit?: "word" | "line" | "paragraph";
 };
 
-export function UploadCard({ value, onChange, onRun, isLoading, canRun }: Props) {
+export function UploadCard({ value, onChange, onRun, isLoading, canRun, inputUnit = "line" }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [dragOver, setDragOver] = useState(false);
 
@@ -64,7 +65,7 @@ export function UploadCard({ value, onChange, onRun, isLoading, canRun }: Props)
             <Upload className="h-4 w-4 text-lavender-500" />
             <span>Upload handwriting</span>
           </CardTitle>
-          <CardDescription>One line per image · JPG / PNG / BMP / TIFF</CardDescription>
+          <CardDescription>One {inputUnit} per image · JPG / PNG / BMP / TIFF</CardDescription>
         </div>
         {value ? (
           <Button
@@ -160,8 +161,7 @@ export function UploadCard({ value, onChange, onRun, isLoading, canRun }: Props)
               Drop an image, or click to browse
             </span>
             <span className="max-w-xs text-xs text-ink-muted">
-              Tip: enable <em>Adaptive thresholding</em> for photos with shadows
-              or uneven lighting.
+              Chọn ảnh chữ rõ nét, đủ dấu và không bị cắt mất chữ.
             </span>
           </motion.button>
         )}

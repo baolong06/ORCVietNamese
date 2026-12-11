@@ -1,0 +1,223 @@
+{
+  "final_docx": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh.docx",
+  "pages": 34,
+  "tables": 11,
+  "models": 5,
+  "removed_section_absent": true,
+  "toc_and_fields_refreshed": true,
+  "matched_reviewed_pages": {
+    "page-01.png": "page-01.png",
+    "page-02.png": "page-02.png",
+    "page-03.png": "page-03.png",
+    "page-04.png": "page-04.png",
+    "page-05.png": "page-05.png",
+    "page-06.png": "page-06.png",
+    "page-09.png": "page-09.png",
+    "page-10.png": "page-10.png",
+    "page-11.png": "page-11.png",
+    "page-12.png": "page-12.png",
+    "page-13.png": "page-13.png",
+    "page-14.png": "page-14.png",
+    "page-16.png": "page-16.png",
+    "page-17.png": "page-17.png",
+    "page-18.png": "page-18.png",
+    "page-19.png": "page-19.png",
+    "page-20.png": "page-20.png",
+    "page-21.png": "page-21.png",
+    "page-22.png": "page-22.png",
+    "page-23.png": "page-23.png",
+    "page-25.png": "page-25.png",
+    "page-26.png": "page-26.png",
+    "page-27.png": "page-27.png",
+    "page-29.png": "page-29.png"
+  },
+  "pages_requiring_visual_check": [
+    7,
+    8,
+    15,
+    24,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "bounds": [
+    {
+      "page": 1,
+      "chars": 326,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 2,
+      "chars": 1688,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 3,
+      "chars": 985,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 4,
+      "chars": 1010,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 5,
+      "chars": 1394,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 6,
+      "chars": 2341,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 7,
+      "chars": 785,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 8,
+      "chars": 1158,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 9,
+      "chars": 815,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 10,
+      "chars": 1930,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 11,
+      "chars": 1824,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 12,
+      "chars": 1982,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 13,
+      "chars": 1959,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 14,
+      "chars": 1545,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 15,
+      "chars": 1362,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 16,
+      "chars": 1752,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 17,
+      "chars": 1977,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 18,
+      "chars": 1126,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 19,
+      "chars": 1801,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 20,
+      "chars": 1720,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 21,
+      "chars": 1482,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 22,
+      "chars": 1674,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 23,
+      "chars": 1055,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 24,
+      "chars": 743,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 25,
+      "chars": 1175,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 26,
+      "chars": 1221,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 27,
+      "chars": 985,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 28,
+      "chars": 1593,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 29,
+      "chars": 1360,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 30,
+      "chars": 2030,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 31,
+      "chars": 2038,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 32,
+      "chars": 1739,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 33,
+      "chars": 659,
+      "outside_safe_bounds": 0
+    },
+    {
+      "page": 34,
+      "chars": 1890,
+      "outside_safe_bounds": 0
+    }
+  ],
+  "sha256": "973fb953563505cb5d90b91c13e526b5fcaeadda87fcf435a128c3438b5233e7",
+  "all_final_pages_visually_reviewed": true,
+  "model_count_verified": 5,
+  "section_3_8_setup_removed": true,
+  "limitations_heading_renumbered_to_3_8": true
+}

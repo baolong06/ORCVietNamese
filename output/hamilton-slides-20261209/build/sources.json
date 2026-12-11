@@ -1,0 +1,10 @@
+{
+  "drive": "Tài liệu học phần Trí tuệ nhân tạo, Nguyễn Hoàng Điệp. https://drive.google.com/drive/folders/1Cfqgkbrz6RqXZ0XgOhjSHwi2Ggm_CRB8",
+  "dfs": "Slide 02, Search Strategy / Blind Search, slide 21–26. https://drive.google.com/file/d/1wMOcSvKlKstHNGbbzHKGq8aiT097Qe-b/view",
+  "heur": "Slide 03, Search by Heuristics, slide 6. https://drive.google.com/file/d/1NwRZSmOYnDW5OMuxw8ww9uqYN5eSow7q/view",
+  "pohl": "Ira Pohl (1967), A method for finding Hamilton paths and Knight’s tours. Communications of the ACM 10(7), 446–449. https://doi.org/10.1145/363427.363463",
+  "sch": "Allen J. Schwenk (1991), Which Rectangular Chessboards Have a Knight’s Tour? Mathematics Magazine 64(5), 325–332. https://www.math.cmu.edu/~nkomarov/21-110/knighttour.pdf",
+  "hamilton": "William T. Trotter, Math 3012 Applied Combinatorics, Lecture 8, Georgia Tech, Hamiltonian Paths and Cycles. https://trotter.math.gatech.edu/math-3012/3012-Lecture-8.pdf",
+  "exp": "Thực nghiệm tự chạy ngày 09/12/2026, knight_tour.py và experiment/results.json đi kèm. Python 3.12.16. Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "canva": "Tham chiếu thiết kế: Serulian, Xanh Trắng Hiện Đại Báo Cáo Công Việc Bài Thuyết Trình. https://www.canva.com/vi_vn/mau/EAHC_5ZsAIA-xanh-tr-ng-hi-n-i-b-o-c-o-c-ng-vi-c-b-i-thuy-t-tr-nh/"
+}

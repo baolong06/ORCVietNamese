@@ -1,0 +1,4704 @@
+[
+  {
+    "index": 0,
+    "text": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "text": "TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT HƯNG YÊN",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      },
+      {
+        "text": "TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT HƯNG YÊN",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 3,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 5,
+    "text": "BÀI TẬP LỚN",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "BÀI TẬP LỚN",
+        "font": null,
+        "size": 18.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "text": "TRÍ TUỆ NHÂN TẠO",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "TRÍ",
+        "font": null,
+        "size": 18.0,
+        "bold": true
+      },
+      {
+        "text": " TUỆ NHÂN TẠO",
+        "font": null,
+        "size": 18.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 8,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 9,
+    "text": "PHÂN LOẠI TIN TỨC",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "PHÂN",
+        "font": null,
+        "size": 15.0,
+        "bold": true
+      },
+      {
+        "text": " LOẠI TIN TỨC",
+        "font": null,
+        "size": 15.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "LEFT (0)",
+    "runs": []
+  },
+  {
+    "index": 11,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "LEFT (0)",
+    "runs": []
+  },
+  {
+    "index": 12,
+    "text": "NGÀNH: CÔNG NGHỆ THÔNG TIN",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "NGÀNH: ",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      },
+      {
+        "text": "CÔNG NGHỆ THÔNG TIN",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "text": "KHOA: KHOA HỌC MÁY TÍNH",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "KHOA: KHOA HỌC MÁY TÍNH",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 15,
+    "text": "SINH VIÊN: LÊ DƯƠNG HIẾU",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "SINH VIÊN:",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " LÊ DƯƠNG HIẾU",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "text": "                              PHẠM THỊ LINH CHI",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "                              PHẠM THỊ LINH CHI",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "text": "MÃ LỚP: 124231",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "MÃ LỚP: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "124231",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "text": "GV GIẢNG DẠY: NGUYỄN HOÀNG ĐIỆP",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "GV GIẢNG DẠY:",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " ",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": "NGUYỄN",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": " ",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": "HOÀNG ĐIỆP",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 20,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 21,
+    "text": "",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 22,
+    "text": "HƯNG YÊN - 2025",
+    "style": "Bìa",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "HƯNG YÊN - 202",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      },
+      {
+        "text": "5",
+        "font": null,
+        "size": 14.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "text": "NHẬN XÉT",
+    "style": "Normal",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "NHẬN XÉT",
+        "font": null,
+        "size": 16.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "text": "Nhận xét của giáo viên hướng dẫn:",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nhận xét của giáo viên hướng dẫn:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "text": "………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "text": "………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "text": "",
+    "style": "Normal",
+    "alignment": "CENTER (1)",
+    "runs": []
+  },
+  {
+    "index": 28,
+    "text": "                                                                         Ký và ghi họ tên",
+    "style": "Normal",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "                                                                         ",
+        "font": null,
+        "size": 12.0,
+        "bold": null
+      },
+      {
+        "text": "Ký và ghi họ tên",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 30,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 31,
+    "text": "LỜI CAM ĐOAN",
+    "style": "C1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "LỜI CAM ĐOAN",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "text": "Chúng em xin cam đoan bài tập lớn “Phân loại tin tức” là kết quả thực hiện của bản thân chúng em dưới sự hướng dẫn của cô Nguyễn Hoàng Điệp.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Chúng",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " xin cam đoan bài tập lớn ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "“Phân loại tin tức",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "” là kết quả thực hiện của bản thân chúng em dưới sự hướng dẫn của",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "cô",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Nguyễn Hoàng Điệp",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "text": "Những phần sử dụng tài liệu tham khảo trong bài tập lớn đã được nêu rõ trong phần tài liệu tham khảo. Các kết quả trình bày trong bài tập lớn và chương trình xây dựng được hoàn toàn là kết quả do bản thân chúng em thực hiện.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Những phần sử dụng tài liệu tham khảo trong bài tập lớn đã được nêu rõ trong phần tài liệu tham khảo. Các kết quả trình bày trong bài tập lớn và chương trình xây dựng được hoàn toàn là kết quả do bản thân ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "chúng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " thực hiện.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "text": "Nếu vi phạm lời cam đoan này, chúng em xin chịu hoàn toàn trách nhiệm trước khoa và nhà trường.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nếu vi phạm lời cam đoan này, ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em xin chịu hoàn toàn trách nhiệm trước khoa và nhà trường.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "text": "                                                                   Hưng yên, ngày…tháng…năm 2025",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "                                                                   ",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      },
+      {
+        "text": "Hưng yên, ngày…tháng…năm 2025",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 37,
+    "text": "\n                                                                                  Lê Dương Hiếu",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\n                                                                                  Lê Dương Hiếu",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 39,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 40,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 41,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 42,
+    "text": "Phạm Thị Linh Chi",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Phạm",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      },
+      {
+        "text": " Thị Linh Chi",
+        "font": null,
+        "size": 14.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 44,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 45,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 46,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 47,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 48,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 49,
+    "text": "LỜI CẢM ƠN",
+    "style": "C1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "LỜI CẢM ƠN",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "text": "Để có thể hoàn thành đồ án này, lời đầu tiên chúng em xin phép gửi lời cảm ơn tới bộ môn Khoa học máy tính, Khoa Công nghệ thông tin – Trường Đại học Sư phạm Kỹ thuật Hưng Yên đã tạo điều kiện thuận lợi cho chúng em thực hiện bài tập lớn môn học này.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Để có thể hoàn thành đồ án này, lời đầu tiên chúng em xin phép gửi lời cảm ơn tới bộ môn Khoa học máy tính, Khoa Công nghệ thông tin – Trường Đại học Sư phạm Kỹ thuật Hưng Yên đã tạo điều kiện thuận lợi cho ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " thực hiện bài tập lớn môn học này.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "text": "Đặc biệt chúng em xin chân thành cảm ơn cô Nguyễn Hoàng Điệp đã rất tận tình hướng dẫn, chỉ bảo em trong suốt thời gian thực hiện bài tập lớn vừa qua.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Đặc biệt ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " xin chân thành cảm ơn ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "cô",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Nguyễn",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Hoàng Điệp",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " đã rất tận tình hướng dẫn, chỉ bảo em trong suốt thời gian thực hiện bài tập lớn vừa qua.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "text": "Chúng em cũng xin chân thành cảm ơn tất cả các Thầy, các Cô trong Trường đã tận tình giảng dạy, trang bị cho em những kiến thức cần thiết, quý báu để giúp chúng em thực hiện được bài tập lớn này.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " cũng xin chân thành cảm ơn tất cả các Thầy, các Cô trong Trường đã tận tình giảng dạy, trang bị cho em những kiến thức cần thiết, quý báu để giúp",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " thực hiện được bài tập lớn này.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "text": "Mặc dù em đã có cố gắng, nhưng với trình độ còn hạn chế, trong quá trình thực hiện đề tài không tránh khỏi những thiếu sót. Chúng em hy vọng sẽ nhận được những ý kiến nhận xét, góp ý của các Thầy cô về những kết quả triển khai trong bài tập lớn.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Mặc dù em đã có cố gắng, nhưng với trình độ còn hạn chế, trong quá trình thực hiện đề tài không tránh khỏi những thiếu sót. ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " hy vọng sẽ nhận được những ý kiến nhận xét, góp ý của các Thầy cô về những kết quả triển khai trong bài tập lớn.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "text": "Chúng em xin trân trọng cảm ơn!",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Chú",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ng em",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " xin trân trọng cảm ơn!",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": []
+  },
+  {
+    "index": 57,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "text": "DANH SÁCH BẢNG",
+    "style": "Tiêu đề",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "DANH SÁCH BẢNG",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 59,
+    "text": "Bảng 2.1: Dữ liệu\t11",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 60,
+    "text": "Bảng 2.2: Kiểu dữ liệu các feature\t12",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 61,
+    "text": "Bảng 2.3: Chia dữ liệu\t19",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 62,
+    "text": "Bảng 2.4: Dữ liệu\t19",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 63,
+    "text": "Bảng 2.5: Dữ liệu sau khi bỏ Stopword\t20",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 64,
+    "text": "Bảng 2.6: Dữ liệu sạch\t21",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 65,
+    "text": "Bảng 3.1: Kết quả Trên tập “Train”\t30",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 66,
+    "text": "Bảng 3.2: Kết quả trên tập val\t30",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 67,
+    "text": "Bảng 3.3: Kết quả trên tập “Test”\t31",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 68,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 69,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 70,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 71,
+    "text": "DANH SÁCH HÌNH ẢNH",
+    "style": "Tiêu đề",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "DANH SÁCH HÌNH ẢNH",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 72,
+    "text": "Hình 2.1: Độ dài văn bản\t13",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "",
+        "font": "Times New Roman",
+        "size": 13.0,
+        "bold": false
+      },
+      {
+        "text": "",
+        "font": "Times New Roman",
+        "size": 13.0,
+        "bold": false
+      },
+      {
+        "text": "",
+        "font": "Times New Roman",
+        "size": 13.0,
+        "bold": false
+      }
+    ]
+  },
+  {
+    "index": 73,
+    "text": "Hình 2.2: Phân bố nhãn\t14",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 74,
+    "text": "Hình 2.3: Độ dài văn bản theo loại\t14",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 75,
+    "text": "Hình 2.4: Text xuất hiện nhiều\t15",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 76,
+    "text": "Hình 2.5: Tần suất xuất hiện “Description”\t16",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 77,
+    "text": "Hình 2.6: Tần suất xuất hiện “Title”\t17",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 78,
+    "text": "Hình 2.7: Tần suất cặp từ\t18",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 79,
+    "text": "Hình 2.8: Sau khi xử lý\t22",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 80,
+    "text": "Hình 2.9: Tần suất xuất hiện\t23",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 81,
+    "text": "Hình 2.10: Tần suất cặp từ\t23",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 82,
+    "text": "Hình 3.1: Ma trận nhầm lẫn\t33",
+    "style": "table of figures",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 83,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 84,
+    "text": "CƠ SỞ LÝ THUYẾT HỌC MÁY",
+    "style": "Heading 1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "CƠ SỞ LÝ THUYẾT HỌC MÁY",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 85,
+    "text": "Tổng quan về bài toán học máy",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Tổng quan về bài toán học máy",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 86,
+    "text": "Trí tuệ nhân tạo (Artificial Intelligence – AI) là một lĩnh vực khoa học máy tính nhằm nghiên cứu và xây dựng các hệ thống có khả năng mô phỏng những hành vi thông minh của con người như học tập, suy luận, nhận thức, ra quyết định và xử lý ngôn ngữ. Mục tiêu của AI là giúp máy tính có thể tự động thực hiện các nhiệm vụ phức tạp mà trước đây đòi hỏi trí tuệ con người, từ đó nâng cao hiệu quả và tính tự động hóa trong nhiều lĩnh vực của đời sống.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trí tuệ nhân tạo (Artificial Intelligence – AI) là một lĩnh vực khoa học máy tính nhằm nghiên cứu và xây dựng các hệ thống có khả năng mô phỏng những hành vi thông minh của con người như học tập, suy luận, nhận thức, ra quyết định và xử lý ngôn ngữ. Mục tiêu của AI là giúp máy tính có thể tự động thực hiện các nhiệm vụ phức tạp mà trước đây đòi hỏi trí tuệ con người, từ đó nâng cao hiệu quả và tính tự động hóa trong nhiều lĩnh vực của đời sống",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 87,
+    "text": "Trong hệ sinh thái của Trí tuệ nhân tạo, học máy (Machine Learning) đóng vai trò là một nhánh quan trọng, cung cấp các phương pháp cho phép hệ thống tự học từ dữ liệu và cải thiện hiệu suất theo thời gian mà không cần phải lập trình tường minh cho từng trường hợp cụ thể. Thay vì xây dựng các tập luật thủ công, học máy tận dụng dữ liệu lớn để phát hiện các mẫu và quy luật tiềm ẩn, qua đó hỗ trợ các hệ thống AI đưa ra dự đoán và quyết định chính xác hơn.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong hệ sinh thái của Trí tuệ nhân tạo, học máy (Machine Learning) đóng vai trò là một nhánh quan trọng, cung cấp các phương pháp cho phép hệ thống tự học từ dữ liệu và cải thiện hiệu suất theo thời gian mà không cần phải lập trình tường minh cho từng trường hợp cụ thể. Thay vì xây dựng các tập luật thủ công, học máy tận dụng dữ liệu lớn để phát hiện các mẫu và quy luật tiềm ẩn, qua đó hỗ trợ các hệ thống AI đưa ra dự đoán và quyết định chính xác hơn",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 88,
+    "text": "Dựa trên cách thức học từ dữ liệu, học máy thường được chia thành ba nhóm chính. Học có giám sát (Supervised Learning) là phương pháp phổ biến nhất, trong đó mô hình được huấn luyện trên dữ liệu đã có nhãn đầu ra, thường được áp dụng cho các bài toán phân loại và hồi quy. Học không giám sát (Unsupervised Learning) tập trung vào việc khám phá cấu trúc tiềm ẩn của dữ liệu khi không có nhãn, ví dụ như phân cụm hoặc giảm chiều dữ liệu. Ngoài ra, Học tăng cường (Reinforcement Learning) cho phép tác nhân học thông qua quá trình tương tác với môi trường và tối ưu hành vi dựa trên phần thưởng nhận được.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Dựa trên cách thức học từ dữ liệu, học máy thường được chia thành ba nhóm chính. Học có giám sát (Supervised Learning) là phương pháp phổ biến nhất, trong đó mô hình được huấn luyện trên dữ liệu đã có nhãn đầu ra, thường được áp dụng cho các bài toán phân loại và hồi quy. Học không giám sát (Unsupervised Learning) tập trung vào việc khám phá cấu trúc tiềm ẩn của dữ liệu khi không có nhãn, ví dụ như phân cụm hoặc giảm chiều dữ liệu. Ngoài ra, Học tăng cường (Reinforcement Learning) cho phép tác nhân học thông qua quá trình tương tác với môi trường và tối ưu hành vi dựa trên phần thưởng nhận được",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 89,
+    "text": "Trong thực tế, học máy – với vai trò là nền tảng của nhiều hệ thống AI hiện đại – đã được ứng dụng rộng rãi trong các lĩnh vực như xử lý ngôn ngữ tự nhiên, thị giác máy tính, tài chính, thương mại điện tử và truyền thông. Trong lĩnh vực xử lý ngôn ngữ tự nhiên, bài toán phân loại tin tức là một bài toán điển hình của học máy có giám sát, trong đó mô hình cần tự động xác định chủ đề của một bài báo dựa trên nội dung văn bản. Bài toán này góp phần quan trọng trong việc tổ chức thông tin, xây dựng hệ thống gợi ý nội dung và hỗ trợ phân tích dữ liệu văn bản ở quy mô lớn.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong thực tế, học máy – với vai trò là nền tảng của nhiều hệ thống AI hiện đại – đã được ứng dụng rộng rãi trong các lĩnh vực như xử lý ngôn ngữ tự nhiên, thị giác máy tính, tài chính, thương mại điện tử và truyền thông. Trong lĩnh vực xử lý ngôn ngữ tự nhiên, bài toán phân loại tin tức là một bài toán điển hình của học máy có giám sát, trong đó mô hình cần tự động xác định chủ đề của một bài báo dựa trên nội dung ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "văn bản. Bài toán này góp phần quan trọng trong việc tổ chức thông tin, xây dựng hệ thống gợi ý nội dung và hỗ trợ phân tích dữ liệu văn bản ở quy mô lớn.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 90,
+    "text": "Phát biểu bài toán",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Phát biểu bài toán",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 91,
+    "text": "Trong bối cảnh bùng nổ thông tin hiện nay, mỗi ngày có một lượng lớn tin tức được xuất bản trên các nền tảng trực tuyến với nhiều chủ đề và lĩnh vực khác nhau. Việc phân loại và tổ chức tin tức một cách thủ công không chỉ tốn nhiều thời gian mà còn khó đảm bảo tính chính xác và nhất quán. Do đó, việc ứng dụng Trí tuệ nhân tạo và học máy để tự động phân loại tin tức đóng vai trò quan trọng trong việc quản lý, tìm kiếm và khai thác thông tin hiệu qua.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trong bối cảnh bùng nổ thông tin hiện nay, mỗi ngày có một lượng lớn tin tức được xuất bản trên các nền tảng trực tuyến với nhiều chủ đề và lĩnh vực khác nhau. Việc phân loại và tổ chức tin tức một cách thủ công không chỉ tốn nhiều thời gian mà còn khó đảm bảo tính chính xác và nhất quán. Do đó, việc ứng dụng Trí tuệ nhân tạo và học máy để tự động phân loại tin tức đóng vai trò quan trọng trong việc quản lý, tìm kiếm và khai thác thông tin hiệu ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "qua",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 92,
+    "text": "Trong phạm vi bài tập lớn này, bài toán được đặt ra là xây dựng một mô hình học máy có khả năng tự động phân loại tin tức dựa trên nội dung văn bản. Cụ thể, đầu vào của bài toán là một bài báo hoặc đoạn văn bản tin tức ở dạng thô, sau khi được tiền xử lý và biểu diễn dưới dạng đặc trưng (chẳng hạn như Bag-of-Words, TF-IDF hoặc các biểu diễn ngữ nghĩa khác). Đầu ra của mô hình là một nhãn lớp tương ứng với chủ đề của tin tức, ví dụ như: chính trị, kinh tế, thể thao, giáo dục, khoa học – công nghệ, giải trí, ….",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trong phạm vi bài tập lớn này, bài toán được đặt ra là xây dựng một mô hình học máy có khả năng tự động phân loại tin tức dựa trên nội dung văn bản. Cụ thể, đầu vào của bài toán là một bài báo hoặc đoạn văn bản tin tức ở dạng thô, sau khi được tiền xử lý và biểu diễn dưới dạng đặc trưng (chẳng hạn như Bag-of-Words, TF-IDF hoặc các biểu diễn ngữ nghĩa khác). Đầu ra của mô hình là một nhãn lớp tương ứng với chủ đề của tin tức, ví dụ như: chính trị, kinh tế, thể thao, giáo dục, khoa học – công nghệ, giải trí, …",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 93,
+    "text": "Mục tiêu của bài toán là xây dựng, huấn luyện và đánh giá các mô hình học máy nhằm đạt được độ chính xác cao trong việc phân loại tin tức. Kết quả của bài toán không chỉ giúp tự động hóa quá trình tổ chức và quản lý dữ liệu văn bản, mà còn đóng vai trò nền tảng cho các hệ thống thông minh như công cụ tìm kiếm, hệ thống gợi ý nội dung và phân tích xu hướng thông tin. Cần lưu ý rằng mô hình trong bài toán này hướng đến việc hỗ trợ xử lý và phân tích dữ liệu văn bản ở quy mô lớn, không nhằm thay thế vai trò của con người trong việc biên tập hay kiểm duyệt nội dung tin tức.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Mục tiêu của bài toán là xây dựng, huấn luyện và đánh giá các mô hình học máy nhằm đạt được độ chính xác cao trong việc phân loại tin tức. Kết quả của bài toán không chỉ giúp tự động hóa quá trình tổ chức và quản lý dữ liệu văn bản, mà còn đóng vai trò nền tảng cho các hệ thống thông minh như công cụ tìm kiếm, hệ thống gợi ý nội dung và phân tích xu hướng thông tin. Cần lưu ý rằng mô hình trong bài toán này hướng đến việc hỗ trợ xử lý và phân tích dữ liệu văn bản ở quy mô lớn, không nhằm thay thế vai trò của con người trong việc biên tập hay kiểm duyệt nội dung tin tức",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "text": "Mô hình học máy được lựa chọn",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Mô hình học máy được lựa chọn",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 95,
+    "text": "Để giải quyết bài toán phân loại tin tức, báo cáo này sử dụng ba mô hình học máy phổ biến gồm Logistic Regression, Support Vector Machine (SVM) và LightGBM.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Để giải quyết bài toán phân loại tin tức, báo cáo này sử dụng ba mô hình học máy phổ biến gồm Logistic Regression, Support Vector Machine (SVM) và LightGBM",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 96,
+    "text": "Logistic Regression là mô hình tuyến tính đơn giản, thường được sử dụng hiệu quả trong phân loại văn bản khi kết hợp với các phương pháp biểu diễn như TF-IDF. Mô hình có ưu điểm là dễ huấn luyện, tốc độ nhanh và khả năng tổng quát hóa tốt.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Logistic Regression là mô hình tuyến tính đơn giản, thường được sử dụng hiệu quả trong phân loại văn bản khi kết hợp với các phương pháp biểu diễn như TF-IDF. Mô hình có ưu điểm là dễ huấn luyện, tốc độ nhanh và khả năng tổng quát hóa tốt",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 97,
+    "text": "Support Vector Machine (SVM) là mô hình mạnh trong các bài toán phân loại dữ liệu có số chiều lớn như văn bản. SVM tìm siêu phẳng phân tách tối ưu giữa các lớp và thường cho độ chính xác cao trong phân loại tin tức.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Support Vector Machine (SVM) là mô hình mạnh trong các bài toán phân loại dữ liệu có số chiều lớn như văn bản. SVM tìm siêu phẳng phân tách tối ưu giữa các lớp và thường cho độ chính xác cao trong phân loại tin tức",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 98,
+    "text": "LightGBM là mô hình phi tuyến dựa trên cây quyết định và boosting, có khả năng học các mối quan hệ phức tạp giữa các đặc trưng, đồng thời tối ưu tốt về tốc độ và hiệu năng.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "LightGBM là mô hình phi tuyến dựa trên cây quyết định và boosting, có khả năng học các mối quan hệ phức tạp giữa các đặc trưng, đồng thời tối ưu tốt về tốc độ và hiệu năng",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 99,
+    "text": "Việc sử dụng nhiều mô hình khác nhau giúp so sánh và lựa chọn phương pháp phù hợp nhất cho bài toán phân loại tin tức.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Việc sử dụng nhiều mô hình khác nhau giúp so sánh và lựa chọn phương pháp phù hợp nhất cho bài toán phân loại tin tức.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 100,
+    "text": "Nguyên lý hoạt động và giả thiết",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nguyên lý hoạt động và giả thiết",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 101,
+    "text": "Logistic Regression là mô hình học máy có giám sát thuộc nhóm phân loại, thường được sử dụng hiệu quả trong các bài toán phân loại văn bản. Mô hình xây dựng một hàm tuyến tính trên các đặc trưng đầu vào (ví dụ TF-IDF), sau đó đưa kết quả qua hàm sigmoid để ánh xạ thành xác suất thuộc về từng lớp. Trong bài toán phân loại tin tức, Logistic Regression dự đoán xác suất một văn bản thuộc về một chủ đề cụ thể, và gán nhãn dựa trên xác suất lớn nhất. Ưu điểm của mô hình là đơn giản, tốc độ huấn luyện nhanh và dễ diễn giải, tuy nhiên giả định mối quan hệ tuyến tính giữa đặc trưng và nhã.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Logistic Regression là mô hình học máy có giám sát thuộc nhóm phân loại, thường được sử dụng hiệu quả trong các bài toán phân loại văn bản. Mô hình xây dựng một hàm tuyến tính trên các đặc trưng đầu vào (ví dụ TF-IDF), sau đó đưa kết quả qua hàm sigmoid để ánh xạ thành xác suất thuộc về từng lớp. Trong bài toán phân loại tin tức, Logistic Regression dự đoán xác suất một văn bản thuộc về một chủ đề cụ thể, và gán nhãn dựa trên xác suất lớn nhất. Ưu điểm của mô hình là đơn giản, tốc độ huấn luyện nhanh và dễ diễn giải, tuy nhiên giả định mối quan hệ tuyến tính giữa đặc trưng và nhã",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 102,
+    "text": "Support Vector Machine (SVM) là mô hình phân loại mạnh với mục tiêu tìm siêu phẳng tối ưu nhằm phân tách các lớp dữ liệu sao cho khoảng cách biên là lớn nhất. Trong bài toán phân loại tin tức, SVM hoạt động hiệu quả với dữ liệu có số chiều lớn và dạng thưa. Nhờ khả năng sử dụng hàm kernel, SVM có thể xử lý các trường hợp dữ liệu không phân tách tuyến tính trong không gian ban đầu. Điều này giúp mô hình đạt độ chính xác cao, tuy nhiên chi phí tính toán có thể tăng khi tập dữ liệu lớn.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Support Vector Machine (SVM) là mô hình phân loại mạnh với mục tiêu tìm siêu phẳng tối ưu nhằm phân tách các lớp dữ liệu sao cho khoảng cách biên là lớn nhất. Trong bài toán phân loại tin tức, SVM hoạt động hiệu quả với dữ liệu có số chiều lớn và dạng thưa. Nhờ khả năng sử dụng hàm kernel, SVM có thể xử lý các trường hợp dữ liệu không phân tách tuyến tính trong không gian ban đầu. Điều này giúp mô hình đạt độ chính xác cao, tuy nhiên chi phí tính toán có thể tăng khi tập dữ liệu ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "lớn",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 103,
+    "text": "LightGBM là mô hình học máy phi tuyến dựa trên cây quyết định và phương pháp boosting. Mô hình xây dựng nhiều cây quyết định theo cách tuần tự, trong đó mỗi cây mới tập trung học các lỗi của các cây trước đó. Trong bài toán phân loại tin tức, LightGBM cho phép khai thác các mối quan hệ phức tạp giữa các đặc trưng văn bản, từ đó cải thiện hiệu năng phân loại. LightGBM có ưu điểm về tốc độ huấn luyện nhanh và khả năng mở rộng tốt, tuy nhiên kết quả khó diễn giải hơn so với các mô hình tuyến tính.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "LightGBM là mô hình học máy phi tuyến dựa trên cây quyết định và phương pháp boosting. Mô hình xây dựng nhiều cây quyết định theo cách tuần tự, trong đó mỗi cây mới tập trung học các lỗi của các cây trước đó. Trong bài toán phân loại tin tức, LightGBM cho phép khai thác các mối quan hệ phức tạp giữa các đặc trưng văn bản, từ đó cải thiện hiệu năng phân loại. LightGBM có ưu điểm về tốc độ huấn luyện nhanh và khả năng mở rộng tốt, tuy nhiên kết quả khó diễn giải hơn so với các mô hình tuyến tính",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 104,
+    "text": "Trong quá trình xây dựng mô hình, một số giả thiết được đặt ra như: dữ liệu đầu vào có tính đại diện cho thực tế.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trong quá trình xây dựng mô hình, một số giả thiết được đặt ra như: dữ liệu đầu vào có tính đại diện cho thực tế.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 105,
+    "text": "DỮ LIỆU VÀ TIỀN XỬ LÝ",
+    "style": "Heading 1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "DỮ LIỆU VÀ TIỀN XỬ LÝ",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 106,
+    "text": "Giới thiệu bộ dữ liệu",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Giới thiệu bộ dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 107,
+    "text": "Trong bài toán phân loại tin tức, bộ dữ liệu đóng vai trò quan trọng, ảnh hưởng trực tiếp đến chất lượng và độ tin cậy của mô hình học máy. Trong nghiên cứu này, bộ dữ liệu được sử dụng là AG News Classification Dataset, được công bố công khai trên nền tảng Kaggle và thường được sử dụng như một bộ dữ liệu chuẩn cho các bài toán phân loại văn bản.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong bài toán phân loại tin tức, bộ dữ liệu đóng vai trò quan trọng, ảnh hưởng trực tiếp đến chất lượng và độ tin cậy của mô hình học máy. Trong nghiên cứu này, bộ dữ liệu được sử dụng là AG News Classification Dataset, được công bố công khai trên nền tảng Kaggle và thường được sử dụng như một bộ dữ liệu chuẩn cho các bài toán phân loại văn bản",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 108,
+    "text": "Bộ dữ liệu gồm khoảng 120.000 mẫu, mỗi mẫu tương ứng với một bài tin tức. Mỗi mẫu dữ liệu bao gồm 2 thuộc tính đầu vào là tiêu đề tin tức (title) và nội dung tin tức (description), cùng với 1 thuộc tính đầu ra là nhãn lớp biểu thị chủ đề của bài báo. Các nhãn được chia thành bốn nhóm chính: World, Sports, Business và Sci/Tech.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bộ dữ liệu gồm khoảng 120.000 mẫu, mỗi mẫu tương ứng với một bài tin tức. Mỗi mẫu dữ liệu bao gồm 2 thuộc tính đầu vào là tiêu đề tin tức (title) và nội dung tin tức (description), cùng với 1 thuộc tính đầu ra là nhãn lớp biểu thị chủ đề của bài báo. Các nhãn được chia thành bốn nhóm chính: World, Sports, Business và Sci/Tech",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 109,
+    "text": "Với kích thước lớn và nội dung đa dạng, bộ dữ liệu AG News phù hợp cho việc huấn luyện và đánh giá các mô hình học máy trong bài toán phân loại tin tức, đồng thời phản ánh tốt đặc trưng của dữ liệu văn bản trong thực tế.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với kích thước lớn và nội dung đa dạng, bộ dữ liệu AG News phù hợp cho việc huấn luyện và đánh giá các mô hình học máy trong bài toán phân loại tin tức, đồng thời phản ánh tốt đặc trưng của dữ liệu văn bản trong thực tế.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 110,
+    "text": "Bảng 2.1: Dữ liệu ",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "1: Dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " ",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 111,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 112,
+    "text": "Bảng 2.2: Kiểu dữ liệu các feature",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " 2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".2: Kiểu dữ liệu các feature",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 113,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 114,
+    "text": "Đây là một bài toán học máy có giám sát thuộc dạng phân loại đa lớp, trong đó mục tiêu là xây dựng mô hình có khả năng tự động xác định chủ đề của tin tức dựa trên nội dung văn bản đầu vào. Bộ dữ liệu có cấu trúc rõ ràng, gồm các thuộc tính văn bản như tiêu đề và nội dung tin tức, sau khi được tiền xử lý và trích xuất đặc trưng có thể áp dụng hiệu quả nhiều mô hình học máy khác nhau như Logistic Regression, Support Vector Machine (SVM) và LightGBM.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Đây là một bài toán học máy có giám sát thuộc dạng phân loại đa lớp, trong đó mục tiêu là xây dựng mô hình có khả năng tự động xác định chủ đề của tin tức dựa trên nội dung văn bản đầu vào. Bộ dữ liệu có cấu trúc rõ ràng, gồm các thuộc tính văn bản như tiêu đề và nội dung tin tức, sau khi được tiền xử lý và trích xuất đặc trưng có thể áp dụng hiệu quả nhiều mô hình học máy khác nhau như Logistic Regression, Support Vector Machine (SVM) và LightGBM",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 115,
+    "text": "Phân tích dữ liệu ban đầu",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Phân tích dữ liệu ban đầu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 116,
+    "text": "Tập dữ liệu bao gồm các thuộc tính liên quan đến nội dung tin tức, cụ thể là tiêu đề (title) và mô tả/nội dung ngắn (description) của bài báo. Biến mục tiêu là nhãn lớp biểu thị chủ đề của tin tức, bao gồm các nhóm như World, Sports, Business và Sci/Tech.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Tập dữ liệu bao gồm các thuộc tính liên quan đến nội dung tin tức, cụ thể là tiêu đề (title) và mô tả/nội dung ngắn (description) của bài báo. Biến mục tiêu là nhãn lớp biểu thị chủ đề của tin tức, bao gồm các nhóm như World, Sports, Business và Sci/Tech",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 117,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 118,
+    "text": "Hình 2.1: Độ dài văn bản",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".1: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Độ dài văn bản",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 119,
+    "text": "Xu hướng tập trung: Độ dài của các văn bản trong bộ dữ liệu chủ yếu tập trung trong khoảng từ 25 đến 50 từ. Đây là độ dài đặc trưng của các đoạn tin tức.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Xu hướng tập trung: Độ dài của các văn bản trong bộ dữ liệu chủ yếu tập trung trong khoảng từ 25 đến 50 từ. Đây là độ dài đặc trưng của các đoạn tin ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "tức",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 120,
+    "text": "Giá trị đỉnh (Mode): Có hai đỉnh cao nhất xuất hiện quanh mốc 35 từ và 45 từ, với số lượng văn bản đạt hơn 20,000 bản ghi cho mỗi mốc. Điều này cho thấy sự đồng nhất khá cao trong cách soạn thảo tin tức của bộ dữ liệu.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Giá trị đỉnh (Mode): Có hai đỉnh cao nhất xuất hiện quanh mốc 35 từ và 45 từ, với số lượng văn bản đạt hơn 20,000 bản ghi cho mỗi mốc. Điều này cho thấy sự đồng nhất khá cao trong cách soạn thảo tin tức của bộ dữ liệu.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 121,
+    "text": "Độ lệch (Skewness): Biểu đồ có hình dạng lệch phải (positive skew). Trong khi phần lớn văn bản khá ngắn, vẫn có một số ít các bài báo dài hơn hẳn, kéo dài đến 100 - 125 từ, thậm chí có vài trường hợp ngoại lệ lên tới gần 175 từ.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Độ lệch (Skewness): Biểu đồ có hình dạng lệch phải (positive skew). Trong khi phần lớn văn bản khá ngắn, vẫn có một số ít các bài báo dài hơn hẳn, kéo dài đến 100 - 125 từ, thậm chí có vài trường hợp ngoại lệ lên tới gần 175 từ.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 122,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 123,
+    "text": "Hình 2.2: Phân bố nhãn",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.2: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Phân",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " bố nhãn",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 124,
+    "text": "Vì dữ liệu cân bằng, chúng ta có thể tin tưởng hoàn toàn vào chỉ số Accuracy (Độ chính xác tổng quát) để đánh giá hiệu suất mô hình. Không cần quá lo lắng về việc mô hình bị thiên kiến (bias) vào một lớp chiếm đa số như các bộ dữ liệu mất cân bằng thường gặp.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Vì dữ liệu cân bằng, chúng ta có thể tin tưởng hoàn toàn vào chỉ số Accuracy (Độ chính xác tổng quát) để đánh giá hiệu suất mô hình. Không cần quá lo lắng về việc mô hình bị thiên kiến (bias) vào một lớp chiếm đa số như các bộ dữ liệu mất cân bằng thường ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "gặp",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 125,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 126,
+    "text": "Hình 2.3: Độ dài văn bản theo loại",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.3: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Độ dài văn bản theo loại",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 127,
+    "text": "",
+    "style": "hình",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 128,
+    "text": "Vì độ dài văn bản giữa các nhóm không có sự khác biệt rõ rệt, mô hình phân loại sẽ không thể dựa vào độ dài để dự đoán nhãn. Điều này buộc mô hình phải tập trung sâu vào việc học các đặc trưng ngữ nghĩa (semantic features) và ngữ cảnh của từ vựng. Đây là một tín hiệu tốt, cho thấy kết quả phân loại cuối cùng sẽ khách quan và dựa trên nội dung thực tế của tin tức chứ không phải dựa vào các đặc trưng hình thức bên ngoài.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Vì độ dài văn bản giữa các nhóm không có sự khác biệt rõ rệt, mô hình phân loại sẽ không thể dựa vào độ dài để dự đoán nhãn. Điều này buộc mô hình phải ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "tập trung sâu vào việc học các đặc trưng ngữ nghĩa (semantic features) và ngữ cảnh của từ vựng. Đây là một tín hiệu tốt, cho thấy kết quả phân loại cuối cùng sẽ khách quan và dựa trên nội dung thực tế của tin tức chứ không phải dựa vào các đặc trưng hình thức bên ngoài",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 129,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 130,
+    "text": "Hình 2.4: Text xuất hiện nhiều",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.4: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Text",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " xuất hiện nhiều",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 131,
+    "text": "Sự chiếm ưu thế của Stop words: Hầu hết các từ có tần suất xuất hiện cao nhất là các hư từ (stop words) trong tiếng Anh như \"the\", \"to\", \"of\", \"in\", \"and\". Trong đó, từ \"the\" đứng đầu bảng với tần suất vượt trội (hơn 200,000 lần), gần gấp đôi từ đứng thứ hai là \"to.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Sự chiếm ưu thế của Stop words: Hầu hết các từ có tần suất xuất hiện cao nhất là các hư từ (stop words) trong tiếng Anh như \"the\", \"to\", \"of\", \"in\", \"and\". Trong đó, từ \"the\" đứng đầu bảng với tần suất vượt trội (hơn 200,000 lần), gần gấp đôi từ đứng thứ hai là \"to",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 132,
+    "text": "Ý nghĩa: Như đã phân tích ở biểu đồ Boxplot, độ dài văn bản giữa các nhóm là tương đồng. Khi kết hợp với biểu đồ tần suất từ này, ta thấy rằng nếu không xử lý stop words, phần lớn \"độ dài\" của văn bản thực chất chỉ là các từ nối không mang giá trị phân loại. Việc tiền xử lý sạch sẽ giúp làm nổi bật sự khác biệt về thuật ngữ giữa các chủ đề, từ đó nâng cao độ chính xác của mô hình.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Ý nghĩa: ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "Như đã phân tích ở biểu đồ Boxplot, độ dài văn bản giữa các nhóm là tương đồng. Khi kết hợp với biểu đồ tần suất từ này, ta thấy rằng nếu không xử lý stop words, phần lớn \"độ dài\" của văn bản thực chất chỉ là các từ nối không mang giá trị phân loại. Việc tiền xử lý sạch sẽ giúp làm nổi bật sự khác biệt về thuật ngữ giữa các chủ đề, từ đó nâng cao độ chính xác của mô hình",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 133,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 134,
+    "text": "Hình 2.5: Tần suất xuất hiện “Description”",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "5",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Tần",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " suất xuất hiện “",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "D",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "escription”",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 135,
+    "text": "Nhóm Business (Kinh doanh): Tập trung vào các thực thể và thị trường lớn. Các từ khóa nổi bật bao gồm \"New York\", \"Reuters\", \"Oil\", \"Price\", \"Stock\". Đặc biệt, sự xuất hiện dày đặc của \"HREF\" và \"ticker\" cho thấy dữ liệu này chứa nhiều thông tin liên kết tài chính và báo cáo thị trường chứng khoán.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Nhóm Business (Kinh doanh): Tập trung vào các thực thể và thị trường lớn. Các từ khóa nổi bật bao gồm \"New York\", \"Reuters\", \"Oil\", \"Price\", \"Stock\". Đặc biệt, sự xuất hiện dày đặc của \"HREF\" và \"ticker\" cho thấy dữ liệu này chứa nhiều thông tin liên kết tài chính và báo cáo thị trường chứng khoán",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 136,
+    "text": "Nhóm Sci/Tech (Khoa học & Công nghệ): Các thuật ngữ chuyên ngành chiếm ưu thế như \"Software\", \"Microsoft\", \"Technology\", \"Internet\", \"Company\". Từ \"New\" xuất hiện lớn cho thấy đặc thù của ngành này luôn cập nhật các sản phẩm và phát kiến mới.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Nhóm Sci/Tech (Khoa học & Công nghệ): Các thuật ngữ chuyên ngành chiếm ưu thế như \"Software\", \"Microsoft\", \"Technology\", \"Internet\", \"Company\". Từ \"New\" xuất hiện lớn cho thấy đặc thù của ngành này luôn cập nhật các sản phẩm và phát kiến mới.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 137,
+    "text": "Nhóm Sports (Thể thao): Từ vựng mang tính hành động và kết quả rất cao với các từ tiêu biểu như \"Win\", \"Game\", \"Season\", \"Team\", \"Victory\". Sự hiện diện của \"AP\" (Associated Press) cho thấy nguồn tin thể thao thường đến từ các thông tấn xã lớn.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Nhóm Sports (Thể thao): Từ vựng mang tính hành động và kết quả rất cao với các từ tiêu biểu như \"Win\", \"Game\", \"Season\", \"Team\", \"Victory\". Sự hiện diện của \"AP\" (Associated Press) cho thấy nguồn tin thể thao thường đến từ các thông tấn xã lớn.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 138,
+    "text": "Nhóm World (Thế giới): Phản ánh các sự kiện chính trị và quốc tế với các từ khóa \"Iraq\", \"Prime Minister\", \"Killed\", \"President Bush\", \"Government\". Nội dung nhóm này mang đậm tính thời sự và xung đột quốc tế.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Nhóm World (Thế giới): Phản ánh các sự kiện chính trị và quốc tế với các từ khóa \"Iraq\", \"Prime Minister\", \"Killed\", \"President Bush\", \"Government\". Nội dung nhóm này mang đậm tính thời sự và xung đột quốc tế.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 139,
+    "text": "Bộ dữ liệu có chất lượng tốt, các lớp cân bằng và mang đặc trưng nội dung riêng biệt. Việc độ dài văn bản tương đồng giữa các nhóm không phải là một trở ngại, mà ngược lại, nó giúp chuẩn hóa đầu vào cho các mô hình Deep Learning, giúp quá trình huấn luyện diễn ra ổn định hơn.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Bộ dữ liệu có chất lượng tốt, các lớp cân bằng và mang đặc trưng nội dung riêng biệt. Việc độ dài văn bản tương đồng giữa các nhóm không phải là một trở ngại, mà ngược lại, nó giúp chuẩn hóa đầu vào cho các mô hình Deep Learning, giúp quá trình huấn luyện diễn ra ổn định hơn.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 140,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 141,
+    "text": "Hình 2.6: Tần suất xuất hiện “Title”",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.6: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Tần",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " suất xuất hiện “Title”",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 142,
+    "text": "Các từ khóa trong tiêu đề có độ tập trung cực cao. Những từ như \"AP\", \"Reuters\", \"Iraq\", \"Microsoft\", \"Win\" xuất hiện với kích thước khổng lồ.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Các từ khóa trong tiêu đề có độ tập trung cực cao. Những từ như \"AP\", \"Reuters\", \"Iraq\", \"Microsoft\", \"Win\" xuất hiện với kích thước khổng lồ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 143,
+    "text": "Ý nghĩa: Đối với bài toán phân loại, tiêu đề cung cấp các thực thể (entities) mạnh, giúp mô hình nhận diện lớp nhanh chóng ngay cả khi độ dài rất ngắn.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Ý nghĩa: ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "Đối với bài toán phân loại, tiêu đề cung cấp các thực thể (entities) mạnh, giúp mô hình nhận diện lớp nhanh chóng ngay cả khi độ dài rất ngắn",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 144,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 145,
+    "text": "Hình 2.7: Tần suất cặp từ",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "7",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Tần",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " suất cặp từ",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 146,
+    "text": "Business: Xuất hiện các thực thể địa lý và kinh tế rõ rệt như \"new york\", \"oil prices\", \"reuters com\". Đặc biệt, các cụm từ kỹ thuật như \"href http\" và \"lt gt\" xuất hiện nhiều, cho thấy dữ liệu thô còn lẫn các thẻ định dạng web.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Business: Xuất hiện các thực thể địa lý và kinh tế rõ rệt như \"new york\", \"oil prices\", \"reuters com\". Đặc biệt, các cụm từ kỹ thuật như \"href http\" và \"lt gt\" xuất hiện nhiều, cho thấy dữ liệu thô còn lẫn các thẻ định dạng web",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 147,
+    "text": "Sci/Tech: Các cụm từ như \"the company\", \"the world\" và đặc biệt là các ký tự thực thể HTML \"gt lt\" (biểu thị dấu < >) xuất hiện dày đặc. Điều này cho thấy tin tức công nghệ thường trích dẫn mã nguồn hoặc định dạng kỹ thuật.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Sci/Tech: Các cụm từ như \"the company\", \"the world\" và đặc biệt là các ký tự thực thể HTML \"gt lt\" (biểu thị dấu < >) xuất hiện dày đặc. Điều này cho thấy tin tức công nghệ thường trích dẫn mã nguồn hoặc định dạng kỹ thuật.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 148,
+    "text": "Sports: Thể hiện rõ tính thời gian và sự kiện với \"the first\", \"new york\" (các đội bóng từ New York) và \"over the\".",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Sports: Thể hiện rõ tính thời gian và sự kiện với \"the first\", \"new york\" (các đội bóng từ New York) và \"over the\".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 149,
+    "text": "World: Chứa các cụm từ mang tính chính trị - ngoại giao mạnh mẽ như \"prime minister\", \"the united\" (có thể là United Nations hoặc United States), \"in iraq\" và \"said on\".",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "World: Chứa các cụm từ mang tính chính trị - ngoại giao mạnh mẽ như \"prime minister\", \"the united\" (có thể là United Nations hoặc United States), \"in iraq\" và \"said on\"",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 150,
+    "text": "Tiền xử lý dữ liệu",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Tiền xử lý dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 151,
+    "text": "Quy trình tiền xử lý là bước then chốt để chuyển đổi dữ liệu thô thành dạng tối ưu cho các thuật toán máy học.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Quy trình tiền xử lý là bước then chốt để chuyển đổi dữ liệu thô thành dạng tối ưu cho các thuật toán máy ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "học",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 152,
+    "text": "Bộ dữ liệu được chia thành 3 phần: ",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bộ dữ liệu được chia thành ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "3",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": " phần: ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 153,
+    "text": "Bảng 2.3: Chia dữ liệu",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 2.3: Chia dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 154,
+    "text": "Sau khi phân tích đặc điểm dữ liệu thô, chúng tôi thực hiện một quy trình tiền xử lý nghiêm ngặt nhằm tối ưu hóa chất lượng dữ liệu đầu vào cho các mô hình phân loại. Quy trình này bao gồm các bước chiến lược sau:",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Sau khi phân tích đặc điểm dữ liệu thô, chúng tôi thực hiện một quy trình tiền xử lý nghiêm ngặt nhằm tối ưu hóa chất lượng dữ liệu đầu vào cho các mô hình phân loại. Quy trình này bao gồm các bước chiến lược sau:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 155,
+    "text": "Kết hợp và Chuẩn hóa Văn bản",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết hợp và Chuẩn hóa Văn bản",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 156,
+    "text": "Do cả Tiêu đề (Title) và Mô tả (Description) đều chứa đựng những thông tin ngữ nghĩa quan trọng và bổ trợ cho nhau, chúng em tiến hành kết hợp hai trường dữ liệu này thành một trường văn bản duy nhất (text). Việc này giúp mô hình khai thác được ngữ cảnh đầy đủ hơn, khắc phục nhược điểm về độ dài ngắn của từng trường riêng lẻ.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Do cả Tiêu đề (Title) và Mô tả (Description) đều chứa đựng những thông tin ngữ nghĩa quan trọng và bổ trợ cho nhau, chúng ",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "em",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": " tiến hành kết hợp hai trường dữ liệu này thành một trường văn bản duy nhất (text). Việc này giúp mô hình khai thác được ngữ cảnh đầy đủ hơn, khắc phục nhược điểm về độ dài ngắn của từng trường riêng lẻ.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 157,
+    "text": "Bảng 2.4: Dữ liệu",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "4",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Dữ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 158,
+    "text": "",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 159,
+    "text": "Làm sạch Dữ liệu",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Làm sạch Dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 160,
+    "text": "\tDựa trên kết quả phân tích tần suất từ và Bigram, chúng tôi áp dụng các bộ lọc để loại bỏ các yếu tố gây nhiễu:",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      },
+      {
+        "text": "Dựa trên kết quả phân tích tần suất từ và Bigram, chúng tôi áp dụng các bộ lọc để loại bỏ các yếu tố gây nhiễu:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 161,
+    "text": "\tBảng 2.5: Dữ liệu sau khi bỏ Stopword",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      },
+      {
+        "text": "Bảng ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".5",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Dữ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " liệu sau khi bỏ Stopword",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 162,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 163,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 164,
+    "text": "Lemmatization (Chuẩn hóa từ gốc)",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Lemmatization (Chuẩn hóa từ gốc)",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 165,
+    "text": "Bảng 2.6: Dữ liệu sạch",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".6",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Dữ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " liệu sạch",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 166,
+    "text": "Thay vì sử dụng phương pháp Stemming thông thường, chúng tôi áp dụng kỹ thuật Lemmatization để đưa các từ về dạng nguyên thể (lemma) dựa trên từ điển:",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Thay vì sử dụng phương pháp Stemming thông thường, chúng tôi áp dụng kỹ thuật Lemmatization để đưa các từ về dạng nguyên thể (lemma) dựa trên từ điển",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ":",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 167,
+    "text": "\tƯu điểm: Phương pháp này giúp giảm sự phân tán của từ vựng một cách hiệu quả nhưng vẫn giữ được ý nghĩa ngữ cảnh và bản chất ngôn ngữ của từ.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "Ưu điểm: Phương pháp này giúp giảm sự phân tán của từ vựng một cách hiệu quả nhưng vẫn giữ được ý nghĩa ngữ cảnh và bản chất ngôn ngữ của từ.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 168,
+    "text": "\tHiệu quả: Lemmatization đặc biệt phù hợp với các mô hình học máy truyền thống (như SVM, Random Forest) vì nó giúp thu hẹp không gian đặc trưng nhưng không làm mất đi tính chính xác của thông tin.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "Hiệu quả: Lemmatization đặc biệt phù hợp với các mô hình học máy truyền thống (như SVM, Random Forest) vì nó giúp thu hẹp không gian đặc trưng nhưng không làm mất đi tính chính xác của thông tin.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 169,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 170,
+    "text": "Hình 2.8: Sau khi xử lý",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "8",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ":",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Sau khi xử lý",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 171,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 172,
+    "text": "Hình 2.9: Tần suất xuất hiện",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "9",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ":",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Tần suất xuất hiện",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 173,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 174,
+    "text": "Hình 2.10: Tần suất cặp từ",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 2.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "10",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ":",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Tần suất cặp từ",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 175,
+    "text": "Việc áp dụng quy trình tiền xử lý đã mang lại những thay đổi tích cực và rõ rệt về mặt chất lượng dữ liệu, được thể hiện qua các chỉ số sau:",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Việc áp dụng quy trình tiền xử lý đã mang lại những thay đổi tích cực và rõ rệt về mặt chất lượng dữ liệu, được thể hiện qua các chỉ số sau:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 176,
+    "text": "Loại bỏ nhiễu thành công: So với dữ liệu thô ban đầu bị chiếm đóng bởi các stop words như \"the\", \"to\", \"of\", biểu đồ tần suất sau xử lý đã hoàn toàn sạch bóng các từ này.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Loại bỏ nhiễu thành công: So với dữ liệu thô ban đầu bị chiếm đóng bởi các stop words như \"the\", \"to\", \"of\", biểu đồ tần suất sau xử lý đã hoàn toàn sạch bóng các từ này.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 177,
+    "text": "Xuất hiện các từ khóa mang giá trị phân loại: Các thực thể quan trọng đã vươn lên dẫn đầu như \"new\" (tin tức mới), \"reuters\", \"ap\" (nguồn tin), và đặc biệt là các từ định danh chủ đề như \"oil\", \"price\", \"iraq\", \"game\", \"company\". Điều này chứng minh bước loại bỏ stop words đã thực hiện đúng mục tiêu.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Xuất hiện các từ khóa mang giá trị phân loại: Các thực thể quan trọng đã vươn lên dẫn đầu như \"new\" (tin tức mới), \"reuters\", \"ap\" (nguồn tin), và đặc biệt là các từ định danh chủ đề như \"oil\", \"price\", \"iraq\", \"game\", \"company\". Điều này chứng minh bước loại bỏ stop words đã thực hiện đúng mục tiêu.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 178,
+    "text": "Qua các phân tích trên, có thể khẳng định bước tiền xử lý đã chuyển đổi thành công một tập dữ liệu thô nhiều nhiễu thành một tập đặc trưng ngữ nghĩa tinh khiết. Sự tương đồng về độ dài văn bản mà chúng ta quan sát được ban đầu giờ đây đã được lấp đầy bằng những bộ từ vựng và cụm từ đặc trưng riêng biệt cho từng lớp. Đây là cơ sở then chốt để các thuật toán phân loại có thể đạt được độ chính xác cao trong giai đoạn huấn luyện tiếp theo.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Qua các phân tích trên, có thể khẳng định bước tiền xử lý đã chuyển đổi thành công một tập dữ liệu thô nhiều nhiễu thành một tập đặc trưng ngữ nghĩa tinh khiết. Sự tương đồng về độ dài văn bản mà chúng ta quan sát được ban đầu giờ đây đã được lấp đầy bằng những bộ từ vựng và cụm từ đặc trưng riêng biệt cho từng lớp. Đây là cơ sở then chốt để các thuật toán phân loại có thể đạt được độ chính xác cao trong giai đoạn huấn luyện tiếp theo.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 179,
+    "text": "Sau khi hoàn tất giai đoạn tiền xử lý, thách thức tiếp theo là chuyển đổi các dữ liệu văn bản phi cấu trúc thành các vector số học mà máy tính có thể xử lý được. Chúng tôi triển khai hai phương pháp tiếp cận từ cơ bản đến chuyên sâu: TF-IDF (dựa trên tần suất) và Word Embedding (dựa trên ngữ nghĩa không gian).",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Sau khi hoàn tất giai đoạn tiền xử lý, thách thức tiếp theo là chuyển đổi các dữ liệu văn bản phi cấu trúc thành các vector số học mà máy tính có thể xử lý được. Chúng tôi triển khai hai phương pháp tiếp cận từ cơ bản đến chuyên sâu: TF-IDF (dựa trên tần suất) và Word Embedding (dựa trên ngữ nghĩa không gian).",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 180,
+    "text": "Phương pháp TF-IDF (Term Frequency - Inverse Document Frequency)",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Phương pháp TF-IDF (Term Frequency - Inverse Document Frequency)",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 181,
+    "text": "\tTF-IDF là một kỹ thuật trọng số thống kê được sử dụng để đánh giá tầm quan trọng của một từ trong một tài liệu so với toàn bộ kho dữ liệu. Dựa trên biểu đồ tần suất thô, các từ phổ biến như \"the\", \"of\" xuất hiện quá nhiều nhưng không mang giá trị phân biệt. TF-IDF giúp giảm tầm quan trọng của các từ này và nhấn mạnh vào các từ khóa mang tính định danh lớp.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      },
+      {
+        "text": "TF-IDF là một kỹ thuật trọng số thống kê được sử dụng để đánh giá tầm quan trọng của một từ trong một tài liệu so với toàn bộ kho dữ liệu. Dựa trên biểu đồ tần suất thô, các từ phổ biến như \"the\", \"of\" xuất hiện quá nhiều nhưng không mang giá trị phân biệt. TF-IDF giúp giảm tầm quan trọng của các từ này và nhấn mạnh vào các từ khóa mang tính định danh lớp.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 182,
+    "text": "Trọng số TF-IDF của một từ t trong văn bản d được tính bởi công thức:",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trọng số TF-IDF của một từ t trong văn bản d được tính bởi công thức:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 183,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 184,
+    "text": "Trong đó:",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong đó:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 185,
+    "text": "\tTF (Term Frequency): Tần suất xuất hiện của từ t trong văn bản d.",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "TF (Term Frequency): Tần suất xuất hiện của từ t trong văn bản d.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 186,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 187,
+    "text": "\tIDF (Inverse Document Frequency): Nghịch đảo tần suất văn bản, giúp giảm trọng số của các từ xuất hiện quá thường xuyên trong toàn bộ tập dữ liệu (như stop words).",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "IDF (Inverse Document Frequency): Nghịch đảo tần suất văn bản, giúp giảm trọng số của các từ xuất hiện quá thường xuyên trong toàn bộ tập dữ liệu (như stop words).",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 188,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 189,
+    "text": "(Với N là tổng số bài báo trong bộ dữ liệu - 120,000 bài, và DF(t) là số bài báo chứa từ t).",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "(Với N là tổng số bài báo trong bộ dữ liệu - 120,000 bài, và DF(t) là số bài báo chứa từ t)",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 190,
+    "text": "Phương pháp này giúp mô hình nhận diện tốt các đặc trưng cục bộ đã được phát hiện trong biểu đồ Bigram sau xử lý như \"oil price\" hay \"prime minister\".",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Phương pháp này giúp mô hình nhận diện tốt các đặc trưng cục bộ đã được phát hiện trong biểu đồ Bigram sau xử lý như \"oil price\" hay \"prime minister\".",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 191,
+    "text": "Để khắc phục nhược điểm của TF-IDF là bỏ qua mối quan hệ ngữ cảnh giữa các từ, chúng tôi triển khai kỹ thuật Word Embedding (Word2Vec và GloVe). Thay vì biểu diễn văn bản dưới dạng các vector thưa thớt (sparse vectors), Word Embedding ánh xạ mỗi từ vào một không gian vector liên tục có số chiều thấp (thường từ 100-300 chiều).",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Để khắc phục nhược điểm của TF-IDF là bỏ qua mối quan hệ ngữ cảnh giữa các từ, chúng tôi triển khai kỹ thuật Word Embedding (Word2Vec và GloVe). Thay vì biểu diễn văn bản dưới dạng các vector thưa thớt (sparse vectors), Word Embedding ánh xạ mỗi từ vào một không gian vector liên tục có số chiều thấp (thường từ 100-300 chiều",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": ").",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 192,
+    "text": "Mô hình Word2Vec (Skip-gram & CBOW)",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Mô hình Word2Vec (Skip-gram & CBOW)",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 193,
+    "text": "Word2Vec học cách biểu diễn từ dựa trên giả thuyết phân phối: \"các từ xuất hiện trong cùng một ngữ cảnh thường có nghĩa giống nhau\". Đối với dữ liệu tin tức có độ dài văn bản ngắn, việc hiểu ngữ cảnh là yếu tố sống còn để phân loại chính xác.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Word2Vec học cách biểu diễn từ dựa trên giả thuyết phân phối: \"các từ xuất hiện trong cùng một ngữ cảnh thường có nghĩa giống nhau\". Đối với dữ liệu tin tức có độ dài văn bản ngắn, việc hiểu ngữ cảnh là yếu tố sống còn để phân loại chính xác.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 194,
+    "text": "Mục tiêu của mô hình Skip-gram là tối đa hóa xác suất log trung bình:",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Mục tiêu của mô hình Skip-gram là tối đa hóa xác suất log trung bình:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 195,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 196,
+    "text": "Trong đó w_t là từ trung tâm và w_{t+j} là các từ trong cửa sổ ngữ cảnh c. Điều này giúp các từ như \"Microsoft\" và \"Google\" (trong nhóm Sci/Tech) có các vector nằm gần nhau trong không gian đa chiều dù chúng không phải là một từ.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trong đó w_t là từ trung tâm và w_{t+j} là các từ trong cửa sổ ngữ cảnh c. Điều này giúp các từ như \"Microsoft\" và \"Google\" (trong nhóm Sci/Tech) có các vector nằm gần nhau trong không gian đa chiều dù chúng không phải là một từ.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 197,
+    "text": "Mô hình GloVe (Global Vectors for Word Representation)",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Mô hình GloVe (Global Vectors for Word Representation)",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 198,
+    "text": "GloVe kết hợp ưu điểm của việc phân tích ma trận đồng xuất hiện toàn cục và ngữ cảnh cục bộ. Công thức hàm mất mát của GloVe tập trung vào tỷ lệ xác suất đồng xuất hiện:",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "GloVe kết hợp ưu điểm của việc phân tích ma trận đồng xuất hiện toàn cục và ngữ cảnh cục bộ. Công thức hàm mất mát của GloVe tập trung vào tỷ lệ xác suất đồng xuất hiện:",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 199,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 200,
+    "text": "Trong đó X_{ij} là số lần từ i xuất hiện cùng từ j. Phương pháp này đặc biệt hiệu quả trong việc nắm bắt các mối quan hệ thực thể (như \"New York\" liên kết với \"World Trade Center\") mà chúng ta đã thấy rõ trong Word Cloud của nhóm Business.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "Trong đó X_{ij} là số lần từ i xuất hiện cùng từ j. Phương pháp này đặc biệt hiệu quả trong việc nắm bắt các mối quan hệ thực thể (như \"New York\" liên kết với \"World Trade Center\") mà chúng ta đã thấy rõ trong Word Cloud của nhóm Business.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 201,
+    "text": "\tKết luận",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      },
+      {
+        "text": "Kết luận",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 202,
+    "text": "\t\tViệc kết hợp TF-IDF để bắt các từ khóa đặc trưng và Word Embedding để hiểu sâu về ngữ cảnh ngữ nghĩa đã giải quyết triệt để vấn đề \"độ dài không ảnh hưởng\" đã phân tích ở bước EDA. Dù các tin tức có độ dài tương đồng, nhưng thông qua các vector này, sự khác biệt về chủ đề đã được định lượng hóa một cách rõ rệt, sẵn sàng cho giai đoạn huấn luyện các bộ phân loại đa lớp.",
+    "style": "Normal (Web)",
+    "alignment": "JUSTIFY (3)",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      },
+      {
+        "text": "\t",
+        "font": null,
+        "size": 13.0,
+        "bold": true
+      },
+      {
+        "text": "Việc kết hợp TF-IDF để bắt các từ khóa đặc trưng và Word Embedding để hiểu sâu về ngữ cảnh ngữ nghĩa đã giải quyết triệt để vấn đề \"độ dài không ảnh hưởng\" đã phân tích ở bước EDA. Dù các tin tức có độ dài tương đồng, nhưng thông qua các vector này, sự khác biệt về chủ đề đã được định lượng hóa một cách rõ rệt, sẵn sàng cho giai đoạn huấn luyện các bộ phân loại đa lớp.",
+        "font": null,
+        "size": 13.0,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 203,
+    "text": "",
+    "style": "Normal (Web)",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 204,
+    "text": "ĐÁNH GIÁ VÀ THẢO LUẬN KẾT QUẢ",
+    "style": "Heading 1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "ĐÁNH GIÁ VÀ THẢO LUẬN KẾT QUẢ",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 205,
+    "text": "Tiêu chí đánh giá",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Tiêu chí đánh giá",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 206,
+    "text": "Trong bài toán phân loại tin tức đa lớp, việc đánh giá mô hình không thể chỉ dựa vào duy nhất chỉ số Độ chính xác (Accuracy), do mô hình có thể hoạt động tốt trên một số lớp nhưng kém hiệu quả trên các lớp khác. Vì vậy, nghiên cứu này sử dụng nhiều tiêu chí đánh giá nhằm phản ánh đầy đủ hiệu năng của mô hình trên toàn bộ tập dữ liệu.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong bài toán phân loại tin tức đa lớp, việc đánh giá mô hình không thể chỉ dựa vào duy nhất chỉ số Độ chính xác (Accuracy), do mô hình có thể hoạt động tốt trên một số lớp nhưng kém hiệu quả trên các lớp khác. Vì vậy, nghiên cứu này sử dụng nhiều tiêu chí đánh giá nhằm phản ánh đầy đủ hiệu năng của mô hình trên toàn bộ tập dữ liệu",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 207,
+    "text": "Ma trận nhầm lẫn (Confusion Matrix)",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Ma trận nhầm lẫn (Confusion Matrix)",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 208,
+    "text": "Ma trận nhầm lẫn là công cụ cơ bản giúp phân tích chi tiết kết quả phân loại của mô hình, cho phép quan sát số lượng mẫu được dự đoán đúng và sai ở từng lớp tin tức. Thông qua ma trận nhầm lẫn, có thể đánh giá mức độ nhầm lẫn giữa các chủ đề tin tức khác nhau, từ đó xác định những lớp mà mô hình còn gặp khó khăn trong quá trình phân loại.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Ma trận nhầm lẫn là công cụ cơ bản giúp phân tích chi tiết kết quả phân loại của mô hình, cho phép quan sát số lượng mẫu được dự đoán đúng và sai ở từng lớp tin tức. Thông qua ma trận nhầm lẫn, có thể đánh giá mức độ nhầm lẫn giữa các chủ đề tin tức khác nhau, từ đó xác định những lớp mà mô hình còn gặp khó khăn trong quá trình phân loại.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 209,
+    "text": "Đối với mỗi lớp, các thành phần trong ma trận nhầm lẫn bao gồm:",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Đối với mỗi lớp, các thành phần trong ma trận nhầm lẫn bao gồm:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 210,
+    "text": "True Positive (TP): Số mẫu thuộc lớp đang xét được dự đoán đúng.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "True Positive (TP): ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Số mẫu thuộc lớp đang xét được dự đoán đúng",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 211,
+    "text": "False Positive (FP): Số mẫu không thuộc lớp đang xét nhưng bị dự đoán nhầm vào lớp đó.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "False Positive (FP): ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Số mẫu không thuộc lớp đang xét nhưng bị dự đoán nhầm vào lớp đó",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 212,
+    "text": "True Negative (TN): Số mẫu không thuộc lớp đang xét và được dự đoán đúng.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "True Negative (TN): ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Số mẫu không thuộc lớp đang xét và được dự đoán đúng",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 213,
+    "text": "False Negative (FN): Số mẫu thuộc lớp đang xét nhưng bị dự đoán sai sang lớp khác.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "False Negative (FN): ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Số mẫu thuộc lớp đang xét nhưng bị dự đoán sai sang lớp khác.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 214,
+    "text": "Độ chính xác – Accuracy",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Độ chính xác – Accuracy",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 215,
+    "text": "\tAccuracy phản ánh tỷ lệ mẫu được mô hình phân loại đúng trên tổng số mẫu và được tính theo công thức:",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Accuracy phản ánh tỷ lệ mẫu được mô hình phân loại đúng trên tổng số mẫu và được tính theo công thức:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 216,
+    "text": "",
+    "style": "Nội dung",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 217,
+    "text": "Chỉ số này cung cấp cái nhìn tổng quát về hiệu năng của mô hình, tuy nhiên trong bài toán phân loại đa lớp, Accuracy cần được xem xét kết hợp với các tiêu chí khác để có đánh giá toàn diện hơn.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Chỉ số này cung cấp cái nhìn tổng quát về hiệu năng của mô hình, tuy nhiên trong bài toán phân loại đa lớp, Accuracy cần được xem xét kết hợp với các tiêu chí khác để có đánh giá toàn diện hơn",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 218,
+    "text": "Độ bao phủ – Recall",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Độ bao phủ – Recall",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 219,
+    "text": "\tRecall đo lường khả năng mô hình nhận diện đúng các mẫu thuộc về một lớp cụ thể trong tổng số mẫu thực sự thuộc lớp đó, được tính như sau:",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": "Recall đo lường khả năng mô hình nhận diện đúng các mẫu thuộc về một lớp cụ thể trong tổng số mẫu thực sự thuộc lớp đó, được tính như sau:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 220,
+    "text": "",
+    "style": "Nội dung",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 221,
+    "text": "\tTrong bài toán phân loại tin tức, Recall cao cho thấy mô hình có khả năng nhận diện tốt các bài báo thuộc từng chủ đề, hạn chế việc bỏ sót hoặc gán nhầm tin tức sang các nhóm khác.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Trong bài toán phân loại tin tức, Recall cao cho thấy mô hình có khả năng nhận diện tốt các bài báo thuộc từng chủ đề, hạn chế việc bỏ sót hoặc gán nhầm tin tức sang các nhóm khác.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 222,
+    "text": "Độ chính xác dương – Precision",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Độ chính xác dương – Precision",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 223,
+    "text": "\tPrecision phản ánh mức độ chính xác của các dự đoán mà mô hình đưa ra cho từng lớp tin tức, được xác định bởi:",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": "Precision phản ánh mức độ chính xác của các dự đoán mà mô hình đưa ra cho từng lớp tin tức, được xác định bởi:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 224,
+    "text": "",
+    "style": "Nội dung",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 225,
+    "text": "\tChỉ số này cho biết trong số các bài báo được mô hình gán vào một chủ đề nhất định, có bao nhiêu bài thực sự thuộc chủ đề đó, qua đó đánh giá mức độ tin cậy của kết quả phân loại.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Chỉ số này cho biết trong số các bài báo được mô hình gán vào một chủ đề nhất định, có bao nhiêu bài thực sự thuộc chủ đề đó, qua đó đánh giá mức độ tin cậy của kết quả phân loại.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 226,
+    "text": "F1-Score",
+    "style": "Tiểu mục",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "F1-Score",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 227,
+    "text": "\tF1-Score là trung bình điều hòa giữa Precision và Recall, được tính theo công thức:",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": true
+      },
+      {
+        "text": "F1-Score là trung bình điều hòa giữa Precision và Recall, được tính theo công thức:",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 228,
+    "text": "",
+    "style": "Nội dung",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 229,
+    "text": "\tChỉ số này cho phép đánh giá cân bằng giữa khả năng nhận diện đúng và độ chính xác của dự đoán, đặc biệt hữu ích khi so sánh hiệu năng giữa các mô hình khác nhau trong bài toán phân loại tin tức đa lớp.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "\t",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Chỉ số này cho phép đánh giá cân bằng giữa khả năng nhận diện đúng và độ chính xác của dự đoán, đặc biệt hữu ích khi so sánh hiệu năng giữa các mô hình khác nhau trong bài toán phân loại tin tức đa lớp",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 230,
+    "text": "Kết quả thực nghiệm",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết quả thực nghiệm",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 231,
+    "text": "Bảng 3.1: Kết quả Trên tập “Train”",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 3.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "1",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": Kết quả ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Trên",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " tập “Train”",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 232,
+    "text": "",
+    "style": "Bảng",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 233,
+    "text": "Bảng 3.2: Kết quả trên tập val",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 3.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "2",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": Kết quả ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "trên",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " tập val",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 234,
+    "text": "",
+    "style": "Bảng",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 235,
+    "text": "",
+    "style": "Bảng",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 236,
+    "text": "",
+    "style": "Bảng",
+    "alignment": "JUSTIFY (3)",
+    "runs": []
+  },
+  {
+    "index": 237,
+    "text": "Bảng 3.3: Kết quả tập Test",
+    "style": "Bảng",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Bảng 3.",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "3",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ": Kết quả ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "tập",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Test",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 238,
+    "text": "",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 239,
+    "text": "Nhận xét và thảo luận",
+    "style": "Mục lớn",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nhận xét và thảo luận",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 240,
+    "text": "Kết quả trên tập huấn luyện (Train)",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết quả trên tập huấn luyện (Train)",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 241,
+    "text": "Hầu hết các mô hình đều đạt hiệu năng rất cao trên tập huấn luyện, với Accuracy dao động từ khoảng 0.88 đến trên 0.98.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "H",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "ầu hết các mô hình đều đạt hiệu năng rất cao trên tập huấn luyện, với Accuracy dao động từ khoảng 0.88 đến trên 0.98.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 242,
+    "text": "Với TF-IDF, mô hình Linear SVM cho kết quả tốt nhất (Accuracy ≈ 0.964), tiếp theo là LightGBM và Logistic Regression.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với TF-IDF, mô hình Linear SVM cho kết quả tốt nhất (Accuracy ≈ 0.964), tiếp theo là LightGBM và Logistic Regression",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 243,
+    "text": "Với Word2Vec và GloVe, LightGBM vượt trội rõ rệt, đặc biệt với GloVe, mô hình đạt Accuracy cao nhất (0.982464).",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với Word2Vec và GloVe, LightGBM vượt trội rõ rệt, đặc biệt với GloVe, mô hình đạt Accuracy cao nhất (0.982464)",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 244,
+    "text": "Điều này cho thấy LightGBM có khả năng học rất tốt các mối quan hệ phi tuyến trong không gian đặc trưng dense như Word2Vec và GloVe. Tuy nhiên, việc đạt kết quả quá cao trên tập train cũng cho thấy nguy cơ overfitting, đặc biệt đối với các mô hình phức tạp.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Điều này cho thấy LightGBM có khả năng học rất tốt các mối quan hệ phi tuyến trong không gian đặc trưng dense như Word2Vec và GloVe. Tuy nhiên, việc đạt kết quả quá cao trên tập train cũng cho thấy nguy cơ overfitting, đặc biệt đối với các mô hình phức tạp.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 245,
+    "text": "Kết quả trên tập validation (Validation)",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết quả trên tập validation (Validation)",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 246,
+    "text": "Phản ánh khả năng tổng quát hóa của các mô hình tốt hơn so với tập train.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "P",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "hản ánh khả năng tổng quát hóa của các mô hình tốt hơn so với tập train",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 247,
+    "text": "Với TF-IDF, Logistic Regression đạt Accuracy cao nhất (0.920278), nhỉnh hơn Linear SVM và LightGBM. Điều này cho thấy mô hình tuyến tính kết hợp với đặc trưng TF-IDF có khả năng tổng quát hóa tốt và ổn định.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với TF-IDF, Logistic Regression đạt Accuracy cao nhất (0.920278), nhỉnh hơn Linear SVM và LightGBM. Điều này cho thấy mô hình tuyến tính kết hợp với đặc trưng TF-IDF có khả năng tổng quát hóa tốt và ổn định.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 248,
+    "text": "Với Word2Vec và GloVe, LightGBM tiếp tục cho kết quả tốt nhất (Accuracy ≈ 0.903 và 0.901), cao hơn Logistic Regression và SVM.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với Word2Vec và GloVe, LightGBM tiếp tục cho kết quả tốt nhất (Accuracy ≈ 0.903 và 0.901), cao hơn Logistic Regression và SVM.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 249,
+    "text": "Nhìn chung, hiệu năng trên tập validation giảm so với tập train, đặc biệt đối với LightGBM, cho thấy mô hình này nhạy cảm hơn với dữ liệu huấn luyện, trong khi Logistic Regression và SVM ổn định hơn.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nhìn chung, hiệu năng trên tập validation giảm so với tập train, đặc biệt đối với LightGBM, cho thấy mô hình này nhạy cảm hơn với dữ liệu huấn luyện, trong khi Logistic Regression và SVM ổn định hơn.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 250,
+    "text": "Kết quả trên tập kiểm tra (Test)",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết quả trên tập kiểm tra (Test)",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 251,
+    "text": "Phản ánh chính xác nhất hiệu năng thực tế của các mô hình.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "P",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "hản ánh chính xác nhất hiệu năng thực tế của các mô hình.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 252,
+    "text": "Với TF-IDF, Logistic Regression đạt Accuracy cao nhất (0.918667), nhỉnh hơn Linear SVM và vượt LightGBM một khoảng đáng kể. Điều này cho thấy Logistic Regression + TF-IDF là tổ hợp ổn định và hiệu quả nhất cho bài toán phân loại tin tức.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với TF-IDF, Logistic Regression đạt Accuracy cao nhất (0.918667), nhỉnh hơn Linear SVM và vượt LightGBM một khoảng đáng kể. Điều này cho thấy Logistic Regression + TF-IDF là tổ hợp ổn định và hiệu quả nhất cho bài toán phân loại tin tức.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 253,
+    "text": "Với Word2Vec và GloVe, LightGBM tiếp tục dẫn đầu (Accuracy ≈ 0.904 – 0.903), tuy nhiên vẫn thấp hơn đáng kể so với các mô hình sử dụng TF-IDF.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Với Word2Vec và GloVe, LightGBM tiếp tục dẫn đầu (Accuracy ≈ 0.904 – 0.903), tuy nhiên vẫn thấp hơn đáng kể so với các mô hình sử dụng TF-IDF.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 254,
+    "text": "Ngoài Accuracy, các chỉ số Precision, Recall và F1-score trên tập test có giá trị rất gần nhau, cho thấy mô hình không bị lệch mạnh về một lớp cụ thể và hoạt động tương đối cân bằng trên các chủ đề tin tức.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Ngoài Accuracy, các chỉ số Precision, Recall và F1-score trên tập test có giá trị rất gần nhau, cho thấy mô hình không bị lệch mạnh về một lớp cụ thể và hoạt động tương đối cân bằng trên các chủ đề tin tức.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 255,
+    "text": "So sánh tổng thể và nhận xét",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "So sánh tổng thể và nhận xét",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 256,
+    "text": "TF-IDF nhìn chung cho kết quả tốt hơn Word2Vec và GloVe trên cả ba tập dữ liệu, đặc biệt khi kết hợp với Logistic Regression và Linear SVM.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "TF-IDF nhìn chung cho kết quả tốt hơn Word2Vec và GloVe trên cả ba tập dữ liệu, đặc biệt khi kết hợp với Logistic Regression và Linear SVM.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 257,
+    "text": "Logistic Regression + TF-IDF cho hiệu năng ổn định nhất trên validation và test, ít chênh lệch giữa các tập, cho thấy khả năng tổng quát hóa tốt.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Logistic Regression + TF-IDF cho hiệu năng ổn định nhất trên validation và test, ít chênh lệch giữa các tập, cho thấy khả năng tổng quát hóa tốt.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 258,
+    "text": "LightGBM thể hiện sức mạnh khi làm việc với các biểu diễn vector dense (Word2Vec, GloVe), nhưng có xu hướng overfitting nhẹ khi so sánh kết quả train và test.",
+    "style": "Nội dung",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "LightGBM thể hiện sức mạnh khi làm việc với các biểu diễn vector dense (Word2Vec, GloVe), nhưng có xu hướng overfitting nhẹ khi so sánh kết quả train và test.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 259,
+    "text": "",
+    "style": "Normal",
+    "alignment": "CENTER (1)",
+    "runs": [
+      {
+        "text": "",
+        "font": null,
+        "size": null,
+        "bold": true
+      }
+    ]
+  },
+  {
+    "index": 260,
+    "text": "Hình 3.1: Ma trận nhầm lẫn",
+    "style": "hình",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Hình 3",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "1: ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "Ma",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " trận nhầm lẫn",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 261,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": []
+  },
+  {
+    "index": 262,
+    "text": "Ma trận nhầm lẫn của mô hình Logistic Regression kết hợp với TF-IDF cho thấy mô hình đạt hiệu năng phân loại tốt trên cả bốn lớp tin tức gồm World, Sports, Business và Sci/Tech. Số lượng mẫu được dự đoán đúng trên đường chéo chính đều ở mức cao, trong đó lớp Sports có kết quả tốt nhất với 4413 mẫu được phân loại chính xác, phản ánh tính đặc trưng rõ ràng về từ vựng của các bài viết thể thao.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Ma trận nhầm lẫn của mô hình Logistic Regression kết hợp với TF-IDF cho thấy mô hình đạt hiệu năng phân loại tốt trên cả bốn lớp tin tức gồm World, Sports, Business và Sci/Tech. Số lượng mẫu được dự đoán đúng trên đường chéo chính đều ở mức cao, trong đó lớp Sports có kết quả tốt nhất với 4413 mẫu được phân loại chính xác, phản ánh tính đặc trưng rõ ràng về từ vựng của các bài viết thể thao",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 263,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 264,
+    "text": "Lớp World cũng đạt độ chính xác cao, tuy nhiên vẫn xuất hiện một số nhầm lẫn sang các lớp Business và Sci/Tech do nội dung tin tức quốc tế thường bao hàm yếu tố kinh tế và công nghệ.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Lớp World cũng đạt độ chính xác cao, tuy nhiên vẫn xuất hiện một số nhầm lẫn sang các lớp Business và Sci/Tech do nội dung tin tức quốc tế thường bao hàm yếu tố kinh tế và công nghệ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 265,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 266,
+    "text": "Đối với lớp Business và Sci/Tech, mức độ nhầm lẫn giữa hai lớp này tương đối lớn, cho thấy sự giao thoa ngữ nghĩa phổ biến trong các bài viết liên quan đến công nghệ doanh nghiệp, đổi mới sáng tạo và thị trường công nghệ.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Đối với lớp Business và Sci/Tech, mức độ nhầm lẫn giữa hai lớp này tương đối lớn, cho thấy sự giao thoa ngữ nghĩa phổ biến trong các bài viết liên quan đến công nghệ doanh nghiệp, đổi mới sáng tạo và thị trường công nghệ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 267,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 268,
+    "text": "Nhìn chung, các lỗi phân loại chủ yếu xuất phát từ sự chồng chéo nội dung tự nhiên giữa các chủ đề hơn là do hạn chế của mô hình. Kết quả này cho thấy Logistic Regression kết hợp với TF-IDF là một phương pháp hiệu quả và ổn định cho bài toán phân loại tin tức đa lớp, đồng thời đảm bảo khả năng tổng quát hóa tốt trên dữ liệu thực tế.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Nhìn chung, các lỗi phân loại chủ yếu xuất phát từ sự chồng chéo nội dung tự nhiên giữa các chủ đề hơn là do hạn chế của mô hình. Kết quả này cho ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "thấy Logistic Regression kết hợp với TF-IDF là một phương pháp hiệu quả và ổn định cho bài toán phân loại tin tức đa lớp, đồng thời đảm bảo khả năng tổng quát hóa tốt trên dữ liệu thực tế",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 269,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 270,
+    "text": "",
+    "style": "Normal",
+    "alignment": "LEFT (0)",
+    "runs": []
+  },
+  {
+    "index": 271,
+    "text": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+    "style": "Heading 1",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 272,
+    "text": "Trong khuôn khổ bài tập lớn môn Trí tuệ nhân tạo, nghiên cứu đã xây dựng và đánh giá các mô hình học máy cho bài toán phân loại tin tức đa lớp dựa trên tập dữ liệu văn bản gồm nhiều chủ đề khác nhau. Các mô hình tiêu biểu như Logistic Regression, Support Vector Machine và LightGBM được triển khai kết hợp với nhiều phương pháp biểu diễn văn bản, bao gồm TF-IDF, Word2Vec và GloVe, nhằm so sánh hiệu quả của từng hướng tiếp cận trong việc trích xuất và khai thác đặc trưng ngữ nghĩa.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong khuôn khổ bài tập lớn ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "môn",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": " Trí tuệ nhân tạo",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ", nghiên cứu đã xây dựng và đánh giá các mô hình học máy cho bài toán phân loại tin tức đa lớp dựa trên tập dữ liệu văn bản gồm nhiều chủ đề khác nhau. Các mô hình tiêu biểu như Logistic Regression, Support Vector Machine và LightGBM được triển khai kết hợp với nhiều phương pháp biểu diễn văn bản, bao gồm TF-IDF, Word2Vec và GloVe, nhằm so sánh hiệu quả của từng hướng tiếp cận trong việc trích xuất và khai thác đặc trưng ngữ nghĩa",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 273,
+    "text": "Kết quả thực nghiệm cho thấy lựa chọn phương pháp vector hóa văn bản có ảnh hưởng đáng kể đến hiệu năng của mô hình. Các mô hình sử dụng TF-IDF đạt kết quả ổn định và nhất quán trên cả tập huấn luyện, tập validation và tập kiểm tra, đặc biệt khi kết hợp với Logistic Regression và Linear SVM. Trong khi đó, các phương pháp embedding như Word2Vec và GloVe thể hiện tiềm năng trong việc nắm bắt thông tin ngữ nghĩa, nhưng hiệu quả phụ thuộc nhiều vào mô hình phân loại phía sau cũng như chất lượng biểu diễn trung bình của văn bản. Đáng chú ý, mô hình LightGBM kết hợp với GloVe đạt hiệu năng cao trên tập huấn luyện, tuy nhiên có dấu hiệu suy giảm trên tập validation và test, cho thấy nguy cơ overfitting.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Kết quả thực nghiệm cho thấy lựa chọn phương pháp vector hóa văn bản có ảnh hưởng đáng kể đến hiệu năng của mô hình. Các mô hình sử dụng TF-IDF đạt kết quả ổn định và nhất quán trên cả tập huấn luyện, tập validation và tập kiểm tra, đặc biệt khi kết hợp với Logistic Regression và Linear SVM. Trong khi đó, các phương pháp embedding như Word2Vec và GloVe thể hiện tiềm năng trong việc nắm bắt thông tin ngữ nghĩa, nhưng hiệu quả phụ thuộc nhiều vào mô hình phân loại phía sau cũng như chất lượng biểu diễn trung bình của văn bản. Đáng chú ý, mô hình LightGBM kết hợp với GloVe đạt hiệu năng cao trên tập huấn luyện, tuy nhiên có dấu hiệu suy giảm trên tập validation và test, cho thấy nguy cơ overfitting",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 274,
+    "text": "Việc đánh giá mô hình không chỉ dựa trên chỉ số Accuracy mà còn kết hợp các tiêu chí như Precision, Recall và F1-score giúp phản ánh toàn diện hơn hiệu năng phân loại trên từng lớp tin tức. Phân tích ma trận nhầm lẫn cho thấy mô hình nhìn chung phân loại tốt các chủ đề có đặc trưng rõ ràng, trong khi vẫn còn xảy ra nhầm lẫn giữa một số nhóm tin tức có nội dung ngữ nghĩa gần nhau, điển hình là giữa các chủ đề Business và Sci/Tech. Điều này phản ánh thách thức cố hữu của bài toán phân loại văn bản khi ranh giới ngữ nghĩa giữa các lớp không hoàn toàn tách biệt.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Việc đánh giá mô hình không chỉ dựa trên chỉ số Accuracy mà còn kết hợp các tiêu chí như Precision, Recall và F1-score giúp phản ánh toàn diện hơn hiệu năng phân loại trên từng lớp tin tức. Phân tích ma trận nhầm lẫn cho thấy mô hình nhìn chung phân loại tốt các chủ đề có đặc trưng rõ ràng, trong khi vẫn còn xảy ra nhầm lẫn giữa một số nhóm tin tức có nội dung ngữ nghĩa gần nhau, điển hình là giữa các chủ đề Business và Sci/Tech. Điều này phản ánh thách thức cố hữu của bài toán phân loại văn bản khi ranh giới ngữ nghĩa giữa các lớp không hoàn toàn tách biệt",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 275,
+    "text": "Mặc dù đạt được những kết quả tích cực, nghiên cứu vẫn tồn tại một số hạn chế. Thứ nhất, các phương pháp embedding được sử dụng ở mức cơ bản, chưa khai thác ngữ cảnh đầy đủ của câu và đoạn văn. Thứ hai, việc tối ưu siêu tham số cho các mô hình vẫn còn hạn chế do ràng buộc về thời gian và tài nguyên tính toán. Ngoài ra, tập dữ liệu được sử dụng có số lượng lớp và phạm vi chủ đề còn tương đối giới hạn, chưa phản ánh đầy đủ tính đa dạng của dữ liệu tin tức trong thực tế.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Mặc dù đạt được những kết quả tích cực, nghiên cứu vẫn tồn tại một số hạn chế. Thứ nhất, các phương pháp embedding được sử dụng ở mức cơ bản, chưa khai thác ngữ cảnh đầy đủ của câu và đoạn văn. Thứ hai, việc tối ưu siêu tham số cho các mô hình vẫn còn hạn chế do ràng buộc về thời gian và tài nguyên tính toán. Ngoài ra, tập ",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": "dữ liệu được sử dụng có số lượng lớp và phạm vi chủ đề còn tương đối giới hạn, chưa phản ánh đầy đủ tính đa dạng của dữ liệu tin tức trong thực tế",
+        "font": null,
+        "size": null,
+        "bold": null
+      },
+      {
+        "text": ".",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 276,
+    "text": "Trong tương lai, nghiên cứu có thể được mở rộng theo nhiều hướng. Trước hết, có thể áp dụng các mô hình biểu diễn ngữ cảnh tiên tiến như FastText, BERT hoặc các mô hình Transformer để cải thiện khả năng nắm bắt ngữ nghĩa sâu của văn bản. Bên cạnh đó, việc tối ưu siêu tham số một cách hệ thống và kết hợp các mô hình theo hướng ensemble có thể giúp nâng cao hiệu suất phân loại. Cuối cùng, mở rộng tập dữ liệu với nhiều chủ đề và nguồn tin khác nhau sẽ góp phần cải thiện khả năng tổng quát hóa của mô hình trong các ứng dụng phân loại tin tức thực tế.",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "Trong tương lai, nghiên cứu có thể được mở rộng theo nhiều hướng. Trước hết, có thể áp dụng các mô hình biểu diễn ngữ cảnh tiên tiến như FastText, BERT hoặc các mô hình Transformer để cải thiện khả năng nắm bắt ngữ nghĩa sâu của văn bản. Bên cạnh đó, việc tối ưu siêu tham số một cách hệ thống và kết hợp các mô hình theo hướng ensemble có thể giúp nâng cao hiệu suất phân loại. Cuối cùng, mở rộng tập dữ liệu với nhiều chủ đề và nguồn tin khác nhau sẽ góp phần cải thiện khả năng tổng quát hóa của mô hình trong các ứng dụng phân loại tin tức thực tế.",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 277,
+    "text": "TÀI LIỆU THAM KHẢO",
+    "style": "Tiêu đề",
+    "alignment": "None",
+    "runs": [
+      {
+        "text": "TÀI LIỆU THAM KHẢO",
+        "font": null,
+        "size": null,
+        "bold": null
+      }
+    ]
+  },
+  {
+    "index": 278,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  },
+  {
+    "index": 279,
+    "text": "",
+    "style": "Normal",
+    "alignment": "None",
+    "runs": []
+  }
+]

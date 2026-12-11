@@ -1,0 +1,15 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/uwlkny","index":10,"layout":{"id":"ly/6l8nehkz","name":"Blue white content"},"backgroundColor":"#FFFFFF","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/ixkjmd8j","kind":"textbox","name":"Section","position":{"left":64,"top":42,"width":1100,"height":25},"text":"BÀI TOÁN ỨNG DỤNG","style":{"fontSize":14.67,"color":"#1764DC","bold":true}},
+{"id":"sh/50v2xs7a","kind":"textbox","name":"Title","position":{"left":64,"top":78,"width":1150,"height":60},"text":"Phát biểu bài toán dưới dạng tìm kiếm","style":{"fontSize":42.67,"color":"#142644","bold":true}},
+{"id":"sh/4zm1onqp","kind":"textbox","name":"Subtitle","position":{"left":64,"top":146,"width":1140,"height":56},"text":"Mỗi trạng thái phải ghi cả vị trí hiện tại và tập ô đã thăm","style":{"fontSize":22.67,"color":"#526782"}},
+{"id":"sh/r2dkz2pg","kind":"textbox","name":"Source footnote","position":{"left":64,"top":638,"width":1136,"height":22},"text":"Nguồn: bài giảng tìm kiếm mù và mô hình hóa của nhóm","style":{"fontSize":12.67,"color":"#526782"},"geometry":"rect","lineWidth":0},
+{"id":"sh/614jqx8v","kind":"textbox","name":"Panel heading","position":{"left":78,"top":231,"width":530,"height":36},"text":"Trạng thái ban đầu","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/t4v21c7m","kind":"textbox","name":"Text","position":{"left":78,"top":277,"width":530,"height":93},"text":"Quân mã ở ô s. path = [s]. Chỉ đánh dấu ô s đã thăm.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/s3m1s7q1","kind":"textbox","name":"Panel heading","position":{"left":674,"top":231,"width":530,"height":36},"text":"Phép chuyển trạng thái","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/f6xk32pc","kind":"textbox","name":"Text","position":{"left":674,"top":277,"width":530,"height":93},"text":"Chọn một đỉnh kề chưa thăm, thêm vào path và cập nhật visited.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/e5ojux8r","kind":"textbox","name":"Panel heading","position":{"left":78,"top":419,"width":530,"height":36},"text":"Kiểm tra đích","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/cvex87ut","kind":"textbox","name":"Text","position":{"left":78,"top":465,"width":530,"height":114},"text":"Tour mở: path chứa đủ m×n ô. Tour kín: thêm cạnh nối ô cuối với s.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0},
+{"id":"sh/xwnyhsve","kind":"textbox","name":"Panel heading","position":{"left":674,"top":419,"width":530,"height":36},"text":"Kết quả mong muốn","style":{"fontSize":29.33,"color":"#1764DC","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/atwf6xcn","kind":"textbox","name":"Text","position":{"left":674,"top":465,"width":530,"height":114},"text":"Một hành trình hợp lệ. Mọi lời giải đầy đủ đều có cùng số bước.","style":{"fontSize":26.67,"color":"#142644"},"geometry":"rect","lineWidth":0}
+]}

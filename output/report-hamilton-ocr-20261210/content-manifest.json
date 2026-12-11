@@ -1,0 +1,748 @@
+{
+  "chapters": [
+    [
+      1,
+      "Bài toán, cơ sở lý thuyết và hướng giải quyết"
+    ],
+    [
+      2,
+      "Dữ liệu thử nghiệm và luồng hoạt động của chương trình"
+    ],
+    [
+      3,
+      "Kết quả nghiên cứu, thực nghiệm và đánh giá bài toán mã đi tuần"
+    ],
+    [
+      4,
+      "Bài toán nhận dạng và bộ dữ liệu sử dụng"
+    ],
+    [
+      5,
+      "Thuật toán và luồng nhận dạng OCR"
+    ],
+    [
+      6,
+      "Kết quả nghiên cứu UIT-HWDB và đánh giá các mô hình của nhóm"
+    ]
+  ],
+  "figures": [
+    {
+      "number": "1.1",
+      "title": "Các nước đi hợp lệ của quân mã ở một ô trong bàn 8×8",
+      "source": "nhóm minh họa theo luật di chuyển",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-moves.png"
+    },
+    {
+      "number": "1.2",
+      "title": "Bàn 3×3 và đồ thị tương ứng với đỉnh giữa cô lập",
+      "source": "nhóm dựng từ danh sách cạnh; đối chiếu [10]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-graph3.png"
+    },
+    {
+      "number": "1.3",
+      "title": "Ví dụ hai ô cùng bậc và cách xét thêm một bước",
+      "source": "nhóm tính trên bàn 8×8 theo mô tả ở [10]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-tie.png"
+    },
+    {
+      "number": "2.1",
+      "title": "Luồng tìm kiếm có thứ tự và quay lui",
+      "source": "nhóm xây dựng từ chương trình [13]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-flow.png"
+    },
+    {
+      "number": "2.2",
+      "title": "Hành trình kín tìm được từ ô 0 trên bàn 8×8",
+      "source": "thử nghiệm bổ sung của nhóm [13]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-tour.png"
+    },
+    {
+      "number": "3.1",
+      "title": "Tỷ lệ tìm được hành trình trong giới hạn của từng cách giải",
+      "source": "nhóm tổng hợp từ [13]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\h-success.png"
+    },
+    {
+      "number": "4.1",
+      "title": "Một dòng trong tập kiểm tra có nét nối và dấu nhỏ",
+      "source": "UIT-HWDB, ví dụ nhóm sử dụng trong đánh giá",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\error.png"
+    },
+    {
+      "number": "4.2",
+      "title": "Quá trình tạo UIT-HWDB từ nét viết, cường độ ảnh và nhãn",
+      "source": "nhóm vẽ lại theo mục IV của [1]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-transfer.png"
+    },
+    {
+      "number": "4.3",
+      "title": "Tỷ lệ chia huấn luyện, kiểm định và kiểm tra ở ba mức ảnh",
+      "source": "nhóm tổng hợp từ [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-ocr-12424tn\\assets\\split_ratio.png"
+    },
+    {
+      "number": "5.1",
+      "title": "Ảnh dòng dùng để minh họa luồng nhận dạng",
+      "source": "UIT-HWDB, mẫu kiểm tra trong [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\input.png"
+    },
+    {
+      "number": "5.2",
+      "title": "Ảnh mẫu từ kích thước gốc đến chuỗi đặc trưng",
+      "source": "nhóm ghi nhận trực tiếp từ CRNN–BiLSTM",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-trace.png"
+    },
+    {
+      "number": "5.3",
+      "title": "Ví dụ giải mã phần đầu câu thành từ “thành”",
+      "source": "nhóm ghi nhận từ dự đoán của CRNN–BiLSTM; phép gộp theo [2]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-ctc.png"
+    },
+    {
+      "number": "5.4",
+      "title": "Ảnh đoạn và các dải chữ tìm theo lượng mực",
+      "source": "nhóm chạy thuật toán tách dải đang dùng trên một ảnh kiểm tra",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\paragraph-lines.png"
+    },
+    {
+      "number": "5.5",
+      "title": "Hai giai đoạn học và vị trí sử dụng các tập dữ liệu",
+      "source": "nhóm xây dựng theo cấu hình thực nghiệm [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-train.png"
+    },
+    {
+      "number": "6.1",
+      "title": "CER trung bình kiểm định theo lượt học của năm mô hình",
+      "source": "nhóm tổng hợp nhật ký huấn luyện [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-learning.png"
+    },
+    {
+      "number": "6.2",
+      "title": "CER trung bình trên tập kiểm tra của năm mô hình",
+      "source": "nhóm tổng hợp từ [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-macro.png"
+    },
+    {
+      "number": "6.3",
+      "title": "So sánh CER riêng cho ảnh từ, dòng và đoạn",
+      "source": "nhóm tổng hợp từ [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\o-levels.png"
+    },
+    {
+      "number": "6.4",
+      "title": "Một dòng được CRNN–BiLSTM đọc đúng hoàn toàn",
+      "source": "mẫu kiểm tra và dự đoán trong [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\input.png"
+    },
+    {
+      "number": "6.5",
+      "title": "Ví dụ dấu trong từ “bé” bị mô hình đọc thành “bế”",
+      "source": "mẫu kiểm tra và dự đoán trong [14]",
+      "file": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\output\\report-hamilton-ocr-20261210\\assets\\error.png"
+    }
+  ],
+  "tables": [
+    {
+      "number": "1.1",
+      "title": "Hai dạng yêu cầu của bài toán mã đi tuần",
+      "headers": [
+        "Đặc điểm",
+        "Đường đi Hamilton",
+        "Chu trình Hamilton"
+      ],
+      "rows": [
+        [
+          "Ô được thăm",
+          "Mỗi ô đúng một lần",
+          "Mỗi ô đúng một lần"
+        ],
+        [
+          "Số bước trên bàn 8×8",
+          "63",
+          "64, kể cả bước trở về"
+        ],
+        [
+          "Điều kiện ở cuối",
+          "Đã thăm đủ 64 ô",
+          "Đã thăm đủ và nối được về ô đầu"
+        ]
+      ]
+    },
+    {
+      "number": "2.1",
+      "title": "Các cấu hình trong bộ thử nghiệm của nhóm",
+      "headers": [
+        "Bàn cờ",
+        "Số đỉnh",
+        "Số cạnh vô hướng",
+        "Số ô xuất phát"
+      ],
+      "rows": [
+        [
+          "5×5",
+          25,
+          48,
+          25
+        ],
+        [
+          "6×6",
+          36,
+          80,
+          36
+        ],
+        [
+          "8×8",
+          64,
+          168,
+          64
+        ]
+      ]
+    },
+    {
+      "number": "2.2",
+      "title": "Thông tin chương trình lưu khi tìm kiếm",
+      "headers": [
+        "Thành phần",
+        "Ý nghĩa",
+        "Cách sử dụng"
+      ],
+      "rows": [
+        [
+          "Danh sách kề",
+          "Các ô có thể đến bằng một nước mã",
+          "Được sinh một lần cho mỗi bàn"
+        ],
+        [
+          "visited",
+          "Ô đã xuất hiện trong hành trình",
+          "Đánh dấu khi đi, bỏ dấu khi quay lui"
+        ],
+        [
+          "path",
+          "Thứ tự các ô đã đi",
+          "Lưu lời giải và khôi phục nhánh"
+        ],
+        [
+          "nodes, backtracks",
+          "Số nút đã xét, số lần quay lui",
+          "Đánh giá lượng tìm kiếm"
+        ],
+        [
+          "Trạng thái dừng",
+          "Tìm thấy, ngõ cụt, duyệt hết hoặc giới hạn",
+          "Diễn giải kết quả đúng phạm vi"
+        ]
+      ]
+    },
+    {
+      "number": "3.1",
+      "title": "Tóm tắt kết quả của Pohl",
+      "headers": [
+        "Nội dung trong bài báo",
+        "Kết quả tác giả báo cáo"
+      ],
+      "rows": [
+        [
+          "Warnsdorff với 5 thứ tự nước đi",
+          "12 lần thất bại tổng cộng khi thử mọi ô 8×8"
+        ],
+        [
+          "Xét thêm một mức khi hòa",
+          "Tìm được hành trình từ mọi ô trên bàn 8×8"
+        ],
+        [
+          "Bàn lớn hơn",
+          "Tìm được lời giải cho 20×20 và 40×40"
+        ],
+        [
+          "Phạm vi kết luận",
+          "Kết quả thực nghiệm, không bảo đảm cho mọi đồ thị"
+        ]
+      ]
+    },
+    {
+      "number": "3.2",
+      "title": "Số trường hợp theo trạng thái dừng",
+      "headers": [
+        "Bàn",
+        "Cách giải",
+        "Tìm được",
+        "Chạm giới hạn",
+        "Ngõ cụt tham lam"
+      ],
+      "rows": [
+        [
+          "5×5",
+          "DFS cố định",
+          "5/25",
+          20,
+          0
+        ],
+        [
+          "5×5",
+          "Warnsdorff",
+          "12/25",
+          0,
+          13
+        ],
+        [
+          "5×5",
+          "Warnsdorff + quay lui",
+          "13/25",
+          12,
+          0
+        ],
+        [
+          "6×6",
+          "DFS cố định",
+          "4/36",
+          32,
+          0
+        ],
+        [
+          "6×6",
+          "Warnsdorff",
+          "35/36",
+          0,
+          1
+        ],
+        [
+          "6×6",
+          "Warnsdorff + quay lui",
+          "36/36",
+          0,
+          0
+        ],
+        [
+          "8×8",
+          "DFS cố định",
+          "0/64",
+          64,
+          0
+        ],
+        [
+          "8×8",
+          "Warnsdorff",
+          "63/64",
+          0,
+          1
+        ],
+        [
+          "8×8",
+          "Warnsdorff + quay lui",
+          "64/64",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "number": "3.3",
+      "title": "Kết quả hành trình mở trên bàn 8×8",
+      "headers": [
+        "Cách giải",
+        "Tìm được",
+        "Số nút trung vị",
+        "Thời gian trung vị (ms)"
+      ],
+      "rows": [
+        [
+          "DFS cố định",
+          "0/64",
+          "20.000",
+          "11,982"
+        ],
+        [
+          "Warnsdorff",
+          "63/64",
+          "64",
+          "0,186"
+        ],
+        [
+          "Warnsdorff + quay lui",
+          "64/64",
+          "64",
+          "0,192"
+        ]
+      ]
+    },
+    {
+      "number": "4.1",
+      "title": "Số lượng ảnh trong cách chia dữ liệu của nhóm",
+      "headers": [
+        "Loại ảnh",
+        "Huấn luyện",
+        "Kiểm định",
+        "Kiểm tra",
+        "Tổng"
+      ],
+      "rows": [
+        [
+          "Từ",
+          "83.614",
+          "9.111",
+          "18.020",
+          "110.745"
+        ],
+        [
+          "Dòng",
+          "5.475",
+          "574",
+          "1.224",
+          "7.273"
+        ],
+        [
+          "Đoạn",
+          "860",
+          "93",
+          "191",
+          "1.144"
+        ]
+      ]
+    },
+    {
+      "number": "5.1",
+      "title": "Kích thước dữ liệu của ảnh mẫu qua CNN",
+      "headers": [
+        "Vị trí",
+        "Chiều cao",
+        "Chiều rộng",
+        "Số kênh"
+      ],
+      "rows": [
+        [
+          "Ảnh xám đầu vào",
+          80,
+          908,
+          1
+        ],
+        [
+          "Sau khối CNN 1",
+          40,
+          454,
+          32
+        ],
+        [
+          "Sau khối CNN 2",
+          20,
+          227,
+          64
+        ],
+        [
+          "Sau khối CNN 3",
+          10,
+          227,
+          128
+        ],
+        [
+          "Sau khối CNN 4",
+          5,
+          227,
+          192
+        ],
+        [
+          "Sau khối CNN 5",
+          1,
+          227,
+          256
+        ]
+      ]
+    },
+    {
+      "number": "5.2",
+      "title": "Năm kiến trúc được đối chiếu trong báo cáo",
+      "headers": [
+        "Mô hình",
+        "Thành phần chính",
+        "Số tham số"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          "CNN + BiLSTM 2 tầng, 128 mỗi chiều",
+          "1.602.356"
+        ],
+        [
+          "CRNN–BiGRU",
+          "CNN + BiGRU 2 tầng, 128 mỗi chiều",
+          "1.404.724"
+        ],
+        [
+          "ContextHTR",
+          "CNN có nhánh dư + BiLSTM + attention",
+          "3.615.668"
+        ],
+        [
+          "CNN–TCN",
+          "CNN + 4 khối TCN, độ giãn 1/2/4/8",
+          "2.390.836"
+        ],
+        [
+          "HTR–ConvText",
+          "CNN + TCN + dự đoán ngữ cảnh 384 chiều",
+          "2.654.388"
+        ]
+      ]
+    },
+    {
+      "number": "6.1",
+      "title": "Kết quả gốc của các mô hình trên UIT-HWDB (%)",
+      "headers": [
+        "Mô hình tác giả",
+        "CER từ",
+        "WER từ",
+        "CER dòng",
+        "WER dòng"
+      ],
+      "rows": [
+        [
+          "CRNN",
+          "9,93",
+          "20,76",
+          "31,23",
+          "100,00"
+        ],
+        [
+          "BiCRNN",
+          "8,07",
+          "18,08",
+          "11,76",
+          "30,94"
+        ],
+        [
+          "NRTR",
+          "8,25",
+          "21,31",
+          "49,72",
+          "91,70"
+        ],
+        [
+          "TransformerOCR",
+          "5,29",
+          "10,37",
+          "11,42",
+          "21,67"
+        ],
+        [
+          "AED",
+          "6,70",
+          "14,68",
+          "12,53",
+          "35,31"
+        ]
+      ]
+    },
+    {
+      "number": "6.2",
+      "title": "Quá trình học hoàn tất và lựa chọn trọng số",
+      "headers": [
+        "Mô hình",
+        "Lượt từ / dòng–đoạn",
+        "Lượt được chọn",
+        "CER kiểm định (%)"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          "5 / 60",
+          28,
+          "11,82"
+        ],
+        [
+          "CRNN–BiGRU",
+          "5 / 60",
+          55,
+          "11,69"
+        ],
+        [
+          "ContextHTR",
+          "5 / 60",
+          9,
+          "12,30"
+        ],
+        [
+          "CNN–TCN",
+          "5 / 60",
+          55,
+          "13,83"
+        ],
+        [
+          "HTR–ConvText",
+          "5 / 60",
+          52,
+          "14,00"
+        ]
+      ]
+    },
+    {
+      "number": "6.3",
+      "title": "CER của năm mô hình trên tập kiểm tra (%)",
+      "headers": [
+        "Mô hình",
+        "CER từ",
+        "CER dòng",
+        "CER đoạn",
+        "CER trung bình"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          "16,78",
+          "7,29",
+          "14,40",
+          "12,82"
+        ],
+        [
+          "CRNN–BiGRU",
+          "17,16",
+          "7,06",
+          "14,45",
+          "12,89"
+        ],
+        [
+          "ContextHTR",
+          "18,85",
+          "7,46",
+          "14,02",
+          "13,44"
+        ],
+        [
+          "CNN–TCN",
+          "23,37",
+          "6,94",
+          "14,14",
+          "14,82"
+        ],
+        [
+          "HTR–ConvText",
+          "23,49",
+          "6,99",
+          "14,04",
+          "14,84"
+        ]
+      ]
+    },
+    {
+      "number": "6.4",
+      "title": "WER trên tập kiểm tra (%)",
+      "headers": [
+        "Mô hình",
+        "WER từ",
+        "WER dòng",
+        "WER đoạn"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          "38,95",
+          "21,99",
+          "33,90"
+        ],
+        [
+          "CRNN–BiGRU",
+          "39,05",
+          "21,59",
+          "34,40"
+        ],
+        [
+          "ContextHTR",
+          "43,35",
+          "22,78",
+          "33,55"
+        ],
+        [
+          "CNN–TCN",
+          "54,05",
+          "21,32",
+          "33,48"
+        ],
+        [
+          "HTR–ConvText",
+          "54,27",
+          "21,57",
+          "33,59"
+        ]
+      ]
+    },
+    {
+      "number": "6.5",
+      "title": "Tỷ lệ ảnh được nhận dạng đúng hoàn toàn (%)",
+      "headers": [
+        "Mô hình",
+        "Khớp ảnh từ",
+        "Khớp ảnh dòng",
+        "Khớp ảnh đoạn"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          "62,01",
+          "14,71",
+          "0,00"
+        ],
+        [
+          "CRNN–BiGRU",
+          "62,14",
+          "14,22",
+          "0,00"
+        ],
+        [
+          "ContextHTR",
+          "57,15",
+          "13,56",
+          "0,52"
+        ],
+        [
+          "CNN–TCN",
+          "47,84",
+          "14,54",
+          "0,00"
+        ],
+        [
+          "HTR–ConvText",
+          "47,80",
+          "13,07",
+          "0,00"
+        ]
+      ]
+    },
+    {
+      "number": "A.1",
+      "title": "Định danh trọng số dùng cho bảng kết quả OCR",
+      "headers": [
+        "Mô hình",
+        "Lượt chọn",
+        "SHA-256 trọng số, rút gọn"
+      ],
+      "rows": [
+        [
+          "CRNN–BiLSTM",
+          28,
+          "19e5e7fe94b0afc5…"
+        ],
+        [
+          "CRNN–BiGRU",
+          55,
+          "fe4f95d74416d661…"
+        ],
+        [
+          "ContextHTR",
+          9,
+          "86538dea65189501…"
+        ],
+        [
+          "CNN–TCN",
+          55,
+          "2d5b250b5597f54e…"
+        ],
+        [
+          "HTR–ConvText",
+          52,
+          "25659465e614a60a…"
+        ]
+      ]
+    }
+  ],
+  "preserved_parts": 37,
+  "reference_sha256": "da7854972d175ae81d31d3d1ac862c725cc52f1ff221e693fa91ffa42f7e83ef"
+}

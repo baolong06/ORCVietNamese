@@ -1,0 +1,60 @@
+{
+  "image": "E:\\AI_thucchien\\Baitaplon\\Recognizing-Vietnamese-handwriting\\dataset\\UIT_HWDB_line\\UIT_HWDB_line\\train_data\\1\\9.jpg",
+  "original_size": [
+    2048,
+    181
+  ],
+  "normalized_size": [
+    908,
+    80
+  ],
+  "input_shape": [
+    1,
+    1,
+    80,
+    908
+  ],
+  "feature_shape": [
+    1,
+    227,
+    256
+  ],
+  "sequence_shape": [
+    1,
+    227,
+    256
+  ],
+  "logit_shape": [
+    1,
+    227,
+    212
+  ],
+  "alphabet_size": 211,
+  "text": "thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.",
+  "top1_prefix_groups": [
+    {
+      "symbol": "t",
+      "frames": 1
+    },
+    {
+      "symbol": "h",
+      "frames": 1
+    },
+    {
+      "symbol": "blank",
+      "frames": 15
+    },
+    {
+      "symbol": "à",
+      "frames": 1
+    },
+    {
+      "symbol": "n",
+      "frames": 2
+    },
+    {
+      "symbol": "h",
+      "frames": 2
+    }
+  ]
+}

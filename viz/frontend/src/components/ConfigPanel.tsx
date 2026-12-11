@@ -1,24 +1,23 @@
-import { Wand2, Gauge, Terminal } from "lucide-react";
+import { Gauge } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { RadioGroup, RadioCard } from "@/components/ui/radio-group";
-import { Switch } from "@/components/ui/switch";
 
 export type ConfigValues = {
   model: string;
-  usePreprocess: boolean;
-  showRaw: boolean;
+  visualOnly: boolean;
+  inputUnit: "word" | "line" | "paragraph";
 };
 
 type Props = {
-  models: { key: string; label: string; description: string }[];
+  models: { key: string; label: string; description: string; disabled?: boolean; supportsLLM?: boolean }[];
   value: ConfigValues;
   onChange: (next: ConfigValues) => void;
 };
 
 export function ConfigPanel({ models, value, onChange }: Props) {
   const setModel = (model: string) => onChange({ ...value, model });
-  const setPrep = (usePreprocess: boolean) => onChange({ ...value, usePreprocess });
-  const setRaw = (showRaw: boolean) => onChange({ ...value, showRaw });
+  const supportsLLM = Boolean(models.find(model => model.key === value.model)?.supportsLLM)
+    && value.inputUnit !== "paragraph";
 
   return (
     <Card>
@@ -27,7 +26,7 @@ export function ConfigPanel({ models, value, onChange }: Props) {
           <CardTitle className="flex items-center gap-2">
             <Gauge className="h-4 w-4 text-lavender-500" /> Model & processing
           </CardTitle>
-          <CardDescription>Pick an architecture and tune the input pipeline.</CardDescription>
+          <CardDescription>Chọn mô hình OCR đã sẵn sàng để nhận dạng và đối chiếu.</CardDescription>
         </div>
       </CardHeader>
 
@@ -38,53 +37,28 @@ export function ConfigPanel({ models, value, onChange }: Props) {
             value={m.key}
             label={m.label}
             description={m.description}
+            disabled={m.disabled}
+            className={m.disabled ? "cursor-not-allowed opacity-60" : undefined}
           />
         ))}
       </RadioGroup>
 
-      <div className="mt-5 space-y-3">
-        <ToggleRow
-          icon={<Wand2 className="h-4 w-4 text-lavender-500" />}
-          title="Adaptive thresholding"
-          subtitle="Cleans uneven lighting and shadows before OCR."
-          checked={value.usePreprocess}
-          onChange={setPrep}
-        />
-        <ToggleRow
-          icon={<Terminal className="h-4 w-4 text-lavender-500" />}
-          title="Show raw logs"
-          subtitle="Display the last 3 KB of infer_rec.py output."
-          checked={value.showRaw}
-          onChange={setRaw}
-        />
-      </div>
-    </Card>
-  );
-}
+      <label className="mt-4 flex items-center gap-2 text-sm text-ink">Loại ảnh
+        <select value={value.inputUnit} onChange={event => onChange({ ...value, inputUnit: event.target.value as ConfigValues["inputUnit"] })}
+          className="rounded-lg border border-lavender-100 bg-white p-2">
+          <option value="word">Word · ảnh từ</option><option value="line">Line · ảnh dòng</option>
+          <option value="paragraph">Paragraph · ảnh đoạn</option>
+        </select>
+      </label>
 
-function ToggleRow({
-  icon,
-  title,
-  subtitle,
-  checked,
-  onChange,
-}: {
-  icon: React.ReactNode;
-  title: string;
-  subtitle: string;
-  checked: boolean;
-  onChange: (next: boolean) => void;
-}) {
-  return (
-    <label className="flex cursor-pointer items-start justify-between gap-4 rounded-2xl border border-lavender-100 bg-white/60 p-3 transition-colors hover:bg-lavender-50/60">
-      <span className="flex items-start gap-3">
-        <span className="mt-0.5">{icon}</span>
-        <span className="flex flex-col">
-          <span className="text-sm font-medium text-ink">{title}</span>
-          <span className="text-xs text-ink-muted">{subtitle}</span>
-        </span>
-      </span>
-      <Switch checked={checked} onCheckedChange={onChange} />
-    </label>
+      <label className="mt-4 flex items-center gap-2 text-sm text-ink">
+        <input type="checkbox" checked={value.visualOnly || !supportsLLM}
+          disabled={!supportsLLM}
+          onChange={event => onChange({ ...value, visualOnly: event.target.checked })} />
+        OCR thuần · không LLM
+      </label>
+      {supportsLLM ? <p className="mt-1 text-xs text-ink-muted">Bỏ chọn để dùng LLM hỗ trợ từ văn bản OCR; ảnh không được gửi đến API.</p> : null}
+
+    </Card>
   );
 }

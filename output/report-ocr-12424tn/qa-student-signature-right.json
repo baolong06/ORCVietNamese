@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh_can_deu.docx",
+  "output": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN_5_mo_hinh_can_deu_chu_ky_phai.docx",
+  "changed_paragraphs": [
+    "Hưng Yên, tháng 12 năm 2026",
+    "Sinh viên thực hiện",
+    "Lương Bảo Long                         Lương Trung Chiến"
+  ],
+  "alignment": "right",
+  "pages": 34,
+  "only_changed_rendered_page": 3,
+  "other_pages_pixel_identical": 33,
+  "sha256": "da7854972d175ae81d31d3d1ac862c725cc52f1ff221e693fa91ffa42f7e83ef"
+}

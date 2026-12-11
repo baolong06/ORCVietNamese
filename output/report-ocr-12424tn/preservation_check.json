@@ -1,0 +1,11 @@
+{
+  "parts_checked": [
+    "word/header2.xml",
+    "word/header1.xml",
+    "word/footer1.xml",
+    "word/theme/theme1.xml",
+    "word/numbering.xml",
+    "word/styles.xml"
+  ],
+  "changed": []
+}

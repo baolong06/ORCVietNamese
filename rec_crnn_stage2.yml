@@ -40,8 +40,8 @@ Eval:
     - RecResizeImg:
         image_shape:
         - 3
-        - 48
-        - 800
+        - 32
+        - 960
     - KeepKeys:
         keep_keys:
         - image

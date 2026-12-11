@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/button";
 
 const STATS = [
   { value: "UIT-HWDB", label: "Bộ dữ liệu chữ viết tay" },
-  { value: "7,273", label: "Mẫu dòng văn bản" },
-  { value: "163", label: "Đầu ra CTC của checkpoint" },
-  { value: "2 mô hình", label: "CRNN · SVTR baseline" },
+  { value: "119.162", label: "Ảnh từ, dòng và đoạn" },
+  { value: "6 mô hình", label: "Đã train và đánh giá test" },
+  { value: "12,82%", label: "Macro CER test tốt nhất" },
 ];
 
 export function Hero() {
@@ -17,7 +17,7 @@ export function Hero() {
       <div className="mx-auto w-full max-w-6xl px-4 py-16 text-center sm:px-6 sm:py-24">
         <span className="pill mx-auto">
           <Sparkles className="h-3.5 w-3.5" />
-          Đồ án DS107 · Nhận dạng chữ viết tay tiếng Việt
+          Nhận dạng chữ viết tay tiếng Việt
         </span>
 
         <h1 className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight text-ink sm:text-6xl">
@@ -28,9 +28,8 @@ export function Hero() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
-          Hệ thống nhận dạng chữ viết tay tiếng Việt hiệu năng cao, xây dựng
-          trên bộ dữ liệu UIT-HWDB và engine PaddleOCR, so sánh hai kiến trúc
-          CRNN và SVTR với chiến lược 2-Stage Fine-Tuning.
+          Nhận dạng chữ viết tay tiếng Việt và đối chiếu sáu mô hình được
+          huấn luyện từ đầu trên ảnh từ, ảnh dòng và ảnh đoạn UIT-HWDB.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

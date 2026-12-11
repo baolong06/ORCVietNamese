@@ -91,8 +91,8 @@ export function BenchmarkSection() {
       <SectionHeading
         eyebrow="Chương 6 · Kết quả & Thảo luận"
         eyebrowIcon={<BarChart3 className="h-3.5 w-3.5" />}
-        title="Performance Benchmarks"
-        description="Kết quả đánh giá trên tập kiểm thử UIT-HWDB-line cho thấy SVTR vượt trội trên toàn bộ các chỉ số so với baseline CRNN."
+        title="Kết quả tham chiếu CRNN và SVTR"
+        description="Số liệu lịch sử của báo cáo trước, dùng cách chia dữ liệu khác. Điểm test của sáu mô hình mới nằm trong bảng so sánh ở phần demo phía trên."
       />
 
       {/* Comparison table */}
@@ -182,17 +182,16 @@ export function BenchmarkSection() {
             <Trophy className="h-5 w-5" />
           </span>
           <h3 className="font-display text-base font-semibold text-ink">
-            Kết luận: SVTR là lựa chọn tối ưu
+            SVTR trong thí nghiệm tham chiếu
           </h3>
         </div>
         <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-          SVTR thể hiện ưu thế trên mọi chỉ số đánh giá: khoảng cách chỉnh sửa
+          Trong báo cáo tham chiếu, SVTR thể hiện ưu thế: khoảng cách chỉnh sửa
           chuẩn hóa (NED 0.095) thấp hơn gần 4 lần so với CRNN (0.374), độ tin
           cậy đạt 92.7% so với 61.3%. Về quá trình huấn luyện, SVTR hội tụ Loss
           xuống mức 15–20 trong khi CRNN dừng ở khoảng 90. Việc kết hợp kiến
           trúc Transformer thuần thị giác với chiến lược 2-Stage Fine-Tuning
-          giúp hệ thống đạt hiệu năng nhận diện chữ viết tay tiếng Việt mạnh
-          mẽ nhất trên tập dữ liệu thử nghiệm.
+          thuộc thực nghiệm lịch sử, không phải kết quả của sáu checkpoint mới trên demo.
         </p>
       </div>
     </section>

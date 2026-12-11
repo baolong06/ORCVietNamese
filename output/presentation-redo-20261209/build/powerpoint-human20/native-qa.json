@@ -1,0 +1,40 @@
+{
+  "slides": 20,
+  "overflow": [
+    {
+      "slide": 2,
+      "shape": "Text",
+      "text": "Cách chọn nước đi quyết định khả năng đi hết bàn cờ",
+      "height": 48.75,
+      "boundHeight": 55.2
+    },
+    {
+      "slide": 3,
+      "shape": "Panel heading",
+      "text": "Minh họa 5 nước đi trên bàn 5×5",
+      "height": 22.5,
+      "boundHeight": 43.2
+    },
+    {
+      "slide": 3,
+      "shape": "Panel heading",
+      "text": "Điều kiện của hành trình",
+      "height": 27.75,
+      "boundHeight": 52.8
+    },
+    {
+      "slide": 4,
+      "shape": "Text",
+      "text": "Nếu để những ô ít lối đi đến cuối, quân mã có thể không còn đường vào các ô đó.",
+      "height": 73.5,
+      "boundHeight": 79.2
+    },
+    {
+      "slide": 7,
+      "shape": "Panel heading",
+      "text": "Quay lui kết hợp Warnsdorff",
+      "height": 21.75,
+      "boundHeight": 40.8
+    }
+  ]
+}

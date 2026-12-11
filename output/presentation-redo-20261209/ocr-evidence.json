@@ -1,0 +1,774 @@
+{
+  "protocol": {
+    "version": 2,
+    "smoke": false,
+    "models": [
+      "crnn_lstm_v1",
+      "crnn_gru_v1",
+      "context_htr_v1",
+      "cnn_tcn_v1",
+      "htr_convtext_v1",
+      "cnn_transformer_v1"
+    ],
+    "dataset_summary": {
+      "version": 2,
+      "corpora": [
+        "word",
+        "line",
+        "paragraph"
+      ],
+      "total_images": 119162,
+      "total_by_kind": {
+        "word": 110745,
+        "line": 7273,
+        "paragraph": 1144
+      },
+      "split_counts": {
+        "train": {
+          "word": 83614,
+          "line": 5475,
+          "paragraph": 860
+        },
+        "val": {
+          "word": 9111,
+          "line": 574,
+          "paragraph": 93
+        },
+        "test": {
+          "word": 18020,
+          "line": 1224,
+          "paragraph": 191
+        }
+      },
+      "excluded_images": 0,
+      "group_counts": {
+        "train": 70,
+        "val": 8,
+        "test": 5
+      },
+      "shared_source_grouping_sha256": "d5254670025627764565bcfb8c14307a1df6cf4d171fbc5336088837e0644b01",
+      "alphabet_size": 211,
+      "original_test_kept_heldout": true,
+      "test_overlap_train_documents": "held out with their source group, never discarded or trained",
+      "paragraph_pipeline": "image-only row projection; full paragraph transcript CTC; no reference-based line boundaries",
+      "paragraph_detected_lines": {
+        "7": 341,
+        "5": 145,
+        "4": 45,
+        "8": 159,
+        "9": 53,
+        "3": 23,
+        "6": 318,
+        "2": 42,
+        "10": 11,
+        "11": 3,
+        "1": 2,
+        "12": 2
+      },
+      "files_sha256": {
+        "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+        "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+        "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+        "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+        "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+        "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+        "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+        "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+        "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+        "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+        "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b"
+      },
+      "source_windows_summary_sha256": "cf76837e0b1325c206111601c711d28483c7b0acf660f6beadaaadfe5fcdecd2",
+      "source_files_sha256": {
+        "all.jsonl": "0c62863973b4dec75e67b354ccf9989ba3a6867a699cea08b49962b944022cca",
+        "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+        "line_test.jsonl": "9099bd693b68e6135d264f1395247c7af4af5254a58ac6af13ea2955327e2d27",
+        "line_train.jsonl": "0c8434214ac85bb0b8928906115cbda6836659961bbaec86768f3fd1fdfadb04",
+        "line_val.jsonl": "c0eaaf4e9a5fbabe8cd0901be53e207574989bd45d2868b2870b383aaeb71fe6",
+        "paragraph_test.jsonl": "72a53c3301a85faf5bd9df3098fecde40f0533ef525df2d08c393f9d6038b8cb",
+        "paragraph_train.jsonl": "bd3805b7b2da06299e070ee3dc0a16b0e3133dd07dbb80a6d68538ca00cb5b26",
+        "paragraph_val.jsonl": "7ca67b2d491e14df50ce1df24121e08a172a99120cb76078ad68adc09fd7ab3c",
+        "word_test.jsonl": "1882d601e209a16937336410f3b840799379d5079ac4c2c700437f548fa8b1a6",
+        "word_train.jsonl": "2b960bb94a15d7d4e71648bd534ef6ca848db044a036fd30a0057d75cfd2fd49",
+        "word_val.jsonl": "cc5c1e902995604ee74e66d89d524009d730425e4973d1b5b863ec048b92bb8c"
+      },
+      "path_format": "@DATASET@ relative; resolve and rehash inside Kaggle"
+    },
+    "manifest_sha256": {
+      "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+      "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+      "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+      "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+      "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+      "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+      "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+      "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+      "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+      "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+      "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b"
+    },
+    "word_epochs": 5,
+    "joint_epochs": 60,
+    "default_model": "crnn_lstm_v1"
+  },
+  "models": {
+    "crnn_lstm_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.16004742145820983,
+            "wer": 0.3842607836680935,
+            "exact_match": 0.62155636044342,
+            "character_errors": 4860,
+            "word_errors": 3501,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.05749229342622992,
+            "wer": 0.1902185674096516,
+            "exact_match": 0.13414634146341464,
+            "character_errors": 2294,
+            "word_errors": 1758,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.1371110791504866,
+            "wer": 0.31517183570829843,
+            "exact_match": 0.0,
+            "character_errors": 5720,
+            "word_errors": 3008,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.11821693134497545,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.05749229342622992,
+          "wer": 0.1902185674096516,
+          "exact_match": 0.13414634146341464,
+          "character_errors": 2294,
+          "word_errors": 1758,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "19e5e7fe94b0afc54e441b1ff0f1faba0bd4bad96eee876b5c786c749d3de8f9",
+        "official_test_evaluated": true,
+        "llm_context_distillation": false,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.16779165827120693,
+            "wer": 0.389511653718091,
+            "exact_match": 0.6201442841287459,
+            "character_errors": 9993,
+            "word_errors": 7019,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.07293013215527304,
+            "wer": 0.21985202786628505,
+            "exact_match": 0.14705882352941177,
+            "character_errors": 5811,
+            "word_errors": 4071,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.1439792846257728,
+            "wer": 0.3389857968353405,
+            "exact_match": 0.0,
+            "character_errors": 11621,
+            "word_errors": 6277,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.12823369168408424,
+        "test_provenance": {
+          "checkpoint_sha256": "19e5e7fe94b0afc54e441b1ff0f1faba0bd4bad96eee876b5c786c749d3de8f9",
+          "manifests_sha256": {
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 28
+      },
+      "parameters": 1602356,
+      "model_type": "crnn_lstm_v1",
+      "llm_training": false
+    },
+    "crnn_gru_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.16225383652769546,
+            "wer": 0.38909011085501044,
+            "exact_match": 0.6194709691581605,
+            "character_errors": 4927,
+            "word_errors": 3545,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.05736698328362698,
+            "wer": 0.19140878597706124,
+            "exact_match": 0.1254355400696864,
+            "character_errors": 2289,
+            "word_errors": 1769,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.1310465506495997,
+            "wer": 0.318105616093881,
+            "exact_match": 0.0,
+            "character_errors": 5467,
+            "word_errors": 3036,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.11688912348697404,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.05736698328362698,
+          "wer": 0.19140878597706124,
+          "exact_match": 0.1254355400696864,
+          "character_errors": 2289,
+          "word_errors": 1769,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "fe4f95d74416d6615625ef4c1cdd53bdd638b843a5aa0a2295891703860e8286",
+        "official_test_evaluated": true,
+        "llm_context_distillation": false,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.17163677883000872,
+            "wer": 0.3905105438401776,
+            "exact_match": 0.6214206437291898,
+            "character_errors": 10222,
+            "word_errors": 7037,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.07059576550910529,
+            "wer": 0.21590970459577685,
+            "exact_match": 0.14215686274509803,
+            "character_errors": 5625,
+            "word_errors": 3998,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.14446247816336896,
+            "wer": 0.3440082086731112,
+            "exact_match": 0.0,
+            "character_errors": 11660,
+            "word_errors": 6370,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.128898340834161,
+        "test_provenance": {
+          "checkpoint_sha256": "fe4f95d74416d6615625ef4c1cdd53bdd638b843a5aa0a2295891703860e8286",
+          "manifests_sha256": {
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 55
+      },
+      "parameters": 1404724,
+      "model_type": "crnn_gru_v1",
+      "llm_training": false
+    },
+    "context_htr_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.17842323651452283,
+            "wer": 0.4249807924486884,
+            "exact_match": 0.5782021731972341,
+            "character_errors": 5418,
+            "word_errors": 3872,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.06072529510538583,
+            "wer": 0.19800908894178748,
+            "exact_match": 0.10975609756097561,
+            "character_errors": 2423,
+            "word_errors": 1830,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.12980008629368617,
+            "wer": 0.3069991617770327,
+            "exact_match": 0.0,
+            "character_errors": 5415,
+            "word_errors": 2930,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.12298287263786495,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.06072529510538583,
+          "wer": 0.19800908894178748,
+          "exact_match": 0.10975609756097561,
+          "character_errors": 2423,
+          "word_errors": 1830,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "86538dea651895011cced40cb895fb1e8c1039a0b3af826b7087f86e0873ff16",
+        "official_test_evaluated": true,
+        "llm_context_distillation": false,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.1885452347370542,
+            "wer": 0.4335183129855716,
+            "exact_match": 0.5714761376248613,
+            "character_errors": 11229,
+            "word_errors": 7812,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.07464953124411702,
+            "wer": 0.22784468326402765,
+            "exact_match": 0.13562091503267973,
+            "character_errors": 5948,
+            "word_errors": 4219,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.14015090505866465,
+            "wer": 0.33552951342010046,
+            "exact_match": 0.005235602094240838,
+            "character_errors": 11312,
+            "word_errors": 6213,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.13444855701327862,
+        "test_provenance": {
+          "checkpoint_sha256": "86538dea651895011cced40cb895fb1e8c1039a0b3af826b7087f86e0873ff16",
+          "manifests_sha256": {
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 9
+      },
+      "parameters": 3615668,
+      "model_type": "context_htr_v1",
+      "llm_training": false
+    },
+    "cnn_tcn_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.23134426661397617,
+            "wer": 0.5315552628690594,
+            "exact_match": 0.47963999560970255,
+            "character_errors": 7025,
+            "word_errors": 4843,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.056615122428009326,
+            "wer": 0.1878381302748323,
+            "exact_match": 0.15156794425087108,
+            "character_errors": 2259,
+            "word_errors": 1736,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.12706745289802962,
+            "wer": 0.29652137468566636,
+            "exact_match": 0.0,
+            "character_errors": 5301,
+            "word_errors": 2830,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.1383422806466717,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.056615122428009326,
+          "wer": 0.1878381302748323,
+          "exact_match": 0.15156794425087108,
+          "character_errors": 2259,
+          "word_errors": 1736,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "2d5b250b5597f54eae26e615ec12d8ecbb0f75c0af7498f4e30aaecbe9aec9b8",
+        "official_test_evaluated": true,
+        "llm_context_distillation": false,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.2336792262744308,
+            "wer": 0.5404550499445061,
+            "exact_match": 0.47835738068812433,
+            "character_errors": 13917,
+            "word_errors": 9739,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.06937838075277049,
+            "wer": 0.21315547874925744,
+            "exact_match": 0.1454248366013072,
+            "character_errors": 5528,
+            "word_errors": 3947,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.1414394211589211,
+            "wer": 0.3347734514230167,
+            "exact_match": 0.0,
+            "character_errors": 11416,
+            "word_errors": 6199,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.1481656760620408,
+        "test_provenance": {
+          "checkpoint_sha256": "2d5b250b5597f54eae26e615ec12d8ecbb0f75c0af7498f4e30aaecbe9aec9b8",
+          "manifests_sha256": {
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 55
+      },
+      "parameters": 2390836,
+      "model_type": "cnn_tcn_v1",
+      "llm_training": false
+    },
+    "htr_convtext_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.2317394454323915,
+            "wer": 0.5367138623641752,
+            "exact_match": 0.4789814509933048,
+            "character_errors": 7037,
+            "word_errors": 4890,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.05779303776847698,
+            "wer": 0.1898939623458126,
+            "exact_match": 0.1480836236933798,
+            "character_errors": 2306,
+            "word_errors": 1755,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.1305431708135577,
+            "wer": 0.30176026823134955,
+            "exact_match": 0.0,
+            "character_errors": 5446,
+            "word_errors": 2880,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.14002521800480874,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.05779303776847698,
+          "wer": 0.1898939623458126,
+          "exact_match": 0.1480836236933798,
+          "character_errors": 2306,
+          "word_errors": 1755,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "25659465e614a60a72bd0af379a34ae74d0c5bd4c0bbfe4313aa5e7ae4c884ac",
+        "official_test_evaluated": true,
+        "llm_context_distillation": true,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.2349217543152663,
+            "wer": 0.5427302996670367,
+            "exact_match": 0.47802441731409545,
+            "character_errors": 13991,
+            "word_errors": 9780,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.06991804616021788,
+            "wer": 0.21569368688232435,
+            "exact_match": 0.13071895424836602,
+            "character_errors": 5571,
+            "word_errors": 3994,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.1403739174606321,
+            "wer": 0.33590754441864235,
+            "exact_match": 0.0,
+            "character_errors": 11330,
+            "word_errors": 6220,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.1484045726453721,
+        "test_provenance": {
+          "checkpoint_sha256": "25659465e614a60a72bd0af379a34ae74d0c5bd4c0bbfe4313aa5e7ae4c884ac",
+          "manifests_sha256": {
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 52
+      },
+      "parameters": 2654388,
+      "model_type": "htr_convtext_v1",
+      "llm_training": true
+    },
+    "cnn_transformer_v1": {
+      "result": {
+        "status": "completed",
+        "full_corpus": true,
+        "smoke": false,
+        "llm": false,
+        "language_model": false,
+        "word_epochs_completed": 5,
+        "joint_epochs_completed": 60,
+        "validation_by_kind": {
+          "word": {
+            "samples": 9111,
+            "cer": 0.23164065072778767,
+            "wer": 0.5304576885083965,
+            "exact_match": 0.4821644166392273,
+            "character_errors": 7034,
+            "word_errors": 4833,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 574,
+            "cer": 0.061251597704318185,
+            "wer": 0.21034408136766933,
+            "exact_match": 0.11149825783972125,
+            "character_errors": 2444,
+            "word_errors": 1944,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 93,
+            "cer": 0.14645956181983796,
+            "wer": 0.3461860854987427,
+            "exact_match": 0.0,
+            "character_errors": 6110,
+            "word_errors": 3304,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "validation_macro_cer": 0.1464506034173146,
+        "batch_single_mismatches": 0,
+        "best_single_validation": {
+          "samples": 574,
+          "cer": 0.061251597704318185,
+          "wer": 0.21034408136766933,
+          "exact_match": 0.11149825783972125,
+          "character_errors": 2444,
+          "word_errors": 1944,
+          "decoder": "greedy CTC; no language model"
+        },
+        "checkpoint_sha256": "eaf8f03f27834d40cf9746f8ecefde99f7d8c58652e3043dda4a2001a8f51d08",
+        "official_test_evaluated": true,
+        "llm_context_distillation": false,
+        "llm_required_at_inference": false,
+        "test_by_kind": {
+          "word": {
+            "samples": 18020,
+            "cer": 0.23713815568540533,
+            "wer": 0.5402885682574917,
+            "exact_match": 0.47730299667036624,
+            "character_errors": 14123,
+            "word_errors": 9736,
+            "decoder": "greedy CTC; no language model"
+          },
+          "line": {
+            "samples": 1224,
+            "cer": 0.07562845919250995,
+            "wer": 0.2407517416428147,
+            "exact_match": 0.11683006535947713,
+            "character_errors": 6026,
+            "word_errors": 4458,
+            "decoder": "greedy CTC; no language model"
+          },
+          "paragraph": {
+            "samples": 191,
+            "cer": 0.15483255485485609,
+            "wer": 0.37057838742776905,
+            "exact_match": 0.0,
+            "character_errors": 12497,
+            "word_errors": 6862,
+            "decoder": "greedy CTC; no language model"
+          }
+        },
+        "test_macro_cer": 0.1558663899109238,
+        "test_provenance": {
+          "checkpoint_sha256": "eaf8f03f27834d40cf9746f8ecefde99f7d8c58652e3043dda4a2001a8f51d08",
+          "manifests_sha256": {
+            "paragraph_test.jsonl": "c207a240b105268216ccbd9d4c1031d242d3d6b74b69b5ed2d7915f6fff373b6",
+            "line_train.jsonl": "7e95998df0a667a58e79ceb987b84669ca1635865d972998b00104e5280018b5",
+            "alphabet.json": "c701482e978093fd42878a172286719e7961f74a6b2cf96678d677be60e3f29a",
+            "word_train.jsonl": "4087f074f1a7e681934fcae2a6a855e2d0f47374e1098329a9fd8099c9f9023b",
+            "line_val.jsonl": "3368b5b08859f34b30fbf8b6c0b4fdba5862895e1cb0b7a6729f9252fe13fde1",
+            "word_test.jsonl": "176d70aa7e3bfcb5d26b8b37e02a106858484926a766e749b563d69a7907408a",
+            "line_test.jsonl": "95ad76f280e4e43c12dd046043410077da35587a4b61438027ae603b6613528b",
+            "paragraph_val.jsonl": "59f69cb9c55ff2557c55c759f70a1ad389f6a398ddc31be11b9702abace658d3",
+            "paragraph_train.jsonl": "73e2ffe83cc3cc2d2993842b08bf47a3e1b56f4bbfc9d800ce2dafb1e7b5642f",
+            "all.jsonl": "357c2cbab630a8baa56536efdb2de59a544b7ff16d1cbaed655e0d413d044c57",
+            "word_val.jsonl": "d01833b6877d78d519e39ed45b782814c357e23eb2b7e58652a81635d73f47d5"
+          },
+          "split": "test",
+          "llm": false,
+          "language_model": false
+        },
+        "selected_epoch": 25
+      },
+      "parameters": 3445556,
+      "model_type": "cnn_transformer_v1",
+      "llm_training": false
+    }
+  },
+  "good_example": {
+    "image": "/kaggle/working/dataset/UIT_HWDB_line/UIT_HWDB_line/train_data/1/9.jpg",
+    "target": "thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.",
+    "prediction": "thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển."
+  },
+  "error_example": {
+    "image": "/kaggle/working/dataset/UIT_HWDB_line/UIT_HWDB_line/train_data/126/21.jpg",
+    "target": "cậu bé năm xưa, với bao nghị lực và quyết tâm, đã chiến thắng",
+    "prediction": "cậu bế năm xưa, với bao nghị lực và quyết tâm, đã chiến thắng"
+  }
+}

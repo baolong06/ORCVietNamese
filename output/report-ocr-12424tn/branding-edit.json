@@ -1,0 +1,17 @@
+{
+  "school_replacements": [
+    1,
+    1
+  ],
+  "logo_part": "word/media/image1.png",
+  "logo_sha256": "62a1027da48f62072eb1e674dec30386243d648bf23254807cffb90aabb684fe",
+  "logo_size_emu": [
+    1817752,
+    1752600
+  ],
+  "modified_parts": [
+    "word/document.xml",
+    "word/media/image1.png"
+  ],
+  "all_other_parts_unchanged": true
+}

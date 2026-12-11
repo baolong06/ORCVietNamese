@@ -1,0 +1,955 @@
+{
+  "date": "2026-12-01",
+  "scope": "Exploratory validation subset, not independent test or training metric",
+  "seed": 20261201,
+  "count": 32,
+  "split": "val",
+  "candidate_checkpoint_sha256": "8e5bb02604a838fb8d9b09103e4eb1e854ef8759f70a2d6f697435b89cbefb2b",
+  "validation_manifest_sha256": "898de083cecf4c27902cb218a71e7796a23587ab38cfdf9a655e996636f533bf",
+  "train_manifest_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73",
+  "ngram_content_sha256": "4f5058837d6d05b748ff20858f370f7e261356abf16aac6888d59044bee68b4c",
+  "all_rows": {
+    "greedy": {
+      "samples": 32,
+      "character_errors": 109,
+      "word_errors": 86,
+      "cer": 0.05263157894736842,
+      "wer": 0.1799163179916318,
+      "exact_lines": 3
+    },
+    "visual_beam_top1": {
+      "samples": 32,
+      "character_errors": 109,
+      "word_errors": 86,
+      "cer": 0.05263157894736842,
+      "wer": 0.1799163179916318,
+      "exact_lines": 3
+    },
+    "ngram_only_diagnostic": {
+      "samples": 32,
+      "character_errors": 116,
+      "word_errors": 90,
+      "cer": 0.05601158860453887,
+      "wer": 0.18828451882845187,
+      "exact_lines": 2
+    },
+    "candidate_oracle_diagnostic": {
+      "samples": 32,
+      "character_errors": 94,
+      "word_errors": 74,
+      "cer": 0.0453887011105746,
+      "wer": 0.15481171548117154,
+      "exact_lines": 5
+    }
+  },
+  "notes": [
+    "N-gram-only and oracle are diagnostics, not deployed policies.",
+    "References are used only for scoring, never for retrieval, candidates or API input.",
+    "No tuning on this subset; punctuation and whitespace count in CER/WER."
+  ],
+  "api_model": "claude-sonnet-4-6",
+  "api_subset_indices": [
+    145,
+    255,
+    152,
+    239,
+    197,
+    169,
+    69,
+    87
+  ],
+  "paired": {
+    "without_ngram": {
+      "samples": 8,
+      "character_errors": 20,
+      "word_errors": 20,
+      "cer": 0.04319654427645788,
+      "wer": 0.18691588785046728,
+      "exact_lines": 0,
+      "successful_requests": 8,
+      "improved_vs_greedy": 0,
+      "worsened_vs_greedy": 0
+    },
+    "with_ngram": {
+      "samples": 8,
+      "character_errors": 19,
+      "word_errors": 19,
+      "cer": 0.04103671706263499,
+      "wer": 0.17757009345794392,
+      "exact_lines": 0,
+      "successful_requests": 8,
+      "improved_vs_greedy": 1,
+      "worsened_vs_greedy": 0
+    },
+    "greedy": {
+      "samples": 8,
+      "character_errors": 20,
+      "word_errors": 20,
+      "cer": 0.04319654427645788,
+      "wer": 0.18691588785046728,
+      "exact_lines": 0
+    }
+  },
+  "paired_changes": {
+    "improved": 1,
+    "worsened": 0,
+    "same_error_count": 7
+  },
+  "api_cases": [
+    {
+      "validation_index": 145,
+      "reference": "thọc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+      "ocr": {
+        "text": "thoc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+        "visual_candidates": [
+          {
+            "text": "thoc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+            "ctc_log_probability": -0.1776,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "thọc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+            "ctc_log_probability": -2.9451,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "thoc huyết, làm sạch lông cất trong tả lạnh, ở đây còn nuôi sống các con",
+            "ctc_log_probability": -3.0872,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "thoc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuối sống các con",
+            "ctc_log_probability": -4.8866,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "thec huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+            "ctc_log_probability": -5.3076,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "thoc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 19.859,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "thoc huyết, làm sạch lông cất trong tủ lạnh, ở đây còn nuôi sống các con",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 14.688,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 255,
+      "reference": "hướng từ Bình Thuận về TP HCM và quay ngược lại, dừng chân tại Xuân Lộc, giả vờ",
+      "ocr": {
+        "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lộc, giả vớ",
+        "visual_candidates": [
+          {
+            "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lộc, giả vớ",
+            "ctc_log_probability": -2.1446,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lộc, giá vớ",
+            "ctc_log_probability": -2.581,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lậc, giả vớ",
+            "ctc_log_probability": -2.6697,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tực Xuân Lộc, giả vớ",
+            "ctc_log_probability": -2.8785,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lậc, giá vớ",
+            "ctc_log_probability": -3.106,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lộc, giả vớ",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 12.094,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 3,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "hướng từ Bình Thuận về TP.HCM và quay ngược lại, dừng chân tạc Xuân Lộc, giả vớ",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 14.938,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 3,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 152,
+      "reference": "đường nhỏ dẫn vào thị trấn Đạ Tẻ.",
+      "ocr": {
+        "text": "đường nhỏ dẫn vào thị trấn Đạ Tể.",
+        "visual_candidates": [
+          {
+            "text": "đường nhỏ dẫn vào thị trấn Đạ Tể.",
+            "ctc_log_probability": -0.0822,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đường nhỏ dẫn vào thị trấn Đị Tể.",
+            "ctc_log_probability": -2.7201,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đường nhỏ dẫn vào thị trấn ĐD Tể.",
+            "ctc_log_probability": -5.2266,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đường nhỏ dẫn vào thị trấn Đạ Tế.",
+            "ctc_log_probability": -5.7551,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đường nhỏ dẫn vào thị trấn Đự Tể.",
+            "ctc_log_probability": -6.6181,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "đường nhỏ dẫn vào thị trấn Đạ Tể.",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 4.218,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "đường nhỏ dẫn vào thị trấn Đạ Tể.",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 3.39,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 239,
+      "reference": "đ \".",
+      "ocr": {
+        "text": "đụạ.",
+        "visual_candidates": [
+          {
+            "text": "đụạ.",
+            "ctc_log_probability": -0.9762,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đụạ..",
+            "ctc_log_probability": -1.588,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "địạ.",
+            "ctc_log_probability": -2.1168,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "đụ.",
+            "ctc_log_probability": -2.5839,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "địạ..",
+            "ctc_log_probability": -2.7286,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "đụạ.",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 5.203,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "đụạ.",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 3.547,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 197,
+      "reference": "cục Kiểm lâm Bình Phước, cho biết ngành kiểm lâm tỉnh đã",
+      "ocr": {
+        "text": "cục Kiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+        "visual_candidates": [
+          {
+            "text": "cục Kiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+            "ctc_log_probability": -1.2972,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "cục Hiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+            "ctc_log_probability": -1.5375,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "cục kiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+            "ctc_log_probability": -3.1198,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "cục Kiểm lâm Bình Phước, cho biết ngành hiểm lêm tỉnh đã",
+            "ctc_log_probability": -4.2696,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "cục Kiểm lâm Đình Phước, cho biết ngành hiểm lôm tỉnh đã",
+            "ctc_log_probability": -4.4158,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "cục Kiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 7.547,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 3,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "cục Kiểm lâm Đình Phước, cho biết ngành hiểm lêm tỉnh đã",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 9.188,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 3,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 169,
+      "reference": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Ai giới thiệu các anh vậy? Tôi",
+      "ocr": {
+        "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Bi giới thiệu các anh vậy? Tôi",
+        "visual_candidates": [
+          {
+            "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Bi giới thiệu các anh vậy? Tôi",
+            "ctc_log_probability": -1.3139,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" &i giới thiệu các anh vậy? Tôi",
+            "ctc_log_probability": -2.0708,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "tôi đầy nghi hoặc rời làm bộ ngạc nhiên : \" Bi giới thiệu các anh vậy? Tôi",
+            "ctc_log_probability": -3.2955,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Xi giới thiệu các anh vậy? Tôi",
+            "ctc_log_probability": -3.3182,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" i giới thiệu các anh vậy? Tôi",
+            "ctc_log_probability": -3.7042,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Bi giới thiệu các anh vậy? Tôi",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 10.344,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : \" Bi giới thiệu các anh vậy? Tôi",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 16.906,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 69,
+      "reference": "nhiễm HIV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nước có trên 16.000",
+      "ocr": {
+        "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên 1S.00",
+        "visual_candidates": [
+          {
+            "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên 1S.00",
+            "ctc_log_probability": -5.6482,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "nhiểm HV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên 1S.00",
+            "ctc_log_probability": -5.6765,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên (S.00",
+            "ctc_log_probability": -5.9965,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "nhiểm HV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên (S.00",
+            "ctc_log_probability": -6.0248,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nưe có trên 1S.00",
+            "ctc_log_probability": -6.3576,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên 1S.00",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 8.75,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [
+          "HDV",
+          "nướe",
+          "1S.00"
+        ],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "unchanged",
+        "text": "nhiểm HDV tại VN vẫn tiếp tục gia tăng. Riêng năm 2003 cả nướe có trên 1S.00",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 8.656,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [
+          "nướe",
+          "1S.00"
+        ],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "no_match",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 0,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 4,
+        "semantic_candidate_count": 5,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 5,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      }
+    },
+    {
+      "validation_index": 87,
+      "reference": "được mọi người quen gọi cho Khâm Đức - hôm nay bỗng lặng lẽ, âm u...",
+      "ocr": {
+        "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng kẽ, âm \"...",
+        "visual_candidates": [
+          {
+            "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng kẽ, âm \"...",
+            "ctc_log_probability": -0.9649,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng kẽ, âm \"u...",
+            "ctc_log_probability": -2.1814,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng lẽ, âm \"...",
+            "ctc_log_probability": -2.7992,
+            "source": "visual_ctc_beam"
+          },
+          {
+            "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng Lẽ, âm \"...",
+            "ctc_log_probability": -2.8261,
+            "source": "visual_ctc_beam"
+          }
+        ]
+      },
+      "without_ngram": {
+        "status": "unchanged",
+        "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng kẽ, âm \"...",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 5.828,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 2,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 3,
+        "semantic_candidate_count": 4,
+        "ngram": {
+          "enabled": false,
+          "configured": false
+        },
+        "ngram_candidate_count": 0,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c0"
+          }
+        ]
+      },
+      "with_ngram": {
+        "status": "applied",
+        "text": "được mội người quen gọi cho khâm Đức - hôm nay bỗng lặng lẽ, âm \"...",
+        "model": "claude-sonnet-4-6",
+        "elapsed": 53.234,
+        "message": "LLM chọn từ các ứng viên OCR bằng văn bản và ngữ cảnh; cần kiểm tra chữ chưa rõ.",
+        "changes": [
+          {
+            "before": "kẽ,",
+            "after": "lẽ,"
+          }
+        ],
+        "uncertain_spans": [],
+        "input_mode": "text_only",
+        "images_sent": false,
+        "semantic_retrieval": [
+          {
+            "line_id": "line-1",
+            "status": "used",
+            "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "dimensions": 384,
+            "context_count": 2,
+            "source_train_sha256": "0de3b726780cf6b6dce41996c543ad3372d853f3f2f4673b09f0c0d2759d2b73"
+          }
+        ],
+        "visual_candidate_count": 3,
+        "semantic_candidate_count": 4,
+        "ngram": {
+          "enabled": true,
+          "configured": true,
+          "order": 3,
+          "split": "train",
+          "train_rows": 5475,
+          "vocabulary": 2266
+        },
+        "ngram_candidate_count": 4,
+        "selections": [
+          {
+            "line_id": "line-1",
+            "candidate_id": "line-1-c2"
+          }
+        ]
+      }
+    }
+  ]
+}

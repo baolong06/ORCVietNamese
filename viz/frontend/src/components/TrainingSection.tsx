@@ -76,8 +76,8 @@ export function TrainingSection() {
       <SectionHeading
         eyebrow="Chương 3-4 · Huấn luyện"
         eyebrowIcon={<Settings2 className="h-3.5 w-3.5" />}
-        title="Chiến lược huấn luyện & Siêu tham số"
-        description="Do dữ liệu chữ viết tay tiếng Việt hạn chế, nhóm áp dụng chiến lược 2-Stage Fine-Tuning để chuyển giao tri thức từ trọng số pretrained một cách êm ái, tránh hiện tượng phá hủy đặc trưng (knowledge destruction)."
+        title="Huấn luyện các mô hình tham chiếu"
+        description="Sáu mô hình trên demo đã train từ đầu trên Kaggle T4: 5 epoch ảnh từ rồi 60 epoch học chung ảnh dòng và ảnh đoạn, chọn checkpoint theo validation. Phần dưới giữ cấu hình CRNN/SVTR của báo cáo trước để tham khảo."
       />
 
       {/* 2-stage cards */}

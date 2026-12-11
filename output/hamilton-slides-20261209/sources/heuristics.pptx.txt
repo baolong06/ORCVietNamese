@@ -1,0 +1,44 @@
+ppt/slides/slide1.xml: Artificial Intelligence  9/11/2026 Khoa Công nghệ Thông tin - UTEHY 1 Chapter 3 Search Strategies formed (Heuristic) Search 
+ppt/slides/slide2.xml: 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 2
+ppt/slides/slide3.xml: Example: 8 Puzzle What are the states? How many states? What are the actions? How many successors from the start state? What should the costs be? Start State Goal State Actions
+ppt/slides/slide4.xml: Objective 9/11/2026 FIT- UTEHY 4 Understand key concepts and methodologies in local search and optimization. Learn specific strategies like hill climbing, simulated annealing, local beam search, and adversarial search. Apply different local search algorithms to optimization problems. Evaluate the performance and effectiveness of these algorithms. Develop a critical perspective on the applicability and limitations of various local search strategies.
+ppt/slides/slide5.xml: 1 BFS Best First Search 2 A* Algorithm 3 Hill Climbing Search 4 Discussion and Exercises OUTLINE 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 5
+ppt/slides/slide6.xml: A heuristic is: A function that  estimates  how close a state is to a goal Designed for a particular search problem Examples: Manhattan distance, Euclidean distance for pathing Search Heuristics 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 6
+ppt/slides/slide7.xml: Ý  tưởng 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 7
+ppt/slides/slide8.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 8
+ppt/slides/slide9.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 9
+ppt/slides/slide10.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 10
+ppt/slides/slide11.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 11
+ppt/slides/slide12.xml: Interactive example 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 12
+ppt/slides/slide13.xml: Interactive example 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 13
+ppt/slides/slide14.xml: https://slideplayer.com/slide/17389451/  (Slide 59/59) Interactive example: From Arad to Bucharest 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 14
+ppt/slides/slide15.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 15
+ppt/slides/slide16.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 16
+ppt/slides/slide17.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 17
+ppt/slides/slide18.xml: 1. Best First Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 18
+ppt/slides/slide19.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 19
+ppt/slides/slide20.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 20
+ppt/slides/slide21.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 21 Interactive Example
+ppt/slides/slide22.xml: Interactive Example 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 22
+ppt/slides/slide23.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 23
+ppt/slides/slide24.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 24
+ppt/slides/slide25.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 25 https://slideplayer.com/slide/8283118/
+ppt/slides/slide26.xml: Interactive example: shortest path from A to B 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 26
+ppt/slides/slide27.xml: Interactive example: shortest path from A to B 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 27
+ppt/slides/slide28.xml: https://slideplayer.com/slide/17389451/  (Slide 59/59) Interactive example: From Arad to Bucharest 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 28
+ppt/slides/slide29.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 29
+ppt/slides/slide30.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 30
+ppt/slides/slide31.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 31
+ppt/slides/slide32.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 32
+ppt/slides/slide33.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 33
+ppt/slides/slide34.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 34
+ppt/slides/slide35.xml: 2. A* Algorithm 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 35
+ppt/slides/slide36.xml: continuously moves in the direction of the largest gradient optimal value (usually maximum or minimum) by taking incremental steps The key elements such as the starting point, each step, and the peak are labeled clearly to illustrate the algorithm's process. 3. Hill Climbing Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 36
+ppt/slides/slide37.xml: 3. Hill Climbing Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 37
+ppt/slides/slide38.xml: 3. Hill Climbing Search 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 38
+ppt/slides/slide39.xml: Tabu Search Simulated Annealing Search Local Beam Search 3. Others Search algorithms 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 39
+ppt/slides/slide40.xml: 4 Discussion and Exercises 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 40
+ppt/slides/slide41.xml: Implementation Best First Search (BFS) algorithm to find a path from vertex A to vertex G in a weighted graph. graph = {     'A': ['B', 'C'],     'B': ['D'],     'C': ['E'],     'D': ['G'],     'E': ['G'],     'G': []} heuristic = {'A': 7, 'B': 6, 'C': 4, 'D': 3, 'E': 2, 'G': 0} programming exercises 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 41
+ppt/slides/slide42.xml: Implementation A* algorithm to find a path from vertex A to vertex G in a weighted graph graph = {     'A': {'B': 1, 'C': 3},     'B': {'D': 3, 'E': 1},     'C': {'F': 5},     'D': {'G': 2},     'E': {'G': 5},     'F': {'G': 2},     'G': {}} heuristic = {'A': 7, 'B': 6, 'C': 4, 'D': 2, 'E': 3, 'F': 4, 'G': 0} programming exercises 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 42
+ppt/slides/slide43.xml: Implementation  Hill Climbing  algorithm to find maximum of a function f(x) Cài đặt thuật toán  Hill Climbing  để tìm cực đại của hàm  f(x)=.. với miền giá trị x∈[0,10] 💡  Ý tưởng: Chọn ngẫu nhiên một giá trị ban đầu x₀. Tính giá trị f(x). Di chuyển sang lân cận (x + bước nhỏ). Nếu f(x_new) > f(x), cập nhật x = x_new. Dừng lại khi không thể cải thiện thêm. programming exercises 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 43
+ppt/slides/slide44.xml: 9/11/2026 Khoa Công nghệ Thông tin - UTEHY 44 “Learning to code can change your life” " Everybody in this country should learn to program  a computer, because it teaches you how to think. “ --  Steve Jobs --

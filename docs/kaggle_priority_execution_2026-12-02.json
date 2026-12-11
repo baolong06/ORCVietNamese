@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "priority": "two visual-only models first, then ConvText when teacher is available",
+  "first_pair": [
+    "context_htr_v1",
+    "crnn_lstm_v1"
+  ],
+  "concurrent_gpu_models": 2,
+  "hardware_probe": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "gpu_query": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04\n",
+    "paddle": "3.2.2",
+    "devices": 2,
+    "cuda": true,
+    "tests": [
+      {
+        "device": 0,
+        "name": "Tesla T4",
+        "matmul": 64.0
+      },
+      {
+        "device": 1,
+        "name": "Tesla T4",
+        "matmul": 64.0
+      }
+    ]
+  },
+  "teacher": {
+    "complete": true,
+    "documents": 185,
+    "dimensions": 384,
+    "split": "train",
+    "model": "claude-sonnet-4-6",
+    "images_sent": false,
+    "vectors_sha256": "6d520e34cf0b11c19675af3cab764252883f6c600a77101ff7ff3bc041ec3030"
+  },
+  "private_datasets": [
+    "bolong0916/uit-hwdb-ocr-packed-20261202",
+    "bolong0916/ocr-six-training-assets"
+  ],
+  "kernel": "bolong0916/ocr-six-parallel-t4",
+  "manager": {
+    "status": "monitoring",
+    "iteration": 4,
+    "updated_unix": 1796193827.2038023,
+    "kernel": "bolong0916/ocr-six-parallel-t4",
+    "remote_status": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nbolong0916/ocr-six-parallel-t4 has status \"KernelWorkerStatus.RUNNING\"",
+    "teacher_uploaded": true
+  },
+  "actual_training_verified": false,
+  "note": "Kernel RUNNING is bootstrap evidence; wait for worker loss/progress before claiming parallel learning.",
+  "updated_unix": 1796193827.5100152
+}

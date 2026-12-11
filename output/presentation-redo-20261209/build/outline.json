@@ -1,0 +1,116 @@
+[
+  {
+    "slide": 2,
+    "title": "Mã đi tuần khó ở quyết định nào?",
+    "subtitle": "Tìm 63 bước đi hợp lệ để thăm đủ 64 ô, mỗi ô đúng một lần",
+    "section": "PHẦN 1 / 01 ĐẶT VẤN ĐỀ"
+  },
+  {
+    "slide": 3,
+    "title": "Bài toán Hamilton nhìn từ đồ thị",
+    "subtitle": "Mã đi tuần là bài toán tìm một Hamilton path trên đồ thị nước mã",
+    "section": "PHẦN 1 / 02 CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 4,
+    "title": "Ưu tiên ô khó đi, xử lý hòa có thông tin",
+    "subtitle": "Warnsdorff chọn bậc còn lại nhỏ nhất, Pohl xét thêm một mức khi hòa",
+    "section": "PHẦN 1 / 03 GIẢI PHÁP"
+  },
+  {
+    "slide": 5,
+    "title": "Dữ liệu đầu vào gồm bàn cờ và điểm bắt đầu",
+    "subtitle": "Không cần tập huấn luyện, mỗi cấu hình là một bài toán tìm kiếm",
+    "section": "PHẦN 1 / 04 CA DỮ LIỆU"
+  },
+  {
+    "slide": 6,
+    "title": "Một bàn cờ đi qua bộ giải như thế nào?",
+    "subtitle": "Theo dấu một ca 8×8, ô xuất phát 0, từ tạo đồ thị đến xác minh lời giải",
+    "section": "PHẦN 1 / 05 LUỒNG HOẠT ĐỘNG"
+  },
+  {
+    "slide": 7,
+    "title": "Khi tham lam mắc kẹt, quay lui làm gì?",
+    "subtitle": "Giữ heuristic để xếp nhánh, nhưng cho phép phục hồi quyết định trước đó",
+    "section": "PHẦN 1 / 06 QUAY LUI"
+  },
+  {
+    "slide": 8,
+    "title": "Pohl báo cáo kết quả gì trong paper?",
+    "subtitle": "So sánh quy tắc Warnsdorff ban đầu và cách phá hòa xét thêm một mức",
+    "section": "PHẦN 1 / 07 KẾT QUẢ PAPER"
+  },
+  {
+    "slide": 9,
+    "title": "Nhóm kiểm chứng và bổ sung quay lui",
+    "subtitle": "Cùng 64 điểm đầu của bàn 8×8, ngân sách DFS là 20.000 nút mỗi ca",
+    "section": "PHẦN 1 / 08 THỰC NGHIỆM NHÓM"
+  },
+  {
+    "slide": 10,
+    "title": "Vì sao ảnh chữ Việt vẫn dễ đọc sai?",
+    "subtitle": "Mục tiêu: chuyển ảnh viết tay thành văn bản Unicode đúng nội dung trên giấy",
+    "section": "PHẦN 2 / 01 ĐẶT VẤN ĐỀ"
+  },
+  {
+    "slide": 11,
+    "title": "OCR viết tay gồm những lớp nào?",
+    "subtitle": "Từ ảnh pixel đến chuỗi ký tự: nhìn hình, học ngữ cảnh, rồi giải mã",
+    "section": "PHẦN 2 / 02 CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "slide": 12,
+    "title": "Giải pháp bắt đầu từ dữ liệu tự nhiên hơn",
+    "subtitle": "Paper đề xuất Transferring method, nhóm dùng ảnh–nhãn đó để học nhận dạng",
+    "section": "PHẦN 2 / 03 GIẢI PHÁP"
+  },
+  {
+    "slide": 13,
+    "title": "Từ bộ dữ liệu của paper đến tập học của nhóm",
+    "subtitle": "Ảnh tổng hợp từ nét viết thật, nhãn là bản chép tiếng Việt",
+    "section": "PHẦN 2 / 04 BỘ DỮ LIỆU"
+  },
+  {
+    "slide": 14,
+    "title": "Một mẫu ảnh dòng và nhãn tương ứng",
+    "subtitle": "Ví dụ test thật của nhóm, dùng nhãn để chấm điểm sau khi model nhận dạng",
+    "section": "PHẦN 2 / 05 MẪU DỮ LIỆU"
+  },
+  {
+    "slide": 15,
+    "title": "Theo dấu một ảnh: pixel thành đặc trưng",
+    "subtitle": "Các kích thước dưới đây lấy trực tiếp từ CRNN–BiLSTM đã triển khai",
+    "section": "PHẦN 2 / 06 LUỒNG ẢNH"
+  },
+  {
+    "slide": 16,
+    "title": "Từ xác suất ký tự đến văn bản cuối",
+    "subtitle": "CTC học căn chỉnh từ nhãn chuỗi, khi chạy sẽ gộp lặp và bỏ blank",
+    "section": "PHẦN 2 / 07 GIẢI MÃ CTC"
+  },
+  {
+    "slide": 17,
+    "title": "Sáu mô hình khác nhau ở đâu?",
+    "subtitle": "Cùng giao thức dữ liệu và CTC, khác ở các khối xử lý đặc trưng",
+    "section": "PHẦN 2 / 08 KIẾN TRÚC VÀ CÀI ĐẶT"
+  },
+  {
+    "slide": 18,
+    "title": "Paper UIT-HWDB đánh giá mô hình nào?",
+    "subtitle": "Bảng IV của paper, CER và WER trên test word/line, đơn vị %",
+    "section": "PHẦN 2 / 09 KẾT QUẢ PAPER"
+  },
+  {
+    "slide": 19,
+    "title": "CER và WER tính lỗi như thế nào?",
+    "subtitle": "S là thay thế, D là xóa, I là chèn. N là số ký tự hoặc số từ trong nhãn",
+    "section": "PHẦN 2 / 10 THƯỚC ĐO ĐÁNH GIÁ"
+  },
+  {
+    "slide": 20,
+    "title": "Kết quả project và điều rút ra",
+    "subtitle": "Sáu mô hình, 5 epoch ảnh từ rồi 60 epoch dòng/đoạn, test bằng OCR thuần",
+    "section": "PHẦN 2 / 11 THỰC NGHIỆM NHÓM"
+  }
+]

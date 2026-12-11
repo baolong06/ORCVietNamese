@@ -1,6 +1,19 @@
 import { Client } from "@gradio/client";
 
-export type InferResultItem = { text: string; conf: number };
+export type InferResultItem = { text: string; conf: number | null };
+
+export type LLMCorrection = {
+  status: "disabled" | "skipped" | "unconfigured" | "error" | "rejected" | "applied" | "unchanged";
+  text: string | null;
+  model: string | null;
+  elapsed: number;
+  message: string;
+  changes: { before: string; after: string }[];
+  uncertain_spans: string[];
+  input_mode: "text_only";
+  images_sent: false;
+  selections?: { line_id: string; candidate_id: string }[];
+};
 
 export type InferResponse = {
   ok: boolean;
@@ -11,6 +24,7 @@ export type InferResponse = {
   preprocessed: boolean;
   processed_image: string | null;
   error: string | null;
+  llm?: LLMCorrection;
 };
 
 /**
@@ -71,12 +85,16 @@ export async function infer(
   imageFile: File | Blob,
   modelChoice: string,
   usePreprocess: boolean,
+  useLLM = false,
+  inputUnit: "word" | "line" | "paragraph" = "line",
 ): Promise<InferResponse> {
   const client = await getClient();
-  const result = await client.predict("/infer", [
+  const result = await client.predict("/infer_unit", [
     imageFile,
     modelChoice,
     usePreprocess,
+    useLLM,
+    inputUnit,
   ]);
   // Gradio wraps the function's return in `result.data` (array of outputs).
   const payload = Array.isArray(result.data) ? result.data[0] : result.data;

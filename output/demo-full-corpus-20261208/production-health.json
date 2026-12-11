@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "models": [
+    "CNN–BiLSTM–CTC",
+    "CNN–BiGRU–CTC",
+    "ContextHTR",
+    "CNN–TCN–CTC",
+    "HTR–ConvText",
+    "CNN–Transformer–CTC"
+  ],
+  "spa_mounted": true,
+  "llm": {
+    "configured": true,
+    "model": "claude-sonnet-4-6",
+    "provider": "anthropic",
+    "input_mode": "text_only",
+    "images_sent": false
+  },
+  "ocr": {
+    "model": "CNN–BiLSTM–CTC",
+    "model_type": "crnn_lstm_v1",
+    "epoch": 28,
+    "configured": true,
+    "full_corpus": true,
+    "checkpoint_sha256": "19e5e7fe94b0afc54e441b1ff0f1faba0bd4bad96eee876b5c786c749d3de8f9"
+  },
+  "semantic_retrieval": {
+    "enabled": true,
+    "configured": true,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "dimensions": 384,
+    "contexts": 5102,
+    "split": "train"
+  },
+  "ngram": {
+    "enabled": false,
+    "configured": false
+  }
+}

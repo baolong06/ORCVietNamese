@@ -1,0 +1,18 @@
+{
+  "pages": 52,
+  "parts": 2,
+  "chapters": 6,
+  "figures": 19,
+  "body_tables": 15,
+  "student_table": 1,
+  "toc_and_list_entries_checked": 89,
+  "numeric_tables_verified": true,
+  "five_checkpoints_match_current_results": true,
+  "native_word_fields_refreshed": true,
+  "page_bounds_issues": 0,
+  "visual_review": "all 52 pages at native render size; revised pages rechecked and unchanged pages compared pixel-identical",
+  "template_styles_headers_logo_margins_and_signatures": "verified",
+  "source_unchanged": true,
+  "sha256": "a3886ea09292a8bee522c2f1ce16c54ee2b4244793e5b9da3ae8da3471ea9832",
+  "output": "C:\\Users\\LuongBaoLong\\Desktop\\Bao_cao_TTNT_Hamilton_va_OCR_Luong_Bao_Long_Luong_Trung_Chien_12424TN.docx"
+}

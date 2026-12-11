@@ -31,6 +31,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).with_name(".env"))
 
 from inference import (
     MODEL_MAP,
@@ -38,7 +41,13 @@ from inference import (
     adaptive_preprocess_for_ocr,
     run_inference,
     safe_crop_text_band,
+    htr_status,
+    refresh_model_map,
 )
+from llm_correction import correct_ocr, llm_status
+from semantic_retrieval import semantic_status
+from ngram_language import ngram_status
+from ocr_comparison import comparison_status
 
 # ── Paths & config ──────────────────────────────────────────────────────────
 HERE = Path(__file__).resolve().parent
@@ -76,17 +85,20 @@ def _encode_preview(img: Image.Image, max_w: int = 1000) -> str:
 
 
 def infer(
-    image: Image.Image | None,
+    image: Image.Image | str | None,
     model_choice: str,
     use_preprocess: bool,
+    use_llm: bool = False,
+    input_unit: str = 'line',
 ) -> dict[str, Any]:
     """Run OCR on one image. Returned dict is what the JS client consumes.
 
     Shape:
         {
           "ok": bool,
-          "results": [{"text": str, "conf": float}, ...],
-          "elapsed": float,           # seconds
+          "results": [{"text": str, "conf": float | None}, ...],
+          "elapsed": float,           # OCR seconds only
+          "llm": dict,                # separate suggestion/status/latency
           "raw": str,                 # raw stdout+stderr from infer_rec.py
           "model": str,               # algo name (SVTR / CRNN)
           "preprocessed": bool,
@@ -105,6 +117,7 @@ def infer(
             "processed_image": None,
             "error": "No image provided.",
         }
+    refresh_model_map()
     if model_choice not in MODEL_MAP:
         return {
             "ok": False,
@@ -116,19 +129,37 @@ def infer(
             "processed_image": None,
             "error": f"Unknown model: {model_choice!r}",
         }
+    if input_unit not in ('word','line','paragraph') or (
+            input_unit=='paragraph' and MODEL_MAP[model_choice].get('input_pipeline')!='paragraph_row_ctc_v1'):
+        return {'ok':False,'results':[],'elapsed':0.,'raw':'','model':model_choice,'preprocessed':False,
+                'processed_image':None,'error':'Mô hình này chưa có checkpoint hỗ trợ paragraph. Chọn mô hình full corpus đã hoàn tất.'}
 
-    img_rgb = image.convert("RGB")
-    img_to_save = safe_crop_text_band(
-        adaptive_preprocess_for_ocr(img_rgb) if use_preprocess else img_rgb
-    )
+    source_path = Path(image) if isinstance(image, str) else None
+    if source_path:
+        with Image.open(source_path) as original:
+            img_rgb = original.convert("RGB")
+    else:
+        img_rgb = image.convert("RGB")
+    visual_only = MODEL_MAP[model_choice].get('visual_only', False)
+    is_htr = MODEL_MAP[model_choice].get("type") == "context_htr_v1" or visual_only
+    img_to_save = img_rgb if is_htr else safe_crop_text_band(
+        adaptive_preprocess_for_ocr(img_rgb) if use_preprocess else img_rgb)
     processed_preview = _encode_preview(img_to_save)
 
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    with tempfile.NamedTemporaryFile(suffix=".png", dir=TEMP_DIR, delete=False) as tmp:
-        tmp_path = tmp.name
+    tmp_path = None
     try:
-        img_to_save.save(tmp_path, format="PNG")
-        results, elapsed, raw_out = run_inference(tmp_path, model_choice)
+        if is_htr and source_path:
+            inference_path = str(source_path)
+        else:
+            os.makedirs(TEMP_DIR, exist_ok=True)
+            with tempfile.NamedTemporaryFile(suffix=".png", dir=TEMP_DIR, delete=False) as tmp:
+                tmp_path = tmp.name
+            img_to_save.save(tmp_path, format="PNG")
+            inference_path = tmp_path
+        results, elapsed, raw_out = (run_inference(inference_path,model_choice) if input_unit=='line'
+                                    else run_inference(inference_path,model_choice,input_unit))
+        if is_htr and results:
+            processed_preview = results[0].pop("input_preview", processed_preview)
     except Exception as e:
         return {
             "ok": False,
@@ -141,15 +172,19 @@ def infer(
             "error": str(e),
         }
     finally:
-        Path(tmp_path).unlink(missing_ok=True)
+        if tmp_path:
+            Path(tmp_path).unlink(missing_ok=True)
 
+    supports_llm = MODEL_MAP[model_choice].get('supports_llm', not visual_only)
+    correction = correct_ocr(results, bool(use_llm) and supports_llm and input_unit!='paragraph')
     return {
         "ok": True,
         "results": results,
         "elapsed": float(elapsed),
+        "llm": correction,
         "raw": raw_out,
         "model": MODEL_MAP[model_choice]["algo"],
-        "preprocessed": bool(use_preprocess),
+        "preprocessed": bool(is_htr or use_preprocess),
         "processed_image": processed_preview,
         "error": None,
     }
@@ -163,26 +198,33 @@ def build_demo() -> gr.Blocks:
             "This Gradio surface exists so the React frontend can call `/gradio` via "
             "`@gradio/client`. The actual UI lives in the React SPA."
         )
-        image_in = gr.Image(type="pil", label="Image")
-        model_in = gr.Radio(
+        image_in = gr.Image(type="filepath", image_mode=None, label="Image")
+        model_in = gr.Dropdown(
             choices=list(MODEL_MAP.keys()),
             value=list(MODEL_MAP.keys())[0],
             label="Model",
+            allow_custom_value=True,
         )
-        prep_in = gr.Checkbox(value=False, label="Adaptive preprocess")
+        prep_in = gr.Checkbox(value=False, label="Adaptive preprocess", visible=False)
+        llm_in = gr.Checkbox(value=False, label="LLM: chỉ gửi văn bản OCR và ngữ cảnh, không gửi ảnh")
+        unit_in = gr.Dropdown(choices=['word','line','paragraph'],value='line',label='Image level')
         out = gr.JSON(label="Result")
         btn = gr.Button("Infer")
         btn.click(
             fn=infer,
-            inputs=[image_in, model_in, prep_in],
+            inputs=[image_in, model_in, prep_in, llm_in,unit_in],
             outputs=out,
-            api_name="infer",
+            api_name="infer_unit",
         )
+        legacy_btn=gr.Button(visible=False)
+        legacy_btn.click(fn=lambda image,model,prep,llm:infer(image,model,prep,llm),
+                         inputs=[image_in,model_in,prep_in,llm_in],outputs=out,api_name='infer')
     return demo
 
 
 # ── FastAPI assembly ────────────────────────────────────────────────────────
 def build_app() -> FastAPI:
+    refresh_model_map()
     app = FastAPI(title="Vietnamese Handwriting OCR")
 
     app.add_middleware(
@@ -195,14 +237,20 @@ def build_app() -> FastAPI:
 
     @app.get("/healthz")
     def healthz() -> dict[str, Any]:
+        refresh_model_map()
         return {
             "ok": True,
             "models": list(MODEL_MAP.keys()),
             "spa_mounted": FRONTEND_DIST.is_dir(),
+            "llm": llm_status(),
+            "ocr": htr_status(),
+            "semantic_retrieval": semantic_status(),
+            "ngram": ngram_status(),
         }
 
     @app.get("/api/models")
     def models() -> JSONResponse:
+        refresh_model_map()
         return JSONResponse(
             {
                 "models": [
@@ -211,6 +259,10 @@ def build_app() -> FastAPI:
                 ]
             }
         )
+
+    @app.get('/api/comparison')
+    def comparison() -> dict:
+        return comparison_status()
 
     demo = build_demo()
     app = gr.mount_gradio_app(app, demo, path="/gradio")

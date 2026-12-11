@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-02",
+  "reason": "WinError 5 while replacing suite_status.json caused supervisor to terminate the trainer",
+  "repair_scope": "operational file publication only; no model/data/optimizer/schedule/loss changes",
+  "resumed_training": {
+    "status": "training",
+    "pid": 712,
+    "process_created": 1796166603.2209086,
+    "updated_unix": 1796166726.799396,
+    "model_type": "context_htr_v1",
+    "llm": false,
+    "full_corpus": true,
+    "stage": "joint",
+    "epoch": 2,
+    "step": 150,
+    "steps": 2229,
+    "loss": 0.703892010849079,
+    "seen_by_kind": {
+      "line": 388,
+      "paragraph": 53
+    },
+    "expected_by_kind": {
+      "line": 5475,
+      "paragraph": 860
+    },
+    "seconds": 96.7,
+    "gpu_temperature": 76,
+    "completed_epochs": 6
+  },
+  "supervisor_alive": true,
+  "latest_completed_epoch": {
+    "stage": "joint",
+    "epoch": 1,
+    "train_loss": 0.9933773202332061,
+    "seen_by_kind": {
+      "line": 5475,
+      "paragraph": 860
+    },
+    "validation": {
+      "word": {
+        "samples": 9111,
+        "cer": 0.177138905354673,
+        "wer": 0.4303589068159368,
+        "exact_match": 0.5879705850071343,
+        "character_errors": 5379,
+        "word_errors": 3921,
+        "decoder": "greedy CTC; no language model"
+      },
+      "line": {
+        "samples": 574,
+        "cer": 0.14749003784366307,
+        "wer": 0.446223761090673,
+        "exact_match": 0.008710801393728223,
+        "character_errors": 5885,
+        "word_errors": 4124,
+        "decoder": "greedy CTC; no language model"
+      },
+      "paragraph": {
+        "samples": 93,
+        "cer": 0.2115393834795532,
+        "wer": 0.5194886839899413,
+        "exact_match": 0.0,
+        "character_errors": 8825,
+        "word_errors": 4958,
+        "decoder": "greedy CTC; no language model"
+      }
+    },
+    "macro_cer": 0.17872277555929642,
+    "elapsed_seconds": 1786.765000000014
+  },
+  "word_pretraining_last_epoch": {
+    "stage": "word",
+    "epoch": 5,
+    "train_loss": 0.20294789779553227,
+    "seen_by_kind": {
+      "word": 83614
+    },
+    "validation": {
+      "word": {
+        "samples": 9111,
+        "cer": 0.05423829282750445,
+        "wer": 0.14784326638129733,
+        "exact_match": 0.8521567336187027,
+        "character_errors": 1647,
+        "word_errors": 1347,
+        "decoder": "greedy CTC; no language model"
+      }
+    },
+    "macro_cer": 0.05423829282750445,
+    "elapsed_seconds": 643.7810000000172
+  },
+  "checkpoint_before_resume": {
+    "best.pdparams": "08e56fdd96c197785cf1cbeb1df6830228fcaf1f9d34d9bd6c54148ce5d44a8a",
+    "best_word.pdparams": "8ccad9cb7d98e4c417af23da3644f420aaef945896a49fe4bae67dd1eb33b4f6",
+    "latest_state.pdparams": "ae2fad1db8fbe189dc0eddcc47b831d22a15d447a0b404da8ea591346cebd2cf",
+    "random_initialization.pdparams": "de4f6b0b672ae50f01add12ae0a3808285303c62d25f667deaef01c03ce6d3be"
+  },
+  "tests": {
+    "io_and_optimizer_resume": 7,
+    "comparison_status": 6,
+    "actual_windows_read_lock": true
+  },
+  "updated_unix": 1796166755.8279803,
+  "limitations": "Incomplete training; no full-corpus model has completed; four baselines are queued."
+}

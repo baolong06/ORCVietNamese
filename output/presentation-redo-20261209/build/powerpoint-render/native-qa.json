@@ -1,0 +1,26 @@
+{
+  "overflow": [
+    {
+      "slide": 2,
+      "shape": "Text",
+      "text": "Cần chọn thứ tự đi để giữ khả năng hoàn tất hành trình",
+      "height": 48.75,
+      "boundHeight": 55.2
+    },
+    {
+      "slide": 10,
+      "shape": "Text",
+      "text": "Paper benchmark word/line. Kho phát hành có thêm ảnh đoạn.",
+      "height": 29.25,
+      "boundHeight": 48.0
+    },
+    {
+      "slide": 10,
+      "shape": "Text",
+      "text": "119.162 ảnh, chia theo nhóm nguồn. Test không đi vào quá trình học.",
+      "height": 29.25,
+      "boundHeight": 48.0
+    }
+  ],
+  "slides": 14
+}
